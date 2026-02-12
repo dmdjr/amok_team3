@@ -80,26 +80,25 @@ public class GameLogic
         blockController.PlaceMarker(index, playerType);
     }
 
-    // **마커 데이터 수정
+    // **착수 확정이면 마커 데이터 수정
     public void PlaceMarker(int index, PlayerType playerType)
     {
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
-        if (_board[row, col] != PlayerType.None)
-            return; // 이미 마커가 있는 경우 착수 불가
-        
+
         _board[row, col] = playerType;
     }
 
-    // **마커 되돌리기 메서드
+    // **마커 표시 지우기 메서드
     public void RevertMarker(int index)
     {
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
 
-        _board[row, col] = PlayerType.None;
-
-        blockController.ClearMarker(index);
+        if (_board[row, col] == PlayerType.None)
+        {
+            blockController.ClearMarker(index);
+        }
     }
 
     // 턴 변경

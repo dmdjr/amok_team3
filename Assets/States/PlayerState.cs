@@ -39,7 +39,7 @@ public class PlayerState : BaseState
 
     public override void HandleMove(GameLogic gameLogic, int index)
     {
-        if (selectedIndex != -1) gameLogic.RevertMarker(selectedIndex);
+        if (selectedIndex != -1 && selectedIndex != index) gameLogic.RevertMarker(selectedIndex);
 
         selectedIndex = index;
         if (gameLogic.isPlaceable(index))

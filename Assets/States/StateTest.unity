@@ -772,6 +772,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   timeText: {fileID: 1351452699}
   _gameType: 1
+  confirmButton: {fileID: 299155433}
 --- !u!4 &2064623133
 Transform:
   m_ObjectHideFlags: 0
