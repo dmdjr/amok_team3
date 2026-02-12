@@ -54,4 +54,10 @@ public class BlockController : MonoBehaviour
                 break;
         }
     }
+
+    // **특정 블록의 마커 제거
+    public void ClearMarker(int blockIndex)
+    {
+        blocks[blockIndex].SetMarker(Block.MarkerType.None);
+    }
 }

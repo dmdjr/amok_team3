@@ -62,19 +62,44 @@ public class GameLogic
         Debug.Log("현재 플레이어: " + (_currentState == playerAState ? "Player1" : "Player2"));
     }
 
-    // 마커 표시를 위한 메서드
-    public bool PlaceMarker(int index, PlayerType playerType)
+    // **착수 가능한지 확인하는 메서드 분리, 렌주룰 적용하기
+    public bool isPlaceable(int index)
     {
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
 
-        // 해당 위치에 이미 마커가 있는지 확인, 뭔가 있으면 false 반환
-        if (_board[row, col] != PlayerType.None) return false;
+        return _board[row, col] == PlayerType.None;
+    }
+
+    // **마커 그리기
+    public void DrawMarker(int index, PlayerType playerType)
+    {
+        var row = index / BOARD_SIZE;
+        var col = index % BOARD_SIZE;
 
         blockController.PlaceMarker(index, playerType);
-        _board[row, col] = playerType;
+    }
 
-        return true;
+    // **마커 데이터 수정
+    public void PlaceMarker(int index, PlayerType playerType)
+    {
+        var row = index / BOARD_SIZE;
+        var col = index % BOARD_SIZE;
+        if (_board[row, col] != PlayerType.None)
+            return; // 이미 마커가 있는 경우 착수 불가
+        
+        _board[row, col] = playerType;
+    }
+
+    // **마커 되돌리기 메서드
+    public void RevertMarker(int index)
+    {
+        var row = index / BOARD_SIZE;
+        var col = index % BOARD_SIZE;
+
+        _board[row, col] = PlayerType.None;
+
+        blockController.ClearMarker(index);
     }
 
     // 턴 변경
