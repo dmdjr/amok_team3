@@ -44,12 +44,16 @@ public class PlayerState : BaseState
         selectedIndex = index;
         if (gameLogic.isPlaceable(index))
         {
+            // 착수 버튼 활성화
+            // GameManager.Instance.EnablePlaceButton(true);
             gameLogic.DrawMarker(index, _playerType);
         }
     }
 
     public override void OnExit(GameLogic gameLogic)
     {
+        gameLogic.blockController.onBlockClicked = null;
+        GameManager.Instance.onPlaceButtonClicked = null;
     }
 
     protected override void OnTimeout(GameLogic gameLogic)

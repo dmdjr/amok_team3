@@ -74,9 +74,6 @@ public class GameLogic
     // **마커 그리기
     public void DrawMarker(int index, PlayerType playerType)
     {
-        var row = index / BOARD_SIZE;
-        var col = index % BOARD_SIZE;
-
         blockController.PlaceMarker(index, playerType);
     }
 
