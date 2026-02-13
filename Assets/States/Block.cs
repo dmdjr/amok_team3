@@ -1,7 +1,9 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+namespace Yejin
+{
 
-public class Block : MonoBehaviour
+    public class Block : MonoBehaviour
 {
     [SerializeField] private Sprite oSprite;
     [SerializeField] private Sprite xSprite;
@@ -50,4 +52,5 @@ public class Block : MonoBehaviour
         _onBlockClicked?.Invoke(_blockIndex);
         Debug.Log($"Block {_blockIndex} clicked.");
     }
+}
 }

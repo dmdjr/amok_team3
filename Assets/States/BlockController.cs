@@ -2,7 +2,9 @@ using NUnit.Framework.Internal;
 using UnityEngine;
 using UnityEngine.Timeline;
 
-public class BlockController : MonoBehaviour
+namespace Yejin
+{
+    public class BlockController : MonoBehaviour
 {
     private Block[] blocks;
     [SerializeField] private GameObject blockPrefab;
@@ -60,4 +62,5 @@ public class BlockController : MonoBehaviour
     {
         blocks[blockIndex].SetMarker(Block.MarkerType.None);
     }
+}
 }
