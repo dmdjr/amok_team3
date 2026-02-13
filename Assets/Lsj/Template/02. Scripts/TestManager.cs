@@ -1,5 +1,5 @@
 using UnityEngine;
-using static TmpConstants;
+using static Constants;
 
 /// <summary>
 /// 테스트용 매니저
@@ -22,6 +22,7 @@ public class TestManager : MonoBehaviour
     private void OnClickMarker(int index)
     {
         _gameLogic.PlaceMarker(index, playerType);
+        _gameLogic.CheckGameResult();
         playerType = playerType == PlayerType.Player1 ? PlayerType.Player2 : PlayerType.Player1;
     }
 }
