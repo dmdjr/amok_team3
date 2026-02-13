@@ -1,6 +1,4 @@
-namespace Yejin
-{
-    public class Constants
+public class Constants
 {
     public const string SCENE_MAIN = "MainScene";
     public const string SCENE_GAME = "GameScene";
@@ -9,5 +7,4 @@ namespace Yejin
     public enum PlayerType { None, Player1, Player2 }
 
     public const int BOARD_SIZE = 15;
-}
 }

@@ -1,8 +1,6 @@
 using UnityEngine;
 using static Constants;
 
-namespace Yejin
-{
 public class GameLogic
 {
     // 화면에 Block을 제어하기 위한 변수
@@ -153,5 +151,4 @@ public class GameLogic
         // 현재 상태(PlayerState 등)에게 시간을 계산하라고 전달
         _currentState?.OnUpdate(this);
     }
-}
 }

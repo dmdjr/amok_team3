@@ -1,7 +1,6 @@
 using UnityEngine;
-namespace Yejin
-{
-    public static class TicTacToeAI
+
+public static class TicTacToeAI
 {
     public static (int row, int col)? GetBestMove(Constants.PlayerType[,] board)
     {
@@ -127,5 +126,4 @@ namespace Yejin
         }
         return true;
     }
-}
 }
