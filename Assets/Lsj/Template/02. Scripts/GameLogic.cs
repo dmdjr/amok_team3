@@ -1,5 +1,5 @@
 using UnityEngine;
-using static TmpConstants;
+using static Constants;
 
 /// <summary>
 /// 역할 : 턴 전환, 마커 표시, 게임 결과 처리
@@ -46,10 +46,10 @@ public class GameLogic : MonoBehaviour
         _boardController.PlaceMarker(index, playerType);
     }
     
-    public void PlaceMarker(int index, PlayerType playerType){
-        var row = index / BOARD_SIZE;
-        var col = index % BOARD_SIZE;
-
+    public void PlaceMarker(int boardIndex, PlayerType playerType){
+        var row = boardIndex / BOARD_SIZE;
+        var col = boardIndex % BOARD_SIZE;
+        
         _board[row, col] = playerType;
     }
     
@@ -103,10 +103,16 @@ public class GameLogic : MonoBehaviour
     } 
     
     // 턴 변경
-    private void ChangeGameState()
+    public void ChangeGameState()
     {
-        // var changeState = _currentState == playerAState ? playerBState : playerAState;
-        // SetState(changeState);
+        // if (_currentState == playerAState)
+        // {
+        //     SetState(playerBState);
+        // }
+        // else
+        // {
+        //     SetState(playerAState);
+        // }
     }
 
     // 게임 결과 확인

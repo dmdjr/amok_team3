@@ -1,5 +1,5 @@
 using UnityEngine;
-using static TmpConstants;
+using static Constants;
 
 /// <summary>
 /// 테스트용 매니저
