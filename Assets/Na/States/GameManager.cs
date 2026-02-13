@@ -35,16 +35,16 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         _canvas = FindFirstObjectByType<Canvas>();
-        var blockController = FindFirstObjectByType<BlockController>();
-        if (blockController != null)
+        var boardController = FindFirstObjectByType<BoardController>();
+        if (boardController != null)
         {
-            blockController.InitBlocks();
+            boardController.InitBoard();
         }
 
         // GamePanelController 참조 가져오기
         // _gamePanelController = FindFirstObjectByType<GamePanelController>();
         // Game Logic 생성
-        _gameLogic = new GameLogic(_gameType, blockController);
+        // _gameLogic = new GameLogic(_gameType, boardController);
     }
 
     private void Update()

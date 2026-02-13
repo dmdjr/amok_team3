@@ -22,7 +22,7 @@ public class PlayerState : BaseState
         base.OnEnter(gameLogic);
         selectedIndex = -1;
         
-        gameLogic.blockController.onBlockClicked = (blockIndex) =>
+        gameLogic.BoardController.onBlockClicked = (blockIndex) =>
         {
             // 오목판이 클릭되었을 때 처리할 로직
             HandleMove(gameLogic, blockIndex);
@@ -52,7 +52,7 @@ public class PlayerState : BaseState
 
     public override void OnExit(GameLogic gameLogic)
     {
-        gameLogic.blockController.onBlockClicked = null;
+        gameLogic.BoardController.onBlockClicked = null;
         GameManager.Instance.onPlaceButtonClicked = null;
     }
 

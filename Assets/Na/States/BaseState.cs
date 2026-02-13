@@ -50,17 +50,17 @@ public abstract class BaseState
             gameLogic.PlaceMarker(index, playerType); // 마커 표시, 데이터 수정
             isTimerRunning = false; // 타이머 중지
 
-            var gameResult = gameLogic.CheckGameResult(); // 게임 결과 확인
-            if (gameResult == GameLogic.GameResult.None)
-            {
-                HandleNextTurn(gameLogic);
-                Debug.Log("턴 전환");
-            }
-            else
-            {
-                gameLogic.EndGame(gameResult);
-                Debug.Log("게임오버");
-            }
+            // var gameResult = gameLogic.CheckGameResult(); // 게임 결과 확인
+            // if (gameResult == GameLogic.GameResult.None)
+            // {
+            //     HandleNextTurn(gameLogic);
+            //     Debug.Log("턴 전환");
+            // }
+            // else
+            // {
+            //     gameLogic.EndGame(gameResult);
+            //     Debug.Log("게임오버");
+            // }
         }
         else // 착수가 불가능한 곳이면
         {
