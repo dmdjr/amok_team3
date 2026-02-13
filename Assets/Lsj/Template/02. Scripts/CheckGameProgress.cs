@@ -9,12 +9,11 @@ public static class CheckGameProgress
     }
     
     // “방금 둔 수” 기준 승리 체크(성능용)
-    private static bool CheckGameWin(PlayerType[,] board, int r, int c, PlayerType who, bool needExactFiveForBlack)
+    public static bool CheckGameWin(PlayerType who, PlayerType[,] board, int r, int c, bool needExactFiveForBlack)
     {
         if (who == PlayerType.None) return false;
 
         (int dr, int dc)[] dirs = { (1,0), (0,1), (1,1), (1,-1) };
-        int n = board.GetLength(0);
 
         foreach (var (dr, dc) in dirs)
         {
