@@ -3,11 +3,6 @@ using static Constants;
 
 public static class CheckGameProgress
 {
-    public static bool CheckGameWin(PlayerType playerType, PlayerType[,] board, int row, int col)
-    {
-        return false;
-    }
-    
     // “방금 둔 수” 기준 승리 체크(성능용)
     public static bool CheckGameWin(PlayerType who, PlayerType[,] board, int r, int c, bool needExactFiveForBlack)
     {
@@ -52,8 +47,11 @@ public static class CheckGameProgress
         return false;
     }
 
-    public static bool CheckReuju(PlayerType[,] board, int row, int col)
+    public static bool CheckRenjuViolate(PlayerType who, PlayerType[,] board, int row, int col)
     {
+        if (who == PlayerType.Player2 || who == PlayerType.None)
+            return false;
+        
         return false;
     }
 }

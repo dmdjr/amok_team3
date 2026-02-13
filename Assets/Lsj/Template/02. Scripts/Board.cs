@@ -49,7 +49,6 @@ public class Board : MonoBehaviour
         if (EventSystem.current.IsPointerOverGameObject())
             return;
         
-        Debug.Log($"{_blockIndex}번 보드가 눌림");
         _onBoardClicked?.Invoke(_blockIndex);
     }
 }
