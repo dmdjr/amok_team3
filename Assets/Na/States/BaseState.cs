@@ -44,23 +44,23 @@ public abstract class BaseState
     {
         // 착수 시도 (가능하면 true 반환)
         // 기존 틱택토에서는 비어있는 곳이면 true 반환하지만, 오목에서는 렌주룰이 추가됨
-        if (gameLogic.isPlaceable(index)) // *착수 가능 여부를 반환하는 함수
+        if (gameLogic.IsPlaceable(index, playerType)) // *착수 가능 여부를 반환하는 함수
         {
             gameLogic.DrawMarker(index, playerType);
             gameLogic.PlaceMarker(index, playerType); // 마커 표시, 데이터 수정
             isTimerRunning = false; // 타이머 중지
 
-            // var gameResult = gameLogic.CheckGameResult(); // 게임 결과 확인
-            // if (gameResult == GameLogic.GameResult.None)
-            // {
-            //     HandleNextTurn(gameLogic);
-            //     Debug.Log("턴 전환");
-            // }
-            // else
-            // {
-            //     gameLogic.EndGame(gameResult);
-            //     Debug.Log("게임오버");
-            // }
+            var gameResult = gameLogic.CheckGameResult(); // 게임 결과 확인
+            if (gameResult == GameLogic.GameResult.None)
+            {
+                HandleNextTurn(gameLogic);
+                Debug.Log("턴 전환");
+            }
+            else
+            {
+                gameLogic.EndGame(gameResult);
+                Debug.Log("게임오버");
+            }
         }
         else // 착수가 불가능한 곳이면
         {

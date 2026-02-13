@@ -42,7 +42,7 @@ public class PlayerState : BaseState
         if (selectedIndex != -1 && selectedIndex != index) gameLogic.RevertMarker(selectedIndex);
 
         selectedIndex = index;
-        if (gameLogic.isPlaceable(index))
+        if (gameLogic.IsPlaceable(index, _playerType))
         {
             // 착수 버튼 활성화
             // GameManager.Instance.EnablePlaceButton(true);
