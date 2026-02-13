@@ -18,7 +18,8 @@ public class GameLogic : MonoBehaviour
     
     // 블록 제어를 위한 블록 컨트롤러
     private BoardController _boardController;
-
+    public BoardController BoardController => _boardController;
+    
     // 결과 체크할 때 전달할 현재 놓을 Board 좌표
     private int row, col = -1;
     
