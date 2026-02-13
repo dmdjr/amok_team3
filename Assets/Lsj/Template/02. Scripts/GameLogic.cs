@@ -28,6 +28,15 @@ public class GameLogic
     // 결과 체크할 때 전달할 현재 놓을 Board 좌표
     private int row, col = -1;
     
+    // 게임 스탯 관련 변수
+    private bool isWin; // 승리 여부(false면 패배)
+    private bool isBlack; // 흑돌 여부(false면 백돌)
+    
+    private int totalMoveCount = 0; // 총 착수 수 (예: 흑30 + 백 29 = 59수) -> 최단, 최장 대국 기록용
+    private int myMoveCount = 0; // 내 착수 수 (평균 착수 횟수 기록용), 
+
+    private float myTurnTime; // 이번 게임에서 내가 쓴 총 시간 (평균 턴 시간 기록용)
+    
     //생성자
     public GameLogic(GameType gameType, BoardController boardController)
     {
@@ -35,23 +44,23 @@ public class GameLogic
 
         _board = new PlayerType[BOARD_SIZE, BOARD_SIZE];
         
-        // GameyType에 따른 초기화 작업 수행
+        // GameType에 따른 State 초기화
         switch (gameType)
         {
             case GameType.SinglePlay:
-                // 싱글 플레이어 모드 초기화 작업
+                // 싱글 플레이어 모드 초기화
                 playerAState = new PlayerState(true);
                 playerBState = new AIState(false);
                 
-                // 초기 상태 설정 (예 : 플레이어 A부터 시작)
+                // 초기 상태 설정 -> 플레이어A부터 시작
                 SetState(playerAState);
                 break;
             case GameType.DualPlay:
-                // 듀얼 플레이어 모드 초기화 작업
+                // 듀얼 플레이어 모드 초기화
                 playerAState = new PlayerState(true);
                 playerBState = new PlayerState(false);
                 
-                // 초기 상태 설정 (예 : 플레이어 A부터 시작)
+                // 초기 상태 설정 -> 플레이어A부터 시작
                 SetState(playerAState);
                 break;
         }
