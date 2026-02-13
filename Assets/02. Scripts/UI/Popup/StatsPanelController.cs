@@ -1,0 +1,6 @@
+using UnityEngine;
+
+public class StatsPanelController : PanelController
+{
+    // ≈Î∞Ë(text), »πµÊ«— πÓ¡ˆ(Scroll View)
+}

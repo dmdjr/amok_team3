@@ -630,7 +630,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3222960909297123634}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4049454868199190461}
+        m_TargetAssemblyTypeName: SelectMarkerPanelController, Assembly-CSharp
+        m_MethodName: OnClickCloseButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &4695969209781549016
 GameObject:
   m_ObjectHideFlags: 0
@@ -900,6 +912,8 @@ GameObject:
   - component: {fileID: 8576224353637287316}
   - component: {fileID: 6189670214304045726}
   - component: {fileID: 5893334160709881337}
+  - component: {fileID: 4049454868199190461}
+  - component: {fileID: 1073759625098770168}
   m_Layer: 5
   m_Name: Select Marker Panel
   m_TagString: Untagged
@@ -965,6 +979,32 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &4049454868199190461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6956575311073051405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6408ab288c729084eb556c8109741c68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectMarkerPanelController
+  panelTransform: {fileID: 6683939717065467878}
+  closeButton: {fileID: 4394871413224080474}
+--- !u!225 &1073759625098770168
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6956575311073051405}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &7477082994967599831
 GameObject:
   m_ObjectHideFlags: 0
