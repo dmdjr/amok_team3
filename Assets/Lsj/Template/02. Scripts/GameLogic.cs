@@ -83,6 +83,7 @@ public class GameLogic
     }
     #endregion
     
+    #region 마커 표시 관련
     // 마커 그리기
     public void DrawMarker(int index, PlayerType playerType)
     {
@@ -150,6 +151,7 @@ public class GameLogic
         // 현재 상태(PlayerState 등)에게 시간을 계산하라고 전달
         _currentState?.OnUpdate(this);
     } 
+    #endregion
     
     #region 게임 결과 처리 
     // 게임 결과 확인
