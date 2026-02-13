@@ -41,40 +41,67 @@ public class GameLogic : MonoBehaviour
     
     // 마커에 누가 놓았는지 기록 및 BoardController에 마커 착수 명령
     
-    public bool PlaceMarker(int boardIndex, PlayerType playerType)
+    public void DrawMarker(int index, PlayerType playerType)
     {
-        row = boardIndex / BOARD_SIZE;
-        col = boardIndex % BOARD_SIZE;
-        
-        //렌주룰 체크
-        if (playerType == PlayerType.Player2)
-        {
-            // 렌주룰에 위배되는지 확인, 위배는 true
-            if (CheckGameProgress.CheckReuju(_board, row, col))
-            {
-                // TODO : 못 놓는다는 UI 표시
-                return false;
-            }
-        }
-        
-        if (_board[row, col] != PlayerType.None)
-            return false;
-
-        _boardController.PlaceMarker(boardIndex, playerType);
-        _board[row, col] = playerType;
-
-        return true;
+        _boardController.PlaceMarker(index, playerType);
     }
     
-    public bool PreviewMarker(int boardIndex, PlayerType playerType)
-    {
-        int row = boardIndex / BOARD_SIZE;
-        int col = boardIndex % BOARD_SIZE;
-        
-        _boardController.PreviewMarker(boardIndex, playerType);
-        return true;
+    public void PlaceMarker(int index, PlayerType playerType){
+        var row = index / BOARD_SIZE;
+        var col = index % BOARD_SIZE;
+
+        _board[row, col] = playerType;
+    }
+    
+    // public bool PlaceMarker(int boardIndex, PlayerType playerType)
+    // {
+    //     row = boardIndex / BOARD_SIZE;
+    //     col = boardIndex % BOARD_SIZE;
+    //     
+    //     //렌주룰 체크
+    //     if (playerType == PlayerType.Player2)
+    //     {
+    //         // 렌주룰에 위배되는지 확인, 위배는 true
+    //         if (CheckGameProgress.CheckReuju(_board, row, col))
+    //         {
+    //             // TODO : 못 놓는다는 UI 표시
+    //             return false;
+    //         }
+    //     }
+    //     
+    //     if (_board[row, col] != PlayerType.None)
+    //         return false;
+    //
+    //     _boardController.PlaceMarker(boardIndex, playerType);
+    //     _board[row, col] = playerType;
+    //
+    //     return true;
+    // }
+    
+    public void RevertMarker(int index){
+        var row = index / BOARD_SIZE;
+        var col = index % BOARD_SIZE;
+
+        if (_board[row, col] == PlayerType.None)
+        {
+            _boardController.ClearMarker(index);
+        }
     }
 
+    public bool isPlaceable(int index)
+    {
+        var row = index / BOARD_SIZE;
+        var col = index % BOARD_SIZE;
+
+        return _board[row, col] == PlayerType.None;
+    }
+    
+    public void UpdateTick()
+    {
+        // 현재 상태(PlayerState 등)에게 시간을 계산하라고 전달
+        // _currentState?.OnUpdate(this);
+    } 
+    
     // 턴 변경
     private void ChangeGameState()
     {

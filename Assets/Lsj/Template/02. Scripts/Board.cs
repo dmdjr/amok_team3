@@ -41,24 +41,7 @@ public class Board : MonoBehaviour
                 break;
         }
     }
-
-    public void PreviewMarker(MarkerType markerType)
-    {
-        switch (markerType)
-        {
-            case MarkerType.None:
-                markerSpriteRenderer.sprite = null;
-                break;
-            case MarkerType.Black:
-                markerSpriteRenderer.sprite = blackSprite;
-                markerSpriteRenderer.color = new Color(1, 1, 1, 0.3f);
-                break;
-            case MarkerType.White:
-                markerSpriteRenderer.sprite = whiteSprite;
-                markerSpriteRenderer.color = new Color(1, 1, 1, 0.3f);
-                break;
-        }
-    }
+    
 
     // 마우스로 클릭 시
     public void OnMouseUpAsButton()

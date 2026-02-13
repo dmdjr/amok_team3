@@ -67,17 +67,9 @@ public class BoardController : MonoBehaviour
         }
     }
     
-    public void PreviewMarker(int boardIndex, PlayerType playerType)
+    public void ClearMarker(int blockIndex)
     {
-        switch (playerType)
-        {
-            case PlayerType.Player1:
-                boards[boardIndex].PreviewMarker(Board.MarkerType.White);
-                break;
-            case PlayerType.Player2:
-                boards[boardIndex].PreviewMarker(Board.MarkerType.Black);
-                break;
-        }
+        boards[blockIndex].SetMarker(Board.MarkerType.None);
+        
     }
-    
 }
