@@ -1,5 +1,5 @@
 using UnityEngine;
-using static TmpConstants;
+using static Constants;
 
 /// <summary>
 /// 역할 : 턴 전환, 마커 표시, 게임 결과 처리
@@ -39,17 +39,17 @@ public class GameLogic : MonoBehaviour
     //     _currentState.OnEnter(this);
     // }
     
-    // 마커에 누가 놓았는지 기록 및 BoardController에 마커 착수 명령
-    
+    // 마커 그리기
     public void DrawMarker(int index, PlayerType playerType)
     {
         _boardController.PlaceMarker(index, playerType);
     }
     
-    public void PlaceMarker(int index, PlayerType playerType){
-        var row = index / BOARD_SIZE;
-        var col = index % BOARD_SIZE;
-
+    // 착수 화겅이면 마커 데이터 수정
+    public void PlaceMarker(int boardIndex, PlayerType playerType){
+        row = boardIndex / BOARD_SIZE;
+        col = boardIndex % BOARD_SIZE;
+        
         _board[row, col] = playerType;
     }
     
@@ -78,21 +78,35 @@ public class GameLogic : MonoBehaviour
     //     return true;
     // }
     
+    
+    // 마커 표시 지우기
     public void RevertMarker(int index){
-        var row = index / BOARD_SIZE;
-        var col = index % BOARD_SIZE;
-
+        row = index / BOARD_SIZE;
+        col = index % BOARD_SIZE;
+        
         if (_board[row, col] == PlayerType.None)
         {
             _boardController.ClearMarker(index);
         }
     }
 
-    public bool isPlaceable(int index)
+    // 착수 가능 여부 확인 후, bool 반환
+    public bool IsPlaceable(int index, PlayerType playerType)
     {
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
 
+        //렌주룰 체크
+        if (playerType == PlayerType.Player1)
+        {
+            // 렌주룰에 위배되는지 확인, 위배는 true
+            if (CheckGameProgress.CheckReuju(_board, row, col))
+            {
+                // TODO : 못 놓는다는 UI 표시
+                return false;
+            }
+        }
+        
         return _board[row, col] == PlayerType.None;
     }
     
@@ -103,17 +117,23 @@ public class GameLogic : MonoBehaviour
     } 
     
     // 턴 변경
-    private void ChangeGameState()
+    public void ChangeGameState()
     {
-        // var changeState = _currentState == playerAState ? playerBState : playerAState;
-        // SetState(changeState);
+        // if (_currentState == playerAState)
+        // {
+        //     SetState(playerBState);
+        // }
+        // else
+        // {
+        //     SetState(playerAState);
+        // }
     }
 
     // 게임 결과 확인
-    private GameResult CheckGameResult()
+    public GameResult CheckGameResult()
     {
         // 승리 조건 확인 로직 구현
-        if (CheckGameProgress.CheckGameWin(PlayerType.Player1, _board, row, col))
+        if (CheckGameProgress.CheckGameWin(PlayerType.Player1, _board, row, col, true))
             return GameResult.Win;
 
         if (CheckGameProgress.CheckGameWin(PlayerType.Player2, _board, row, col))
@@ -121,7 +141,7 @@ public class GameLogic : MonoBehaviour
 
         if (CheckGameProgress.CheckGameDraw(_board, row, col))
             return GameResult.Draw;
-
+        
         return GameResult.None;
     }
 

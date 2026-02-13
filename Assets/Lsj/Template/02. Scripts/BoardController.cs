@@ -1,6 +1,6 @@
 using System;
 using UnityEngine;
-using static TmpConstants;
+using static Constants;
 
 public class BoardController : MonoBehaviour
 {
