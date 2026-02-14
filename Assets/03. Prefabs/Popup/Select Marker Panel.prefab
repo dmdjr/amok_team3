@@ -402,7 +402,7 @@ GameObject:
   - component: {fileID: 37264227840418271}
   - component: {fileID: 5619891429613367304}
   m_Layer: 5
-  m_Name: First Play
+  m_Name: Black Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -486,7 +486,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -510,7 +510,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 37264227840418271}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4049454868199190461}
+        m_TargetAssemblyTypeName: SelectMarkerPanelController, Assembly-CSharp
+        m_MethodName: OnClickSelectBlack
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &4394871413224080474
 GameObject:
   m_ObjectHideFlags: 0
@@ -900,7 +912,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5068624195278130230}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4049454868199190461}
+        m_TargetAssemblyTypeName: SelectMarkerPanelController, Assembly-CSharp
+        m_MethodName: OnClickConfirmButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &6956575311073051405
 GameObject:
   m_ObjectHideFlags: 0
@@ -993,6 +1017,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SelectMarkerPanelController
   panelTransform: {fileID: 6683939717065467878}
   closeButton: {fileID: 4394871413224080474}
+  blackButton: {fileID: 5619891429613367304}
+  whiteButton: {fileID: 6883290994745587649}
 --- !u!225 &1073759625098770168
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -1168,7 +1194,7 @@ GameObject:
   - component: {fileID: 6200968100624708123}
   - component: {fileID: 6883290994745587649}
   m_Layer: 5
-  m_Name: Second Play
+  m_Name: White Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1252,7 +1278,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -1276,4 +1302,16 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6200968100624708123}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4049454868199190461}
+        m_TargetAssemblyTypeName: SelectMarkerPanelController, Assembly-CSharp
+        m_MethodName: OnClickSelectWhite
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2

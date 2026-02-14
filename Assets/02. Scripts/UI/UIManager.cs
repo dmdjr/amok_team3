@@ -13,21 +13,23 @@ public class UIManager : UISingleton<UIManager>
 
     private Canvas canvas;
 
+    private GameType _gameType;
+    private MarkerColor _markerColor;
+
     protected override void OnSceneLoad(Scene scene, LoadSceneMode mode)
     {
+        // Scene 변경시 canvas 찾기
         canvas = FindFirstObjectByType<Canvas>();
     }
 
-    public void OpenSelectMarkerPanel() => OpenPanel<SelectMarkerPanelController>(selectMarkerPanel);
+    // 버튼 클릭시 프리팹 열기
     public void OpenSettingsPanel() => OpenPanel<SettingsPanelController>(settingsPanel);
     public void OpenStatsPanel() => OpenPanel<StatsPanelController>(statsPanel);
     public void OpenAchievementsPanel() => OpenPanel<AchievementsPanelController>(achievementsPanel);
-    public void OpenResultPanel() => OpenPanel<ResultPanelController>(resultPanel);
-    public void OpenConfirmPanel() => OpenPanel<ConfirmPanelController>(confirmPanel);
 
-    private void OpenPanel<T>(GameObject prefab) where T : PanelController
+    private T OpenPanel<T>(GameObject prefab) where T : PanelController
     {
-        if (canvas == null) return;
+        if (canvas == null) return null;
 
         GameObject gameObject = Instantiate(prefab, canvas.transform);
         RectTransform rectTransform = gameObject.GetComponent<RectTransform>();
@@ -35,6 +37,43 @@ public class UIManager : UISingleton<UIManager>
         if (gameObject.TryGetComponent<T>(out T controller))
         {
             controller.Show();
+            return controller;
         }
+        return null;
+    }
+
+    // AI, 2인 대국 버튼 클릭시
+    public void OpenSelectMarkerPanel(GameType gameType)
+    {
+        var controller = OpenPanel<SelectMarkerPanelController>(selectMarkerPanel);
+        controller?.Init(gameType);
+    }
+
+    // 확인 팝업창
+    public void OpenConfirmPanel(string message, ConfirmPanelController.OnConfirmButtonClicked onConfirmButtonClicked = null)
+    {
+        var controller = OpenPanel<ConfirmPanelController>(confirmPanel);
+        controller?.Show(message, onConfirmButtonClicked);        
+    }
+
+    // 결과 확인창
+    public void OpenResultPanel(string message, ResultPanelController.OnReplayButtonClicked replay)
+    {
+        var controller = OpenPanel<ResultPanelController>(resultPanel);
+        controller?.Show(message, replay);
+    }
+
+    // 게임씬 이동
+    public void ChangeToGameScene(GameType gameType, MarkerColor markerColor)
+    {
+        _gameType = gameType;
+        _markerColor = markerColor;
+        SceneManager.LoadScene("01. Game");
+    }
+
+    // 메인씬 이동
+    public void ChangeToMainScene()
+    {
+        SceneManager.LoadScene("00. Main");
     }
 }
