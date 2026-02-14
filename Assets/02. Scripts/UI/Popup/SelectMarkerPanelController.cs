@@ -1,18 +1,62 @@
 using UnityEngine;
+using UnityEngine.UI;
+using static Constants;
+
+public enum MarkerColor { None, Black, White }
 
 public class SelectMarkerPanelController : PanelController
 {
-    // 색 선택시
-    public void OnClickMarker()
+
+    [SerializeField] private Button blackButton; // 선공
+    [SerializeField] private Button whiteButton; // 후공
+
+    private MarkerColor selectedMarker;
+    private GameType gameType;
+
+    public void Init(GameType type)
     {
-        // 선택한 색의 영역 표시, 
+        gameType = type;
+    }
+
+    // 흑돌 선택
+    public void OnClickSelectBlack()
+    {
+        selectedMarker = MarkerColor.Black;
+        SelectedColor();
+    }
+
+    // 백돌 선택
+    public void OnClickSelectWhite()
+    {
+        selectedMarker = MarkerColor.White;
+        SelectedColor();
+    }
+
+    // 색 변경
+    public void SelectedColor()
+    {
+        blackButton.image.color = Color.white;
+        whiteButton.image.color = Color.white;
+
+        if (selectedMarker == MarkerColor.Black)
+        {
+            blackButton.image.color = Color.yellow;
+        }
+        else if (selectedMarker == MarkerColor.White)
+        {
+            whiteButton.image.color = Color.yellow;
+        }
     }
 
     public void OnClickConfirmButton()
     {
-        // 결정 버튼 누를 시 -> 팝업 숨기고 게임 시작(씬전환)
-
+        if (selectedMarker == MarkerColor.None)
+        {
+            Debug.Log("공격 순서를 선택해주세요");
+            return;
+        }
 
         Hide();
+        UIManager.Instance.ChangeToGameScene(gameType, selectedMarker);
     }
 }

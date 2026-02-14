@@ -143,8 +143,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC815\uB9D0 \uAE30\uAD8C/\uC885\uB8CC \uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?\n\uAC8C\uC784\uC744
-    \uC885\uB8CC\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
+  m_text: "\uC815\uB9D0 \uAE30\uAD8C \uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?\n\uAC8C\uC784\uC744
+    \uC885\uB8CC\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?\n\uB85C\uBE44\uB85C \uB3CC\uC544\uAC00\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
   m_sharedMaterial: {fileID: 5390158554812403406, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
@@ -336,7 +336,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5999357544671649595}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 7629974395805529175}
+        m_TargetAssemblyTypeName: ConfirmPanelController, Assembly-CSharp
+        m_MethodName: OnClickConfirmButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &3720653495652768150
 GameObject:
   m_ObjectHideFlags: 0
@@ -429,6 +441,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConfirmPanelController
   panelTransform: {fileID: 2300554035288168097}
   closeButton: {fileID: 8340584142678098950}
+  messageText: {fileID: 3280554499571306761}
+  confirmButton: {fileID: 7777844072271928805}
 --- !u!225 &430979077518171578
 CanvasGroup:
   m_ObjectHideFlags: 0
