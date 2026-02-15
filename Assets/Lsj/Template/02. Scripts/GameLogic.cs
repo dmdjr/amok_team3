@@ -29,13 +29,16 @@ public class GameLogic
     private int row, col = -1;
     
     // 게임 스탯 관련 변수
-    private bool isWin; // 승리 여부(false면 패배)
-    private bool isBlack; // 흑돌 여부(false면 백돌)
+    public bool isWin; // 승리 여부(false면 패배)
+    public bool isBlack; // 흑돌 여부(false면 백돌)
     
-    private int totalMoveCount = 0; // 총 착수 수 (예: 흑30 + 백 29 = 59수) -> 최단, 최장 대국 기록용
-    private int myMoveCount = 0; // 내 착수 수 (평균 착수 횟수 기록용), 
+    public int totalMoveCount = 0; // 총 착수 수 (예: 흑30 + 백 29 = 59수) -> 최단, 최장 대국 기록용
+    public int myMoveCount = 0; // 내 착수 수 (평균 착수 횟수 기록용), 
 
-    private float myTurnTime; // 이번 게임에서 내가 쓴 총 시간 (평균 턴 시간 기록용)
+    public float myTurnTime; // 이번 게임에서 내가 쓴 총 시간 (평균 턴 시간 기록용)
+    // 테스트용 임시 시간 변수
+    private float _testTimer;
+    
     
     //생성자
     public GameLogic(GameType gameType, BoardController boardController)
@@ -105,6 +108,17 @@ public class GameLogic
         col = boardIndex % BOARD_SIZE;
         
         _board[row, col] = playerType;
+        
+        // 착수 확정 시에 총 착수 수 증가
+        totalMoveCount++;
+        // '나'의 턴일 시, 나의 착수 수(myMoveCount) 증가 및 걸린 시간을 '내'가 쓴 총 시간(myTurnTime)에 추가
+        if (playerType == PlayerType.Player1)
+        {
+            myMoveCount++;
+            
+            // TODO : BaseState로부터 currentTimer를 받아와서 시간을 더해야 함.
+            myTurnTime += _testTimer;
+        }
     }
     
     public bool TestPlaceMarker(int boardIndex, PlayerType playerType)
@@ -168,7 +182,13 @@ public class GameLogic
     {
         // 승리 조건 확인 로직 구현
         if (CheckGameProgress.CheckGameWin(_currentPlayer, _board, row, col, true))
+        {
+            // '나'를 플레이어1(흑돌)이라고 가정하여 승리 여부와 흑돌 여부를 설정
+            isWin = _currentPlayer == PlayerType.Player1 ? true : false;
+            isBlack = isWin;
+            
             return _currentPlayer == PlayerType.Player1 ? GameResult.Win : GameResult.Lose;
+        }
 
         if (CheckGameProgress.CheckGameDraw(_board, row, col))
             return GameResult.Draw;
