@@ -47,6 +47,7 @@ public static class CheckGameProgress
         return false;
     }
 
+    // 렌주룰 위반인지 체크, 위반일 경우 true 반환 / 위반이 아닐 시 false 반환
     public static bool CheckRenjuViolate(PlayerType who, PlayerType[,] board, int row, int col)
     {
         if (who == PlayerType.Player2 || who == PlayerType.None)
