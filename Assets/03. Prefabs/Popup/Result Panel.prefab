@@ -120,7 +120,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8662836289260451582}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 7957614195036888864}
+        m_TargetAssemblyTypeName: ResultPanelController, Assembly-CSharp
+        m_MethodName: OnClickReplayButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1434269699092452146
 GameObject:
   m_ObjectHideFlags: 0
@@ -521,7 +533,8 @@ GameObject:
   - component: {fileID: 3332240604374630084}
   - component: {fileID: 7621871980804883491}
   - component: {fileID: 9149652517173059257}
-  - component: {fileID: 7963622166124795566}
+  - component: {fileID: 4027406163307643296}
+  - component: {fileID: 7957614195036888864}
   m_Layer: 5
   m_Name: Result Panel
   m_TagString: Untagged
@@ -587,7 +600,19 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &7963622166124795566
+--- !u!225 &4027406163307643296
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7595076808159152597}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &7957614195036888864
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -596,11 +621,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 7595076808159152597}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 012e0df90fcedc0459f544fea866b6f2, type: 3}
+  m_Script: {fileID: 11500000, guid: d54d93234195bd740b242e2402708101, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResultPanelController
   panelTransform: {fileID: 1735245293389905867}
   closeButton: {fileID: 8463447925322890454}
+  resultText: {fileID: 2127434819816461848}
+  replayButton: {fileID: 580920322619952760}
+  mainButton: {fileID: 4063646452544865606}
 --- !u!1 &7855309561877381513
 GameObject:
   m_ObjectHideFlags: 0
@@ -614,7 +642,7 @@ GameObject:
   - component: {fileID: 5479278447043084179}
   - component: {fileID: 4063646452544865606}
   m_Layer: 5
-  m_Name: Lobby Button
+  m_Name: Main Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -721,7 +749,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5479278447043084179}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 7957614195036888864}
+        m_TargetAssemblyTypeName: ResultPanelController, Assembly-CSharp
+        m_MethodName: OnClickMainButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &8280355131024805068
 GameObject:
   m_ObjectHideFlags: 0
@@ -979,9 +1019,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7963622166124795566}
+      - m_Target: {fileID: 7957614195036888864}
         m_TargetAssemblyTypeName: ResultPanelController, Assembly-CSharp
-        m_MethodName: OnclickCloseButton
+        m_MethodName: OnClickCloseButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
