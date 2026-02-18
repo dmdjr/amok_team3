@@ -472,8 +472,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uAC8C\uC784 \uC885\uB8CC"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
-  m_sharedMaterial: {fileID: 5390158554812403406, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
+  m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -823,8 +823,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uBC30\uACBD\uC74C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
-  m_sharedMaterial: {fileID: 5390158554812403406, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
+  m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -960,8 +960,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uD6A8\uACFC\uC74C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
-  m_sharedMaterial: {fileID: 5390158554812403406, guid: 941e731c1c048f547ab5173e3929501b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
+  m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1196,6 +1196,7 @@ GameObject:
   - component: {fileID: 5771074335329797071}
   - component: {fileID: 1044805837425807302}
   - component: {fileID: 4246621677688553598}
+  - component: {fileID: 1696480411041414541}
   m_Layer: 5
   m_Name: Settings Panel
   m_TagString: Untagged
@@ -1275,6 +1276,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SettingsPanelContorller
   panelTransform: {fileID: 4467905915274486779}
   closeButton: {fileID: 8951657708434822781}
+  exitButton: {fileID: 0}
+--- !u!225 &1696480411041414541
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7266859001797632918}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &7673104545799470573
 GameObject:
   m_ObjectHideFlags: 0

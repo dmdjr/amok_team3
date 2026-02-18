@@ -10,7 +10,7 @@ public class AchievementSlot : MonoBehaviour
     [SerializeField] private Image img_ProgressBar;    // 게이지 바 (Filled 타입이어야 함)
     [SerializeField] private TMP_Text txt_Progress;    // 진행도 텍스트 (100% or 0/1)
     
-    //아이콘 설정
+    //아이콘 설정 
     [SerializeField] private Image img_Icon;           // 아이콘 이미지 컴포넌트
     [SerializeField] private Sprite icon_Locked;       // 잠긴 아이콘 (회색)
     [SerializeField] private Sprite icon_Unlocked;     // 달성 아이콘 (컬러)
