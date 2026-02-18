@@ -111,6 +111,7 @@ public class GameLogic
         }
     }
     
+    // 테스트 용
     public bool TestPlaceMarker(int boardIndex, PlayerType playerType)
     {
         row = boardIndex / BOARD_SIZE;
@@ -150,7 +151,8 @@ public class GameLogic
         var col = index % BOARD_SIZE;
 
         // 렌주룰에 위배되는지 확인 후, 위배되었다면 false 반환
-        if (CheckGameProgress.CheckRenjuViolate(playerType, _board, row, col)) 
+        PlayerType[,] tmpBoard = (PlayerType[,])_board.Clone();
+        if (CheckGameProgress.CheckRenjuViolate(playerType, tmpBoard, row, col)) 
         {
             // TODO : 못 놓는다는 UI 표시
             return false;
