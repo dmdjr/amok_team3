@@ -3,7 +3,7 @@ using UnityEngine;
 public abstract class BaseState
 {
     // 타이머 기능
-    protected float timeLimit = 30f;      // 제한 시간 (기본 30초)
+    protected float timeLimit = 30f;      // 제한 시간
     protected float currentTimer;         // 현재 남은 시간
     protected bool isTimerRunning;        // 타이머 가동 여부
 
@@ -36,14 +36,11 @@ public abstract class BaseState
     public abstract void OnExit(GameLogic gameLogic);
     public abstract void HandleNextTurn(GameLogic gameLogic);
 
-    // 시간 초과 시 어떻게 할 것인지 자식 클래스(Player/AI)에서 정의
-    protected abstract void OnTimeout(GameLogic gameLogic);
+    protected abstract void OnTimeout(GameLogic gameLogic); // 시간 초과 시 어떻게 할 것인지 자식 클래스(Player/AI)에서 정의
 
     public void ProcessMove(GameLogic gameLogic, int index, Constants.PlayerType playerType)
     {
-        // 착수 시도 (가능하면 true 반환)
-        // 기존 틱택토에서는 비어있는 곳이면 true 반환하지만, 오목에서는 렌주룰이 추가됨
-        if (gameLogic.IsPlaceable(index, playerType)) // *착수 가능 여부를 반환하는 함수
+        if (gameLogic.IsPlaceable(index, playerType)) // 착수 가능 여부를 반환하는 함수
         {
             gameLogic.DrawMarker(index, playerType);
             gameLogic.PlaceMarker(index, playerType); // 마커 표시, 데이터 수정
