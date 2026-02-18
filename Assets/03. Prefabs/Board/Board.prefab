@@ -106,8 +106,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 9185100545972174240, guid: 8db103b07a40a274686b47d4ad50edc0, type: 3}
+  blackSprite: {fileID: -824027187401283259, guid: 1d4c2f83fa0a7074b887d6771b54ea0d, type: 3}
   markerSpriteRenderer: {fileID: 6034734450361825789}
 --- !u!61 &7802487646565045090
 BoxCollider2D:
