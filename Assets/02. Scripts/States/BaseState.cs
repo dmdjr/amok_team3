@@ -12,7 +12,6 @@ public abstract class BaseState
         // 상태 진입 시 타이머 초기화 및 시작
         currentTimer = timeLimit;
         isTimerRunning = true;
-        Debug.Log($"{this.GetType().Name} 시작 - 제한 시간: {timeLimit}초");
     }
 
     // 매 프레임 시간을 깎는 로직 (GameLogic의 UpdateTick에서 호출 필요)

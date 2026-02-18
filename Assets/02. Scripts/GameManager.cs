@@ -11,40 +11,44 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI timeText;
     [SerializeField] private GameType _gameType = GameType.DualPlay;
     public static GameManager Instance { get; private set; }
-    [SerializeField] private Button confirmButton;
+    [SerializeField] private Button placeButton;
     public Action onPlaceButtonClicked;
 
-    // 캔버스
     private Canvas _canvas;
     
-    // Game Logic
     private GameLogic _gameLogic;
-
-    // 게임의 종류 (싱글, 듀얼)
-    // private GameType _gameType;
 
     private void Awake()
     {
-        if (Instance == null)
+        if (Instance != null && Instance != this)
         {
-            Instance = this;
+            Destroy(gameObject);
+            return;
         }
-        confirmButton.onClick.AddListener(ConfirmButtonClicked);
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+
+        if (placeButton != null)
+        {
+            placeButton.onClick.AddListener(PlaceButtonClicked);
+        }
     }
 
     private void Start()
     {
         _canvas = FindFirstObjectByType<Canvas>();
+        
         var boardController = FindFirstObjectByType<BoardController>();
         if (boardController != null)
         {
             boardController.InitBoard();
+            // CreateBoard(boardController);   
+            _gameLogic = new GameLogic(_gameType, boardController);
         }
-
+        
         // GamePanelController 참조 가져오기
         // _gamePanelController = FindFirstObjectByType<GamePanelController>();
-        // Game Logic 생성
-        // _gameLogic = new GameLogic(_gameType, boardController);
     }
 
     private void Update()
@@ -65,8 +69,21 @@ public class GameManager : MonoBehaviour
         timeText.text = $"00:{timeRemaining:00.00}";
     }
 
-    private void ConfirmButtonClicked()
+    private void PlaceButtonClicked()
     {
         onPlaceButtonClicked?.Invoke();
     }
+
+    // public void CreateBoard(BoardController boardController)
+    // {
+    //     boardController.board = new Board[BOARD_SIZE * BOARD_SIZE];
+    //     for (int i = 0; i < BOARD_SIZE; i++)
+    //     {
+    //         for (int j = 0; j < BOARD_SIZE; j++)
+    //         {
+    //             int index = i * BOARD_SIZE + j;
+    //             boardController.board[index] = new Board(j, -i);
+    //         }
+    //     }
+    // }
 }
