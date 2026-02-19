@@ -2044,7 +2044,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   selectMarkerPanel: {fileID: 6956575311073051405, guid: 63f93938e4fc9c1418604a553b6c9b33, type: 3}
-  settingsPanel: {fileID: 7266859001797632918, guid: 5c7a23da64bd5874e99f9557ea956edc, type: 3}
+  settingsPanel: {fileID: 7266859001797632918, guid: 7d8c35c0cfb7d194dab578d505749982, type: 3}
   statsPanel: {fileID: 2687236143809134361, guid: ce1c56a6b77560347816a35b82d58231, type: 3}
   achievementsPanel: {fileID: 2687236143809134361, guid: c1f1027bf64e2e34da9a027ef3d0df41, type: 3}
   resultPanel: {fileID: 7595076808159152597, guid: c37c4cd8080353b43b83abc785cb4415, type: 3}
