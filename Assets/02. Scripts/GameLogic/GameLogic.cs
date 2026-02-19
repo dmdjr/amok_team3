@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using static Constants;
 
@@ -6,10 +7,11 @@ public class GameLogic
     // 게임의 결과             진행중, 승리, 패배, 무승부
     public enum GameResult { None, Win, Lose, Draw }
     
-    private PlayerType _currentPlayer;  // 현재 플레이어
+    private PlayerType _currentPlayer;  // 현재 턴인 플레이어
     // 결과 체크할 때 전달할 현재 놓을 Board 좌표
     private int row = -1; 
-    private int col = -1;      
+    private int col = -1;
+    private PlayerType _me;
     
     // ------------- 보드 ----------- 
     private PlayerType[,] _board;
@@ -61,6 +63,9 @@ public class GameLogic
                 SetState(PlayerAState);
                 break;
         }
+        
+        // '나'가 누구인지 초기화
+        _me = isBlackPlayer ? PlayerType.Player1 : PlayerType.Player2;
     }
     
     #region ----- 턴 전환 -----
@@ -108,11 +113,12 @@ public class GameLogic
         
         // 착수 확정 시에 총 착수 수 증가
         _currentTotalMoves++;
+        
         // '나'의 턴일 시, 나의 착수 수(myMoveCount) 증가 및 걸린 시간을 '내'가 쓴 총 시간(myTurnTime)에 추가
-        if (playerType == PlayerType.Player1)
+        if (playerType == _me)
         {
             _myMoveCount++;
-            
+
             // TODO : BaseState로부터 currentTimer를 받아와서 시간을 더해야 함.
             _totalMyThinkingTime += _testTimer;
         }
@@ -172,11 +178,12 @@ public class GameLogic
     // 게임오버 처리
     public void EndGame(GameResult gameResult)
     {
-        if (gameResult == GameResult.None)
-            return;
+        if (gameResult == GameResult.None) return;
 
-        // 게임 스탯 정보를 담는 클래스 생성 후, StatManager에 전달
-        bool amIWinner = gameResult == GameResult.Win;
+        // '나'의 승리 여부를 계산
+        bool amIWinner = _me == PlayerType.Player1 ? 
+            gameResult == GameResult.Win : 
+            gameResult == GameResult.Lose;
         GameOver(amIWinner);
         
         // 결과 메시지를 ResultPanel 팝업에 전달
@@ -193,18 +200,12 @@ public class GameLogic
                 resultStr = "무승부";
                 break;
         }
-        UIManager.Instance.OpenResultPanel(resultStr, () =>
-        {
-            // 현재 플레이어, 놓은 돌 위치, 보드 정보 및 보드 마커 초기화
-            _currentPlayer = PlayerType.Player1;
-            row = -1; col = -1;
-            BoardController.ResetBoard();
-            _board = new PlayerType[BOARD_SIZE, BOARD_SIZE];
-            // TODO : 턴 시간 표시 초기화 필요 (State쪽에서 구현 필요)
-        });
+
+        // 결과창 팝업 열기
+        UIManager.Instance.OpenResultPanel(resultStr, ResetGame);
     }
     
-    // 게임 종료
+    // 게임 스탯 정보를 담는 클래스 생성 후, StatManager에 전달
     public void GameOver(bool amIWinner)
     {
         global::GameResult result = new global::GameResult(
@@ -217,6 +218,22 @@ public class GameLogic
         
         // StatManager에게 정보 전달
         StatManager.Instance.ProcessGameResult(result);
+    }
+
+    // 게임 초기화
+    private void ResetGame()
+    {
+        // 현재 플레이어, 놓은 돌 위치 초기화
+        _currentPlayer = PlayerType.Player1;
+        row = -1; col = -1;
+        // 스탯 관련 변수 초기화
+        _currentTotalMoves = 0;
+        _myMoveCount = 0;
+        _totalMyThinkingTime = 0;
+        // 보드 정보 및 마커 초기화
+        BoardController.ResetBoard();
+        Array.Clear(_board, 0, BOARD_SIZE * BOARD_SIZE);
+        // TODO : 턴 시간 표시 UI 초기화 필요 (State쪽에서 구현 필요)
     }
     
     #endregion
