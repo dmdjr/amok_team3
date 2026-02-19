@@ -24,7 +24,7 @@ public class AIState : BaseState
 
         // AI의 착수 로직 호출
         var board = gameLogic.Board;
-        var result = TicTacToeAI.GetBestMove(board);
+        var result = SimpleAI.GetRandomMove(board);
         // var result = OmokAI.GetBestMove(board);
 
         // 착수 위치가 반환되면 착수 처리
