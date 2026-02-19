@@ -53,6 +53,13 @@ public class BoardController : MonoBehaviour
         
     }
     
+    // 보드 전체 초기화
+    public void ResetBoard()
+    {
+        foreach (var board in boards)
+            board.SetMarker(Board.MarkerType.None);
+    }
+    
     // 특정 보드 위치에 특정 플레이어 타입에 해당하는 돌을 놓게 board에게 명령
     public void PlaceMarker(int boardIndex, PlayerType playerType)
     {
@@ -67,9 +74,9 @@ public class BoardController : MonoBehaviour
         }
     }
     
+    // 특정 위치 마커 지우기
     public void ClearMarker(int blockIndex)
     {
         boards[blockIndex].SetMarker(Board.MarkerType.None);
-        
     }
 }
