@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using static Constants;
 
@@ -6,8 +7,11 @@ public class GameLogic
     // 게임의 결과             진행중, 승리, 패배, 무승부
     public enum GameResult { None, Win, Lose, Draw }
     
-    private PlayerType _currentPlayer;  // 현재 플레이어
-    private int row, col = -1;          // 결과 체크할 때 전달할 현재 놓을 Board 좌표
+    private PlayerType _currentPlayer;  // 현재 턴인 플레이어
+    // 결과 체크할 때 전달할 현재 놓을 Board 좌표
+    private int row = -1; 
+    private int col = -1;
+    private PlayerType _me;
     
     // ------------- 보드 ----------- 
     private PlayerType[,] _board;
@@ -24,18 +28,20 @@ public class GameLogic
     public BaseState PlayerBState { get; private set; }
     
     // ------------- 게임 스탯 관련 변수 ----------- 
-    public bool isBlackPlayer;          // 흑돌 여부(false면 백돌)
+    private bool _isBlackPlayer;          // 흑돌 여부(false면 백돌)
     
-    public int currentTotalMoves = 0;   // 총 착수 수
-    public int myMoveCount = 0;         // 내 착수 수
+    private int _currentTotalMoves = 0;   // 총 착수 수
+    private int _myMoveCount = 0;         // 내 착수 수
 
-    public float totalMyThinkingTime;   // 이번 게임에서 내가 쓴 총 시간
+    private float _totalMyThinkingTime;   // 이번 게임에서 내가 쓴 총 시간
     private float _testTimer;           // ***** 삭제 예정 *****  -> 테스트용 임시 시간 변수
     
     
     //생성자
-    public GameLogic(GameType gameType, BoardController boardController)
+    public GameLogic(GameType gameType, BoardController boardController, bool isBlackPlayer = true)
     {
+        // 받아온 플레이어 정보와 보드 정보로 초기화
+        _isBlackPlayer = isBlackPlayer;
         _boardController = boardController;
 
         // 보드 초기화
@@ -45,8 +51,8 @@ public class GameLogic
         switch (gameType)
         {
             case GameType.SinglePlay:
-                PlayerAState = new PlayerState(true);
-                PlayerBState = new AIState(false);
+                PlayerAState = isBlackPlayer ? new PlayerState(true) : new AIState(true);
+                PlayerBState = isBlackPlayer ? new AIState(false) : new PlayerState(false);
                 
                 SetState(PlayerAState);
                 break;
@@ -57,9 +63,13 @@ public class GameLogic
                 SetState(PlayerAState);
                 break;
         }
+        
+        // '나'가 누구인지 초기화
+        _me = isBlackPlayer ? PlayerType.Player1 : PlayerType.Player2;
     }
     
     #region ----- 턴 전환 -----
+    
     // 턴 전환 시 호출 
     public void SetState(BaseState newState)
     {
@@ -83,9 +93,11 @@ public class GameLogic
             SetState(PlayerAState);
         }
     }
+    
     #endregion
     
     #region ----- 마커 표시 관련 ----- 
+    
     // 마커 그리기
     public void DrawMarker(int index, PlayerType playerType)
     {
@@ -100,37 +112,16 @@ public class GameLogic
         _board[row, col] = playerType;
         
         // 착수 확정 시에 총 착수 수 증가
-        currentTotalMoves++;
+        _currentTotalMoves++;
+        
         // '나'의 턴일 시, 나의 착수 수(myMoveCount) 증가 및 걸린 시간을 '내'가 쓴 총 시간(myTurnTime)에 추가
-        if (playerType == PlayerType.Player1)
+        if (playerType == _me)
         {
-            myMoveCount++;
-            
+            _myMoveCount++;
+
             // TODO : BaseState로부터 currentTimer를 받아와서 시간을 더해야 함.
-            totalMyThinkingTime += _testTimer;
+            _totalMyThinkingTime += _testTimer;
         }
-    }
-    
-    // 테스트 용
-    public bool TestPlaceMarker(int boardIndex, PlayerType playerType)
-    {
-        row = boardIndex / BOARD_SIZE;
-        col = boardIndex % BOARD_SIZE;
-        
-        // 렌주룰에 위배되는지 확인, 위배는 true
-        if (CheckGameProgress.CheckRenjuViolate(playerType, _board, row, col)) 
-        {
-            // TODO : 못 놓는다는 UI 표시
-            return false;
-        }
-        
-        if (_board[row, col] != PlayerType.None)
-            return false;
-    
-        _boardController.PlaceMarker(boardIndex, playerType);
-        _board[row, col] = playerType;
-    
-        return true;
     }
     
     // 마커 표시 지우기
@@ -166,9 +157,11 @@ public class GameLogic
         // 현재 상태(PlayerState 등)에게 시간을 계산하라고 전달
         _currentState?.OnUpdate(this);
     } 
+    
     #endregion
     
     #region ----- 게임 결과 처리 -----
+    
     // 게임 결과 확인
     public GameResult CheckGameResult()
     {
@@ -185,14 +178,15 @@ public class GameLogic
     // 게임오버 처리
     public void EndGame(GameResult gameResult)
     {
-        if (gameResult == GameResult.None)
-            return;
+        if (gameResult == GameResult.None) return;
 
-        // 게임 스탯 정보를 담는 클래스 생성 후, StatManager에 전달
-        bool amIWinner = gameResult == GameResult.Win;
-        isBlackPlayer = amIWinner;
+        // '나'의 승리 여부를 계산
+        bool amIWinner = _me == PlayerType.Player1 ? 
+            gameResult == GameResult.Win : 
+            gameResult == GameResult.Lose;
         GameOver(amIWinner);
         
+        // 결과 메시지를 ResultPanel 팝업에 전달
         string resultStr = "";
         switch (gameResult)
         {
@@ -206,26 +200,41 @@ public class GameLogic
                 resultStr = "무승부";
                 break;
         }
-        
-        // GameManager.Instance.OpenConfirmPanel(resultStr, () =>
-        // {
-        //     GameManager.Instance.ChangeToMainScene();
-        // });
+
+        // 결과창 팝업 열기
+        UIManager.Instance.OpenResultPanel(resultStr, ResetGame);
     }
     
-    // 게임 종료
+    // 게임 스탯 정보를 담는 클래스 생성 후, StatManager에 전달
     public void GameOver(bool amIWinner)
     {
         global::GameResult result = new global::GameResult(
-            amIWinner,         // 승리 여부
-            isBlackPlayer,          // 흑돌 여부
-            currentTotalMoves,      // 전체 착수 수 (변수)
-            myMoveCount,            // 내가 둔 수 (변수)
-            totalMyThinkingTime     // 내가 쓴 총 시간 (변수)
+            amIWinner,          // 승리 여부
+            _isBlackPlayer,          // 흑돌 여부
+            _currentTotalMoves,      // 전체 착수 수 (변수)
+            _myMoveCount,            // 내가 둔 수 (변수)
+            _totalMyThinkingTime     // 내가 쓴 총 시간 (변수)
         );
         
         // StatManager에게 정보 전달
         StatManager.Instance.ProcessGameResult(result);
     }
+
+    // 게임 초기화
+    private void ResetGame()
+    {
+        // 현재 플레이어, 놓은 돌 위치 초기화
+        _currentPlayer = PlayerType.Player1;
+        row = -1; col = -1;
+        // 스탯 관련 변수 초기화
+        _currentTotalMoves = 0;
+        _myMoveCount = 0;
+        _totalMyThinkingTime = 0;
+        // 보드 정보 및 마커 초기화
+        BoardController.ResetBoard();
+        Array.Clear(_board, 0, BOARD_SIZE * BOARD_SIZE);
+        // TODO : 턴 시간 표시 UI 초기화 필요 (State쪽에서 구현 필요)
+    }
+    
     #endregion
 }

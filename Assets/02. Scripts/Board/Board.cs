@@ -25,7 +25,7 @@ public class Board : MonoBehaviour
         _onBoardClicked = onBoardClicked;
     }
     
-    // 마커 설정 (착수)
+    // 마커 설정 (착수 및 지우기)
     public void SetMarker(MarkerType markerType)
     {
         switch (markerType)
@@ -42,7 +42,6 @@ public class Board : MonoBehaviour
         }
     }
     
-
     // 마우스로 클릭 시
     public void OnMouseUpAsButton()
     {
