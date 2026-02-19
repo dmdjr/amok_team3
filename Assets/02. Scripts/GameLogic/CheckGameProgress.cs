@@ -1,5 +1,3 @@
-using Unity.Collections.LowLevel.Unsafe;
-using UnityEngine;
 using static Constants;
 
 public static class CheckGameProgress
@@ -62,6 +60,8 @@ public static class CheckGameProgress
     {
         if (who == PlayerType.Player2 || who == PlayerType.None)
             return false;
+
+        board[row, col] = who;
 
         int doubleThreeCount = 0, doubleFourCount = 0;
         (int dr, int dc)[] dirs = { (1,0), (0,1), (1,1), (1,-1) };

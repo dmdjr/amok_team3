@@ -7,7 +7,9 @@ public class GameLogic
     public enum GameResult { None, Win, Lose, Draw }
     
     private PlayerType _currentPlayer;  // 현재 플레이어
-    private int row, col = -1;          // 결과 체크할 때 전달할 현재 놓을 Board 좌표
+    // 결과 체크할 때 전달할 현재 놓을 Board 좌표
+    private int row = -1; 
+    private int col = -1;      
     
     // ------------- 보드 ----------- 
     private PlayerType[,] _board;
@@ -111,28 +113,6 @@ public class GameLogic
         }
     }
     
-    // 테스트 용
-    public bool TestPlaceMarker(int boardIndex, PlayerType playerType)
-    {
-        row = boardIndex / BOARD_SIZE;
-        col = boardIndex % BOARD_SIZE;
-        
-        // 렌주룰에 위배되는지 확인, 위배는 true
-        if (CheckGameProgress.CheckRenjuViolate(playerType, _board, row, col)) 
-        {
-            // TODO : 못 놓는다는 UI 표시
-            return false;
-        }
-        
-        if (_board[row, col] != PlayerType.None)
-            return false;
-    
-        _boardController.PlaceMarker(boardIndex, playerType);
-        _board[row, col] = playerType;
-    
-        return true;
-    }
-    
     // 마커 표시 지우기
     public void RevertMarker(int index){
         row = index / BOARD_SIZE;
@@ -193,6 +173,7 @@ public class GameLogic
         isBlackPlayer = amIWinner;
         GameOver(amIWinner);
         
+        // 결과 메시지를 ResultPanel 팝업에 전달
         string resultStr = "";
         switch (gameResult)
         {
@@ -206,11 +187,15 @@ public class GameLogic
                 resultStr = "무승부";
                 break;
         }
-        
-        // GameManager.Instance.OpenConfirmPanel(resultStr, () =>
-        // {
-        //     GameManager.Instance.ChangeToMainScene();
-        // });
+        UIManager.Instance.OpenResultPanel(resultStr, () =>
+        {
+            // 현재 플레이어, 놓은 돌 위치, 보드 정보 및 보드 마커 초기화
+            _currentPlayer = PlayerType.Player1;
+            row = -1; col = -1;
+            BoardController.ResetBoard();
+            _board = new PlayerType[BOARD_SIZE, BOARD_SIZE];
+            // TODO : 턴 시간 표시 초기화 필요 (State쪽에서 구현 필요)
+        });
     }
     
     // 게임 종료

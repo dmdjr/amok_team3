@@ -21,7 +21,7 @@ public class TestManager : MonoBehaviour
 
     private void OnClickMarker(int index)
     {
-        _gameLogic.TestPlaceMarker(index, playerType);
+        //_gameLogic.TestPlaceMarker(index, playerType);
         playerType = playerType == PlayerType.Player1 ? PlayerType.Player2 : PlayerType.Player1;
         _gameLogic.CheckGameResult();
     }
