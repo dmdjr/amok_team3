@@ -2433,8 +2433,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6204981790959855372}
 --- !u!212 &29141481071362509
 SpriteRenderer:
@@ -2507,8 +2507,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6246452700687188686}
 --- !u!4 &38241857981482994
 Transform:
@@ -3093,8 +3093,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6091288331692304590}
 --- !u!212 &191992924555232883
 SpriteRenderer:
@@ -3262,8 +3262,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6124538820537034940}
 --- !u!1 &206415376696749107
 GameObject:
@@ -3340,8 +3340,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6138089508587084617}
 --- !u!61 &218575869085494360
 BoxCollider2D:
@@ -3433,8 +3433,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6158285831236578953}
 --- !u!4 &242787127118166544
 Transform:
@@ -3583,8 +3583,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6170304270760283827}
 --- !u!212 &260150844633405351
 SpriteRenderer:
@@ -3703,8 +3703,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6192200519220625285}
 --- !u!212 &278408671687766011
 SpriteRenderer:
@@ -4055,8 +4055,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5933694412390128586}
 --- !u!114 &326150357038084554
 MonoBehaviour:
@@ -4070,8 +4070,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5957685992900201981}
 --- !u!1 &327526270186819541
 GameObject:
@@ -4471,8 +4471,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6027177206024364805}
 --- !u!1 &402689060933458180
 GameObject:
@@ -4503,8 +4503,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6019993826925386394}
 --- !u!114 &411462325773969875
 MonoBehaviour:
@@ -4518,8 +4518,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6025399671383037412}
 --- !u!212 &417413139010450497
 SpriteRenderer:
@@ -5157,8 +5157,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5869454158499115956}
 --- !u!212 &532240682376232007
 SpriteRenderer:
@@ -5295,8 +5295,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5895123938290317639}
 --- !u!1 &579378418174339061
 GameObject:
@@ -5373,8 +5373,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6803943200110447036}
 --- !u!212 &600542281022826286
 SpriteRenderer:
@@ -5769,8 +5769,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6893142089824511327}
 --- !u!4 &700943043415437909
 Transform:
@@ -6231,8 +6231,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6713124862320557659}
 --- !u!114 &809458725837825241
 MonoBehaviour:
@@ -6246,8 +6246,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6706015639747385582}
 --- !u!1 &809725214910207872
 GameObject:
@@ -6503,8 +6503,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6768494396426017163}
 --- !u!1 &849293825493206116
 GameObject:
@@ -6600,8 +6600,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6497966321598491308}
 --- !u!212 &879484992607222449
 SpriteRenderer:
@@ -6980,8 +6980,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6542759874297010903}
 --- !u!212 &938342196887966664
 SpriteRenderer:
@@ -7054,8 +7054,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6567565411546192380}
 --- !u!1 &946242519284661961
 GameObject:
@@ -7179,8 +7179,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6581300602497414069}
 --- !u!4 &981496348652747619
 Transform:
@@ -7210,8 +7210,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6623956477086713850}
 --- !u!1 &993253012200586959
 GameObject:
@@ -7352,8 +7352,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6616861890643312813}
 --- !u!212 &1015496705052257386
 SpriteRenderer:
@@ -7963,8 +7963,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6460851845439566140}
 --- !u!1 &1119808400207036087
 GameObject:
@@ -8164,8 +8164,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5055339888548017302}
 --- !u!1 &1154002633168356255
 GameObject:
@@ -8367,8 +8367,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5066933938866585735}
 --- !u!4 &1188859874375249546
 Transform:
@@ -8472,8 +8472,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5080507907355764558}
 --- !u!212 &1201315952031925665
 SpriteRenderer:
@@ -8592,8 +8592,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5088698524837332379}
 --- !u!61 &1214010906466536541
 BoxCollider2D:
@@ -8653,8 +8653,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5098201291131170495}
 --- !u!212 &1221631526218926567
 SpriteRenderer:
@@ -8727,8 +8727,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5102640620304930773}
 --- !u!212 &1231004294865968286
 SpriteRenderer:
@@ -8801,8 +8801,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5116665643962495192}
 --- !u!212 &1242015250842704909
 SpriteRenderer:
@@ -8892,8 +8892,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5150326072294395366}
 --- !u!1 &1260137526046535357
 GameObject:
@@ -9040,8 +9040,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5183939960816502008}
 --- !u!1 &1288781297473836774
 GameObject:
@@ -9493,8 +9493,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4964366820624315073}
 --- !u!212 &1357924242870860298
 SpriteRenderer:
@@ -10461,8 +10461,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4800213010996742126}
 --- !u!1 &1493579380166103947
 GameObject:
@@ -10634,8 +10634,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4816392056361612680}
 --- !u!212 &1514676602262089057
 SpriteRenderer:
@@ -10771,8 +10771,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4834726818558248132}
 --- !u!1 &1536387147350038401
 GameObject:
@@ -10973,8 +10973,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4850699330658223454}
 --- !u!61 &1548532795199879977
 BoxCollider2D:
@@ -11093,8 +11093,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4880616490658342638}
 --- !u!4 &1564271871305585234
 Transform:
@@ -11917,8 +11917,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4713690368416704356}
 --- !u!61 &1678510381774306018
 BoxCollider2D:
@@ -12063,8 +12063,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4731145999686498487}
 --- !u!114 &1710601713223838443
 MonoBehaviour:
@@ -12078,8 +12078,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4725979066864080604}
 --- !u!212 &1721750030298947065
 SpriteRenderer:
@@ -12379,8 +12379,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5651137269311078043}
 --- !u!1 &1754178788506852841
 GameObject:
@@ -12569,8 +12569,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5693624802220267721}
 --- !u!212 &1823580673157563112
 SpriteRenderer:
@@ -12643,8 +12643,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5713571612969181956}
 --- !u!4 &1833400353859713623
 Transform:
@@ -13099,8 +13099,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5502904073829935234}
 --- !u!4 &1912577624433632355
 Transform:
@@ -13332,8 +13332,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5550438602639796563}
 --- !u!1 &1963946274991247299
 GameObject:
@@ -13943,8 +13943,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5333065734129967729}
 --- !u!1 &2038545989185954827
 GameObject:
@@ -13996,8 +13996,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5382733993675341869}
 --- !u!114 &2072678423262526454
 MonoBehaviour:
@@ -14011,8 +14011,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5397821260959958977}
 --- !u!212 &2073503642393022530
 SpriteRenderer:
@@ -14894,8 +14894,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5453063278631195073}
 --- !u!1 &2127943068077583318
 GameObject:
@@ -15287,8 +15287,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5233508648877659287}
 --- !u!1 &2200780555075858910
 GameObject:
@@ -15431,8 +15431,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5257752113647775002}
 --- !u!1 &2225754975005645470
 GameObject:
@@ -15574,8 +15574,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5292442248444388435}
 --- !u!212 &2259189447738374659
 SpriteRenderer:
@@ -15667,8 +15667,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5284359181536884742}
 --- !u!61 &2273647534093177089
 BoxCollider2D:
@@ -15994,8 +15994,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 5330619447324216466}
 --- !u!1 &2298518516692825057
 GameObject:
@@ -16316,8 +16316,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8509401885356896944}
 --- !u!4 &2331905896725869171
 Transform:
@@ -16827,8 +16827,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8623296217527877840}
 --- !u!1 &2416135077449797564
 GameObject:
@@ -16891,8 +16891,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8625415027721695380}
 --- !u!61 &2424153706541644699
 BoxCollider2D:
@@ -17147,8 +17147,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8372278878228231565}
 --- !u!4 &2463075412472467923
 Transform:
@@ -17177,8 +17177,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8391049129728347592}
 --- !u!4 &2480462255270953235
 Transform:
@@ -18802,8 +18802,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8349495280745116546}
 --- !u!114 &2739943546909216083
 MonoBehaviour:
@@ -18817,8 +18817,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8083248841129324900}
 --- !u!114 &2744022439465918531
 MonoBehaviour:
@@ -18832,8 +18832,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8088449551229066356}
 --- !u!4 &2749569575416151509
 Transform:
@@ -18922,8 +18922,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8118157618499508188}
 --- !u!1 &2776458231919690330
 GameObject:
@@ -19015,8 +19015,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8120891875130531115}
 --- !u!4 &2781873565852899351
 Transform:
@@ -19168,8 +19168,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8173449121811433669}
 --- !u!114 &2834700674083909885
 MonoBehaviour:
@@ -19183,8 +19183,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8177880392052296906}
 --- !u!1 &2842672858256295212
 GameObject:
@@ -19386,8 +19386,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8198442020460010776}
 --- !u!61 &2880226680659818826
 BoxCollider2D:
@@ -19552,8 +19552,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 9102959440806067338}
 --- !u!114 &2919326941845342811
 MonoBehaviour:
@@ -19567,8 +19567,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 9126759870028543596}
 --- !u!212 &2935478764088627325
 SpriteRenderer:
@@ -19921,8 +19921,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 9194300644511969963}
 --- !u!114 &3006232678499497965
 MonoBehaviour:
@@ -19936,8 +19936,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 9192695028506299354}
 --- !u!212 &3006316885851651453
 SpriteRenderer:
@@ -20552,8 +20552,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8972020987436210402}
 --- !u!4 &3080132597369502245
 Transform:
@@ -20582,8 +20582,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8977275856691822810}
 --- !u!212 &3090995248358965811
 SpriteRenderer:
@@ -20904,8 +20904,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 9055069090397381050}
 --- !u!61 &3141337759525840917
 BoxCollider2D:
@@ -21151,8 +21151,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 9068374144493460528}
 --- !u!1 &3167116205906566450
 GameObject:
@@ -21200,8 +21200,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8806073889057787104}
 --- !u!1 &3190237405424375125
 GameObject:
@@ -21371,8 +21371,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8815801192998139465}
 --- !u!114 &3218895233907519096
 MonoBehaviour:
@@ -21386,8 +21386,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8827226745393205839}
 --- !u!1 &3222209285557300006
 GameObject:
@@ -21479,8 +21479,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8858572819726297930}
 --- !u!61 &3232700993997357064
 BoxCollider2D:
@@ -21540,8 +21540,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8846309049999353879}
 --- !u!212 &3244676840034381505
 SpriteRenderer:
@@ -22069,8 +22069,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8882300441265268778}
 --- !u!212 &3287951948521763879
 SpriteRenderer:
@@ -22636,8 +22636,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8750672314039590806}
 --- !u!61 &3412673333565419326
 BoxCollider2D:
@@ -23182,8 +23182,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7404244368974220878}
 --- !u!114 &3525581670132579012
 MonoBehaviour:
@@ -23197,8 +23197,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7405652835642984179}
 --- !u!212 &3537993751863690270
 SpriteRenderer:
@@ -23345,8 +23345,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7422918174467896600}
 --- !u!212 &3544257787201979557
 SpriteRenderer:
@@ -23419,8 +23419,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7426803035236655092}
 --- !u!212 &3549948934073523506
 SpriteRenderer:
@@ -23895,8 +23895,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7222900832384007551}
 --- !u!212 &3611011417335484792
 SpriteRenderer:
@@ -24306,8 +24306,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7308962489388980049}
 --- !u!1 &3695070442925678874
 GameObject:
@@ -24429,8 +24429,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7314268130145290379}
 --- !u!212 &3727641607986254816
 SpriteRenderer:
@@ -25267,8 +25267,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7162109687209502515}
 --- !u!4 &3843954721273287099
 Transform:
@@ -25527,8 +25527,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7190753834294175062}
 --- !u!4 &3885240614588953721
 Transform:
@@ -25557,8 +25557,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6927524289788932154}
 --- !u!4 &3899207148496694863
 Transform:
@@ -25588,8 +25588,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6924974889282145447}
 --- !u!4 &3905287413809715262
 Transform:
@@ -25618,8 +25618,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 6938715688992339027}
 --- !u!4 &3919738562304072286
 Transform:
@@ -26053,8 +26053,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7030097982269324062}
 --- !u!4 &4015598951271030283
 Transform:
@@ -26173,8 +26173,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7058962475956391197}
 --- !u!114 &4028219281204325927
 MonoBehaviour:
@@ -26188,8 +26188,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7047104024325919248}
 --- !u!4 &4040155908078028034
 Transform:
@@ -26750,8 +26750,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 8008698974573419699}
 --- !u!212 &4116530998186772177
 SpriteRenderer:
@@ -27128,8 +27128,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7792207635317644165}
 --- !u!114 &4184166711564211405
 MonoBehaviour:
@@ -27143,8 +27143,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7798667379012053242}
 --- !u!1 &4185369671687876025
 GameObject:
@@ -27456,8 +27456,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7847605292874234979}
 --- !u!4 &4241266257843363096
 Transform:
@@ -27683,8 +27683,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7856761052184225983}
 --- !u!212 &4275046254283740717
 SpriteRenderer:
@@ -27803,8 +27803,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7903094897707530891}
 --- !u!114 &4291739718078380219
 MonoBehaviour:
@@ -27818,8 +27818,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7900467499458823308}
 --- !u!4 &4294680113825532696
 Transform:
@@ -27908,8 +27908,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7898775542522712702}
 --- !u!212 &4303463864829262510
 SpriteRenderer:
@@ -28001,8 +28001,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7918577443182420492}
 --- !u!212 &4314242882062298203
 SpriteRenderer:
@@ -28311,8 +28311,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7646635082120364360}
 --- !u!1 &4338472561196705343
 GameObject:
@@ -28496,8 +28496,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7691655382249340602}
 --- !u!1 &4373111172617769017
 GameObject:
@@ -28528,8 +28528,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7709812471343416546}
 --- !u!4 &4390343703140193256
 Transform:
@@ -29034,8 +29034,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7506686658294649477}
 --- !u!114 &4473028013401678472
 MonoBehaviour:
@@ -29049,8 +29049,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7509797023039725247}
 --- !u!212 &4480633258971449565
 SpriteRenderer:
@@ -29123,8 +29123,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7501131925645349616}
 --- !u!212 &4488658142497870727
 SpriteRenderer:
@@ -29521,8 +29521,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 7586527901694807160}
 --- !u!1 &4570872508514775881
 GameObject:
@@ -29769,8 +29769,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1601801594054694661}
 --- !u!114 &4623175650895452562
 MonoBehaviour:
@@ -29784,8 +29784,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1586280953333409189}
 --- !u!4 &4636585913750171109
 Transform:
@@ -29815,8 +29815,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1618614637820867167}
 --- !u!61 &4640024018917581125
 BoxCollider2D:
@@ -30327,8 +30327,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1727878618030753771}
 --- !u!4 &4754930725044855937
 Transform:
@@ -30653,8 +30653,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1472650840166482570}
 --- !u!1 &4775950800217250399
 GameObject:
@@ -30733,8 +30733,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1460546569566455936}
 --- !u!1 &4791666212031600802
 GameObject:
@@ -31111,8 +31111,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1514676602262089057}
 --- !u!212 &4845314002029830966
 SpriteRenderer:
@@ -31259,8 +31259,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1540946608501914516}
 --- !u!212 &4850699330658223454
 SpriteRenderer:
@@ -31627,8 +31627,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1553302857863370519}
 --- !u!1 &4879756563505242411
 GameObject:
@@ -31796,8 +31796,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1575933764448827883}
 --- !u!4 &4910086715536867625
 Transform:
@@ -32066,8 +32066,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1369033733601544709}
 --- !u!4 &4960073748467248108
 Transform:
@@ -32155,8 +32155,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1357924242870860298}
 --- !u!114 &4972037340638549664
 MonoBehaviour:
@@ -32170,8 +32170,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1381323345726876311}
 --- !u!61 &4978825208693883349
 BoxCollider2D:
@@ -32404,8 +32404,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1418144584323898513}
 --- !u!1 &5009503779230235622
 GameObject:
@@ -32640,8 +32640,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1182855445665968572}
 --- !u!212 &5066933938866585735
 SpriteRenderer:
@@ -32733,8 +32733,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1201315952031925665}
 --- !u!212 &5080507907355764558
 SpriteRenderer:
@@ -33121,8 +33121,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1221631526218926567}
 --- !u!212 &5107745849239691141
 SpriteRenderer:
@@ -33332,8 +33332,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1242015250842704909}
 --- !u!4 &5128936340956263769
 Transform:
@@ -33362,8 +33362,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1231004294865968286}
 --- !u!1 &5133712688759614359
 GameObject:
@@ -34044,8 +34044,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2183157676800452017}
 --- !u!114 &5222124981409983795
 MonoBehaviour:
@@ -34059,8 +34059,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2185368271616643332}
 --- !u!1 &5227083983325455706
 GameObject:
@@ -34199,8 +34199,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2230208481494363360}
 --- !u!1 &5254744746041430931
 GameObject:
@@ -34432,8 +34432,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2259189447738374659}
 --- !u!212 &5292442248444388435
 SpriteRenderer:
@@ -34521,8 +34521,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2277711886747758303}
 --- !u!1 &5311882264947411862
 GameObject:
@@ -34704,8 +34704,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2302967781910365599}
 --- !u!61 &5323494180658239535
 BoxCollider2D:
@@ -34784,8 +34784,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2288124124146911549}
 --- !u!1 &5329792495986145007
 GameObject:
@@ -35180,8 +35180,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2079710641052769204}
 --- !u!1 &5410067396129275248
 GameObject:
@@ -35230,8 +35230,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2091428384505005508}
 --- !u!114 &5425156140645838573
 MonoBehaviour:
@@ -35245,8 +35245,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2117058072873882330}
 --- !u!212 &5430201299544869297
 SpriteRenderer:
@@ -35334,8 +35334,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2115828035202792202}
 --- !u!61 &5441844335493375831
 BoxCollider2D:
@@ -35740,8 +35740,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1880104316758436963}
 --- !u!1 &5499365397252300792
 GameObject:
@@ -35862,8 +35862,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1898238787795079362}
 --- !u!4 &5523301849044416934
 Transform:
@@ -36110,8 +36110,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1967684473096710643}
 --- !u!114 &5587776316350266046
 MonoBehaviour:
@@ -36125,8 +36125,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1990748444521252489}
 --- !u!4 &5598843515660227693
 Transform:
@@ -36252,7 +36252,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1823415262341650963, guid: 0f1304610edbf3f4595bbad30a3cae6f, type: 3}
+  m_Sprite: {fileID: 1823415262341650963, guid: e4ad3004bcee3c84fa5a66a425f58bdc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -36274,8 +36274,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2001044776192195371}
 --- !u!114 &5616640497252585935
 MonoBehaviour:
@@ -36289,8 +36289,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2006664914993442296}
 --- !u!4 &5621249762857476138
 Transform:
@@ -36355,8 +36355,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1733658023271224277}
 --- !u!61 &5634312895864338311
 BoxCollider2D:
@@ -37246,8 +37246,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1823580673157563112}
 --- !u!1 &5727012756275274138
 GameObject:
@@ -37872,8 +37872,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 532240682376232007}
 --- !u!4 &5861467502481680335
 Transform:
@@ -38641,8 +38641,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 332847910524829690}
 --- !u!4 &5970107646203748690
 Transform:
@@ -38872,8 +38872,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 366884512395097730}
 --- !u!1 &6002743070373774539
 GameObject:
@@ -40394,8 +40394,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 278408671687766011}
 --- !u!212 &6204981790959855372
 SpriteRenderer:
@@ -40483,8 +40483,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 29141481071362509}
 --- !u!4 &6219870916766286068
 Transform:
@@ -40998,8 +40998,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1016913288592373010}
 --- !u!114 &6358114015167909981
 MonoBehaviour:
@@ -41013,8 +41013,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 1015496705052257386}
 --- !u!4 &6369681798540582802
 Transform:
@@ -42024,8 +42024,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 927195064615543246}
 --- !u!1 &6556033757509064955
 GameObject:
@@ -42227,8 +42227,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 955766447866857723}
 --- !u!4 &6596639053008217785
 Transform:
@@ -42683,8 +42683,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 783622596424784741}
 --- !u!1 &6699163198326245002
 GameObject:
@@ -42956,8 +42956,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 831793046961300301}
 --- !u!212 &6768494396426017163
 SpriteRenderer:
@@ -43138,8 +43138,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 608611442345766142}
 --- !u!4 &6798794368123033284
 Transform:
@@ -43733,8 +43733,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 676417364051353408}
 --- !u!4 &6876607434313065068
 Transform:
@@ -44969,8 +44969,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4018870471844729618}
 --- !u!212 &7058962475956391197
 SpriteRenderer:
@@ -45106,8 +45106,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3751719750812294128}
 --- !u!1 &7093834024655484978
 GameObject:
@@ -45216,8 +45216,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3785323106586632170}
 --- !u!4 &7118818869163299036
 Transform:
@@ -45374,8 +45374,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3830458344236224306}
 --- !u!4 &7142597569943334990
 Transform:
@@ -45479,8 +45479,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3844797333472914205}
 --- !u!4 &7177235986438309448
 Transform:
@@ -45645,8 +45645,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3616022691506645337}
 --- !u!61 &7213266304837627237
 BoxCollider2D:
@@ -45843,8 +45843,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3611011417335484792}
 --- !u!212 &7222900832384007551
 SpriteRenderer:
@@ -46505,8 +46505,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3728456411850569768}
 --- !u!1 &7321094004201904351
 GameObject:
@@ -46760,8 +46760,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3489338309847807804}
 --- !u!4 &7373397436177645621
 Transform:
@@ -47241,8 +47241,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3537993751863690270}
 --- !u!1 &7438314161574260281
 GameObject:
@@ -47273,8 +47273,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3549948934073523506}
 --- !u!1 &7452422203605604276
 GameObject:
@@ -47940,8 +47940,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4488658142497870727}
 --- !u!1 &7523851274581065302
 GameObject:
@@ -48139,8 +48139,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4528124201369335760}
 --- !u!1 &7567643222178430773
 GameObject:
@@ -48929,8 +48929,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4345471205010400588}
 --- !u!61 &7674431163178386454
 BoxCollider2D:
@@ -48990,8 +48990,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4364653392296387455}
 --- !u!212 &7691655382249340602
 SpriteRenderer:
@@ -49064,8 +49064,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4395275427381429959}
 --- !u!61 &7699310165742350806
 BoxCollider2D:
@@ -49249,8 +49249,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4411522379330760724}
 --- !u!114 &7725255330432130116
 MonoBehaviour:
@@ -49264,8 +49264,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4404191780864893043}
 --- !u!4 &7725580472625011273
 Transform:
@@ -49408,8 +49408,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4433792069188062900}
 --- !u!1 &7775589266362981347
 GameObject:
@@ -49884,8 +49884,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4227646651725605593}
 --- !u!1 &7819231228092333674
 GameObject:
@@ -50160,8 +50160,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4260785381484243237}
 --- !u!1 &7866906796338345979
 GameObject:
@@ -50413,8 +50413,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4299959188127673205}
 --- !u!212 &7893497349012587620
 SpriteRenderer:
@@ -51055,8 +51055,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4099795454642711455}
 --- !u!114 &7985283182796147035
 MonoBehaviour:
@@ -51070,8 +51070,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4105637315681662316}
 --- !u!114 &7990597377674832953
 MonoBehaviour:
@@ -51085,8 +51085,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4093497352953122830}
 --- !u!1 &7994310832974847434
 GameObject:
@@ -51117,8 +51117,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4124894652270992579}
 --- !u!212 &8008698974573419699
 SpriteRenderer:
@@ -51431,8 +51431,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 4176905918605689398}
 --- !u!4 &8067605145032856548
 Transform:
@@ -51597,8 +51597,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2766761868845914669}
 --- !u!4 &8093919487540566804
 Transform:
@@ -51681,8 +51681,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2778718045006079508}
 --- !u!212 &8118157618499508188
 SpriteRenderer:
@@ -52294,8 +52294,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2851137729639652699}
 --- !u!4 &8195203933415357618
 Transform:
@@ -52419,8 +52419,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2623727275564712942}
 --- !u!4 &8237533974943279657
 Transform:
@@ -52498,8 +52498,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2641259993118797102}
 --- !u!1 &8264901689704187125
 GameObject:
@@ -52730,8 +52730,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2709641300539260168}
 --- !u!212 &8343761510134356436
 SpriteRenderer:
@@ -53210,8 +53210,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2502490373536384103}
 --- !u!114 &8400161028379012609
 MonoBehaviour:
@@ -53225,8 +53225,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2501773983790158390}
 --- !u!4 &8406649916417074467
 Transform:
@@ -53288,8 +53288,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2517228121738591115}
 --- !u!1 &8416771637667531035
 GameObject:
@@ -53781,8 +53781,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2585024484331066098}
 --- !u!61 &8499828690767382766
 BoxCollider2D:
@@ -54038,8 +54038,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2310699535698691097}
 --- !u!4 &8521312129627626454
 Transform:
@@ -54068,8 +54068,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2340236060628614046}
 --- !u!61 &8540274057177648844
 BoxCollider2D:
@@ -54400,8 +54400,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2409787276718534402}
 --- !u!212 &8607502411061522438
 SpriteRenderer:
@@ -54474,8 +54474,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2426503306156639220}
 --- !u!212 &8623296217527877840
 SpriteRenderer:
@@ -54684,8 +54684,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3348886885737598001}
 --- !u!1 &8675642342709264535
 GameObject:
@@ -54973,8 +54973,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3399837640955111106}
 --- !u!4 &8724343828643260021
 Transform:
@@ -55248,8 +55248,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3412170377131014325}
 --- !u!61 &8752245772667456977
 BoxCollider2D:
@@ -55705,8 +55705,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3202177940934166345}
 --- !u!1 &8823684863838111019
 GameObject:
@@ -55796,8 +55796,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3224427733494618706}
 --- !u!1 &8842189848288633319
 GameObject:
@@ -56230,8 +56230,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3262381307797018269}
 --- !u!212 &8897741058675822473
 SpriteRenderer:
@@ -56304,8 +56304,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3287951948521763879}
 --- !u!1 &8905352941227445582
 GameObject:
@@ -56559,8 +56559,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3030281136773424042}
 --- !u!1 &8953101697581078955
 GameObject:
@@ -56888,8 +56888,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3065491684133212598}
 --- !u!61 &8982019862240505793
 BoxCollider2D:
@@ -56983,8 +56983,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3090995248358965811}
 --- !u!1 &8993660527824880433
 GameObject:
@@ -57109,8 +57109,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3109667021196396347}
 --- !u!4 &9013676196904134579
 Transform:
@@ -57202,8 +57202,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 3103121271390844283}
 --- !u!212 &9026610311753585886
 SpriteRenderer:
@@ -57706,8 +57706,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2889529294033118516}
 --- !u!4 &9098046863526130547
 Transform:
@@ -57942,8 +57942,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2935478764088627325}
 --- !u!61 &9123670817638092283
 BoxCollider2D:
@@ -58079,8 +58079,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9206e7180e6b36a4094f07205f4711be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  whiteSprite: {fileID: 9185100545972174240, guid: 12495613af512a647ab6dcfd4b8b2160, type: 3}
-  blackSprite: {fileID: -824027187401283259, guid: 35525e357bad1304892c25b2b631e5a7, type: 3}
+  whiteSprite: {fileID: 21300000, guid: bf36a0c854c4243da92d6d537b5c47cf, type: 3}
+  blackSprite: {fileID: 21300000, guid: 5e801fb3df52149f38a8939759145253, type: 3}
   markerSpriteRenderer: {fileID: 2941931965199507847}
 --- !u!212 &9157468065259845757
 SpriteRenderer:

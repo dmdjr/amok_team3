@@ -66,7 +66,7 @@ public class GameManager : MonoBehaviour
     // 시간 UI 업데이트
     public void SetTimeUI(float timeRemaining)
     {
-        timeText.text = $"00:{timeRemaining:00.00}";
+        timeText.text = $"{timeRemaining:00}";
     }
 
     private void PlaceButtonClicked()
