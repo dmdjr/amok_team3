@@ -8,6 +8,6 @@ public class SettingsPanelController : PanelController
 
     public void OnclickExitGameButton()
     {
-
+        UIManager.Instance.OpenConfirmPanel("게임을 종료하시겠습니까?", () => { Application.Quit(); });
     }
 }
