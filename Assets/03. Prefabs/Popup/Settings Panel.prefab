@@ -1276,7 +1276,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SettingsPanelContorller
   panelTransform: {fileID: 4467905915274486779}
   closeButton: {fileID: 8951657708434822781}
-  exitButton: {fileID: 0}
+  exitButton: {fileID: 5739275710110380297}
 --- !u!225 &1696480411041414541
 CanvasGroup:
   m_ObjectHideFlags: 0
