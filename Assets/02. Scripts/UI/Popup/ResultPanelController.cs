@@ -23,6 +23,13 @@ public class ResultPanelController : PanelController
     public void OnClickReplayButton()
     {
         // 보드 초기화
+        Hide(() =>
+        {
+            if (onReplayButtonClicked != null)
+            {
+                onReplayButtonClicked.Invoke();
+            }
+        });
     }
 
     public void OnClickMainButton()

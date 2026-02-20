@@ -329,7 +329,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 397354970916466271}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4246621677688553598}
+        m_TargetAssemblyTypeName: SettingsPanelController, Assembly-CSharp
+        m_MethodName: OnclickExitGameButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &2636520864592191860
 GameObject:
   m_ObjectHideFlags: 0
@@ -1041,7 +1053,7 @@ GameObject:
   - component: {fileID: 2247609785695074348}
   - component: {fileID: 150344208765912397}
   m_Layer: 5
-  m_Name: Slider
+  m_Name: BGM Slider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1276,6 +1288,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SettingsPanelContorller
   panelTransform: {fileID: 4467905915274486779}
   closeButton: {fileID: 8951657708434822781}
+  bgmVolumeSlider: {fileID: 150344208765912397}
+  sfxVolumeSlider: {fileID: 3944251252897703986}
   exitButton: {fileID: 5739275710110380297}
 --- !u!225 &1696480411041414541
 CanvasGroup:
@@ -1300,7 +1314,7 @@ GameObject:
   - component: {fileID: 1563832653348022410}
   - component: {fileID: 3944251252897703986}
   m_Layer: 5
-  m_Name: Slider
+  m_Name: SFX Slider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

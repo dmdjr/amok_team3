@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 
 [RequireComponent(typeof(CanvasGroup))]
 public class PanelController : MonoBehaviour
@@ -18,6 +19,17 @@ public class PanelController : MonoBehaviour
     private void Awake()
     {
         canvasGroup = GetComponent<CanvasGroup>();
+    }
+
+    private void Start()
+    {
+        Button[] buttons = GetComponentsInChildren<Button>(true);
+        foreach (Button button in buttons)
+        {
+            if (button.gameObject == closeButton) 
+                continue;
+            button.onClick.AddListener(ClickButtonSound);
+        }
     }
 
     // 팝업 표시
@@ -73,9 +85,17 @@ public class PanelController : MonoBehaviour
         Destroy(gameObject);
     }
 
+    // 효과음 할당을 위한 함수
+    public void ClickButtonSound()
+    {
+        // SoundManager.Instance.ClickButtonSound("버튼클릭 효과음");
+    }
+
     // x 버튼 클릭시
     public void OnClickCloseButton()
     {
+        // 팝업 닫기 효과음
+        // SoundManager.Instance.ClickButtonSound("효과음 클립명");
         Hide();
     }
 }
