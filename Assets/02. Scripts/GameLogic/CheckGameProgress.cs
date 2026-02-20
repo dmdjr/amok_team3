@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using UnityEngine;
 using static Constants;
 
 public static class CheckGameProgress
@@ -82,11 +84,8 @@ public static class CheckGameProgress
             }
 
             // 4 4이라면 count 증가
-            if (CheckDoubleFour(line))
-            {
-                doubleFourCount++;
-                if (doubleFourCount >= 2) return true;
-            }
+            doubleFourCount += CheckDoubleFour(line);
+            if (doubleFourCount >= 2) return true;
         }
         
         return false;
@@ -99,9 +98,49 @@ public static class CheckGameProgress
     }
     
     // 4 4인지 체크
-    private static bool CheckDoubleFour(int[] line)
+    private static int CheckDoubleFour(int[] line)
     {
-        return false;
+        int blackCount = 0;
+        int isFound = 0;
+        int position = 0;
+        int lastPosition = 0;
+        
+        for (int i = 0; i < line.Length; i++)
+        {
+            // 빈 칸이라면 그 곳에 한번 흑돌을 놔본다
+            if (line[i] == 0)
+            {
+                line[i] = 1;
+                // 빈칸에 흑돌을 놨을 때, 5가 성사되는지 체크
+                for (int j = 0; j < line.Length; j++)
+                {
+                    if (line[j] == 1) 
+                        blackCount++;
+                    else 
+                        blackCount = 0;
+
+                    // 5가 되는 흑돌의 중간 값 저장
+                    if (blackCount == 3)
+                        position = j;
+
+                    if (blackCount == 5 && !CheckOverLine(line))
+                    {
+                        // 이전 성사된 5의 중간 위치 값과 위치가 1 이상 차이 날 때 
+                        if (Mathf.Abs(position - lastPosition) >= 2)
+                        {
+                            lastPosition = position;
+                            blackCount = 0;
+                            isFound++;
+                        }
+                    }
+                }
+                
+                blackCount = 0;
+                line[i] = 0;
+            }
+        }
+
+        return isFound;
     }
     
     // 장목인지 체크
@@ -112,12 +151,16 @@ public static class CheckGameProgress
         foreach (var marker in line)
         {
             if (marker == 1)
+            {
                 count++;
+                if (count >= 6)
+                    return true;
+            }
             else
                 count = 0;
         }
 
-        return (count >= 6);
+        return false;
     }
     
     // 놓을 곳 기준으로 한 줄을 line 배열에 받아옴
