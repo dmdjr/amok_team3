@@ -13,9 +13,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
     [SerializeField] private Button placeButton;
     public Action onPlaceButtonClicked;
-
-    private Canvas _canvas;
-    
+ 
     private GameLogic _gameLogic;
 
     private void Awake()
@@ -27,7 +25,6 @@ public class GameManager : MonoBehaviour
         }
 
         Instance = this;
-        DontDestroyOnLoad(gameObject);
 
         if (placeButton != null)
         {
@@ -37,17 +34,13 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        _canvas = FindFirstObjectByType<Canvas>();
-        
         var boardController = FindFirstObjectByType<BoardController>();
         if (boardController != null)
         {
             boardController.InitBoard();
-            // CreateBoard(boardController);   
             _gameLogic = new GameLogic(_gameType, boardController);
         }
-        
-        // GamePanelController 참조 가져오기
+
         // _gamePanelController = FindFirstObjectByType<GamePanelController>();
     }
 
@@ -56,9 +49,9 @@ public class GameManager : MonoBehaviour
         // 매 프레임마다 현재 상태의 타이머 업데이트
         _gameLogic?.UpdateTick();
     }
-   
+
     // Game O/X UI 업데이트
-    public void SetGameTurn(Constants.PlayerType playerTurnType)
+    public void SetGameTurn(PlayerType playerTurnType)
     {
         // _gamePanelController.SetPlayerTurnPanel(playerTurnType);
     }
@@ -73,17 +66,4 @@ public class GameManager : MonoBehaviour
     {
         onPlaceButtonClicked?.Invoke();
     }
-
-    // public void CreateBoard(BoardController boardController)
-    // {
-    //     boardController.board = new Board[BOARD_SIZE * BOARD_SIZE];
-    //     for (int i = 0; i < BOARD_SIZE; i++)
-    //     {
-    //         for (int j = 0; j < BOARD_SIZE; j++)
-    //         {
-    //             int index = i * BOARD_SIZE + j;
-    //             boardController.board[index] = new Board(j, -i);
-    //         }
-    //     }
-    // }
 }
