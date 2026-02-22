@@ -34,14 +34,8 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        var boardController = FindFirstObjectByType<BoardController>();
-        if (boardController != null)
-        {
-            boardController.InitBoard();
-            _gameLogic = new GameLogic(_gameType, boardController);
-        }
-
         // _gamePanelController = FindFirstObjectByType<GamePanelController>();
+        StartGame();
     }
 
     private void Update()
@@ -50,9 +44,21 @@ public class GameManager : MonoBehaviour
         _gameLogic?.UpdateTick();
     }
 
+    // 게임 시작 시 필요한 초기화 로직
+    public void StartGame()
+    {
+        var boardController = FindFirstObjectByType<BoardController>();
+        if (boardController != null)
+        {
+            boardController.InitBoard();
+            _gameLogic = new GameLogic(_gameType, boardController);
+        }
+    }
+
     // Game O/X UI 업데이트
     public void SetGameTurn(PlayerType playerTurnType)
     {
+        // _gameLogic._currentPlayer = playerTurnType;
         // _gamePanelController.SetPlayerTurnPanel(playerTurnType);
     }
 
