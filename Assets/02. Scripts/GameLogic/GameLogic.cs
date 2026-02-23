@@ -12,7 +12,7 @@ public class GameLogic
     private int row = -1; 
     private int col = -1;
     private PlayerType _me;
-    
+    private GameType _currentGameType;
     // ------------- 보드 ----------- 
     private PlayerType[,] _board;
     public PlayerType[,] Board => _board;
@@ -54,12 +54,14 @@ public class GameLogic
                 PlayerAState = isBlackPlayer ? new PlayerState(true) : new AIState(true);
                 PlayerBState = isBlackPlayer ? new AIState(false) : new PlayerState(false);
                 
+                _currentGameType = gameType;
                 SetState(PlayerAState);
                 break;
             case GameType.DualPlay:
                 PlayerAState = new PlayerState(true);
                 PlayerBState = new PlayerState(false);
                 
+                _currentGameType = gameType;
                 SetState(PlayerAState);
                 break;
         }
@@ -191,10 +193,10 @@ public class GameLogic
         switch (gameResult)
         {
             case GameResult.Win:
-                resultStr = "Player1 승리!";
+                resultStr = _currentGameType == GameType.SinglePlay ? "Player의 승리!" : "Player1의 승리";
                 break;
             case GameResult.Lose:
-                resultStr = "Player2 승리!";
+                resultStr = _currentGameType == GameType.SinglePlay ? "AI의 승리!" : "Player2의 승리";
                 break;
             case GameResult.Draw:
                 resultStr = "무승부";
