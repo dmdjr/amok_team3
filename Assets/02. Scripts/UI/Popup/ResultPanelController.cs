@@ -1,10 +1,10 @@
-using TMPro;
+ï»¿using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class ResultPanelController : PanelController
 {
-    // °á°ú ¹®±¸(text), ´Ù½ÃÇÏ±â ¹öÆ°, ·Îºñ ¹öÆ°
+    // ê²°ê³¼ ë¬¸êµ¬(text), ë‹¤ì‹œí•˜ê¸° ë²„íŠ¼, ë¡œë¹„ ë²„íŠ¼
     [SerializeField] private TMP_Text resultText;
     [SerializeField] private Button replayButton;
     [SerializeField] private Button mainButton;
@@ -14,7 +14,7 @@ public class ResultPanelController : PanelController
 
     public void Show(string resultMessage, OnReplayButtonClicked replay)
     {
-        // °ÔÀÓ °á°ú¿¡ µû¸¥ Text¹Þ±â
+        // ê²Œìž„ ê²°ê³¼ì— ë”°ë¥¸ Textë°›ê¸°
         resultText.text = resultMessage;
         onReplayButtonClicked = replay;
         base.Show();
@@ -22,7 +22,7 @@ public class ResultPanelController : PanelController
 
     public void OnClickReplayButton()
     {
-        // º¸µå ÃÊ±âÈ­
+        // ë³´ë“œ ì´ˆê¸°í™”
         Hide(() =>
         {
             if (onReplayButtonClicked != null)

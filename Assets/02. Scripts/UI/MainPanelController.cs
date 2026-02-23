@@ -1,17 +1,17 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using static Constants;
 
 public class MainPanelController : MonoBehaviour
 {
     public void OnClickSinglePlayButton()
     {
-        // SelectMarker, ½Ì±ÛÇÃ·¹ÀÌ Å¸ÀÔ
+        // SelectMarker, ì‹±ê¸€í”Œë ˆì´ íƒ€ìž…
         UIManager.Instance.OpenSelectMarkerPanel(GameType.SinglePlay);
     }
 
     public void OnClickLocalPlayButton()
     {
-        // SelectMarker, µà¾óÇÃ·¹ÀÌ Å¸ÀÔ
+        // SelectMarker, ë“€ì–¼í”Œë ˆì´ íƒ€ìž…
         UIManager.Instance.OpenSelectMarkerPanel(GameType.DualPlay);
     }
 
@@ -36,6 +36,6 @@ public class MainPanelController : MonoBehaviour
     public void OnClickExitGameButton()
     {
         // Exit Game
-        UIManager.Instance.OpenConfirmPanel("°ÔÀÓÀ» Á¾·áÇÏ½Ã°Ú½À´Ï±î?", () => { Application.Quit(); });
+        UIManager.Instance.OpenConfirmPanel("ê²Œìž„ì„ ì¢…ë£Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?", () => { Application.Quit(); });
     }
 }

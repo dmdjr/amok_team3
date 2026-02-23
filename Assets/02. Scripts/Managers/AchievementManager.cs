@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class AchievementManager : MonoBehaviour
 {
@@ -8,13 +8,13 @@ public class AchievementManager : MonoBehaviour
     public bool Ach_10Wins { get; private set; } // 누적 10승
     public bool Ach_20Wins { get; private set; } // 누적 20승
     public bool Ach_50Wins { get; private set; } // 누적 50승
-    
+
     public bool Ach_BlackWinOver30 { get; private set; } // 흑 30수 이상 승리
     public bool Ach_WhiteWinOver30 { get; private set; } // 백 30수 이상 승리
-    
+
     public bool Ach_WinUnder20 { get; private set; }     // 20수 내 승리
     public bool Ach_WinUnder10 { get; private set; }     // 10수 내 승리
-    
+
     public bool Ach_AvgTimeUnder20 { get; private set; } // 평균 턴 20초 이내
     public bool Ach_AvgTimeUnder10 { get; private set; } // 평균 턴 10초 이내
 
@@ -45,7 +45,7 @@ public class AchievementManager : MonoBehaviour
         // ------------------------------------------------
         // 2. 단판 데이터 기반 업적 (GameResult 참고)
         // ------------------------------------------------
-        
+
         // "승리했을 때만" 체크하는 조건들
         if (result.isWin)
         {
@@ -77,10 +77,10 @@ public class AchievementManager : MonoBehaviour
         // ------------------------------------------------
         // 3. 퍼포먼스 업적 (승패 상관없이 이번 판 기록)
         // ------------------------------------------------
-        
+
         // 이번 판의 평균 턴 시간 계산 (내 총 시간 / 내 착수 수)
         float currentAvgTime = 0f;
-        if (result.myMoveCount > 0) 
+        if (result.myMoveCount > 0)
             currentAvgTime = result.myTurnTime / result.myMoveCount;
 
         if (!Ach_AvgTimeUnder20 && currentAvgTime <= 20f && result.myMoveCount >= 5) // 최소 5수는 둬야 인정

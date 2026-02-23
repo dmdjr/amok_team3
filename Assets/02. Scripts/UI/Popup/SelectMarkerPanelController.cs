@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using UnityEngine.UI;
 using static Constants;
 
@@ -7,8 +7,8 @@ public enum MarkerColor { None, Black, White }
 public class SelectMarkerPanelController : PanelController
 {
 
-    [SerializeField] private Button blackButton; // ¼±°ø
-    [SerializeField] private Button whiteButton; // ÈÄ°ø
+    [SerializeField] private Button blackButton; // ì„ ê³µ
+    [SerializeField] private Button whiteButton; // í›„ê³µ
 
     private MarkerColor selectedMarker;
     private GameType gameType;
@@ -18,21 +18,21 @@ public class SelectMarkerPanelController : PanelController
         gameType = type;
     }
 
-    // Èæµ¹ ¼±ÅÃ
+    // í‘ëŒ ì„ íƒ
     public void OnClickSelectBlack()
     {
         selectedMarker = MarkerColor.Black;
         SelectedColor();
     }
 
-    // ¹éµ¹ ¼±ÅÃ
+    // ë°±ëŒ ì„ íƒ
     public void OnClickSelectWhite()
     {
         selectedMarker = MarkerColor.White;
         SelectedColor();
     }
 
-    // »ö º¯°æ
+    // ìƒ‰ ë³€ê²½
     public void SelectedColor()
     {
         blackButton.image.color = Color.white;
@@ -52,7 +52,7 @@ public class SelectMarkerPanelController : PanelController
     {
         if (selectedMarker == MarkerColor.None)
         {
-            Debug.Log("°ø°İ ¼ø¼­¸¦ ¼±ÅÃÇØÁÖ¼¼¿ä");
+            Debug.Log("ê³µê²© ìˆœì„œë¥¼ ì„ íƒí•´ì£¼ì„¸ìš”");
             return;
         }
 

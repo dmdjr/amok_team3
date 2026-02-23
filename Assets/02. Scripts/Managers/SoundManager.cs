@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class SoundManager : UISingleton<SoundManager>
@@ -7,20 +7,20 @@ public class SoundManager : UISingleton<SoundManager>
     [SerializeField] private AudioSource sfxAudio;
     [SerializeField] private AudioClip[] clips;
 
-    // BGM º¼·ıÁ¦¾î
-    public void BgmVolume(float volume) 
+    // BGM ë³¼ë¥¨ì œì–´
+    public void BgmVolume(float volume)
     {
         if (bgmAudio != null)
-            bgmAudio.volume = volume; 
+            bgmAudio.volume = volume;
     }
-    // È¿°úÀ½ º¼·ıÁ¦¾î
-    public void SfxVolume(float volume) 
+    // íš¨ê³¼ìŒ ë³¼ë¥¨ì œì–´
+    public void SfxVolume(float volume)
     {
         if (sfxAudio != null)
             sfxAudio.volume = volume;
     }
 
-    // ¹öÆ°Å¬¸¯½Ã È¿°úÀ½
+    // ë²„íŠ¼í´ë¦­ì‹œ íš¨ê³¼ìŒ
     public void ClickButtonSound(string clipName)
     {
         foreach (var clip in clips)
@@ -31,9 +31,9 @@ public class SoundManager : UISingleton<SoundManager>
                 return;
             }
         }
-        Debug.Log($"{clipName}À» Ã£À» ¼ö ¾ø½À´Ï´Ù.");
+        Debug.Log($"{clipName}ì„ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.");
     }
 
-    // UISinglton ÇÊ¼ö ±¸Çö
+    // UISinglton í•„ìˆ˜ êµ¬í˜„
     protected override void OnSceneLoad(Scene scene, LoadSceneMode mode) { }
 }

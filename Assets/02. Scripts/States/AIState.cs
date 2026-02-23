@@ -1,5 +1,4 @@
-using System.Threading.Tasks;
-using UnityEngine;
+﻿using System.Threading.Tasks;
 using static Constants;
 
 public class AIState : BaseState
@@ -34,7 +33,7 @@ public class AIState : BaseState
         var result = await Task.Run(() => OmokAI.GetBestMove(maskedBoard, _playerType));
 
         _isCalculating = false;
-        
+
         if (result.HasValue)
         {
             int row = result.Value.row;

@@ -1,6 +1,4 @@
-using UnityEngine;
-
-public class AchievementsPanelController : PanelController
+ο»Ώpublic class AchievementsPanelController : PanelController
 {
-    // ΎχΐϋΈν, ΎχΐϋΑ¶°Η (text?
+    // μ—…μ λª…, μ—…μ μ΅°κ±΄ (text?
 }

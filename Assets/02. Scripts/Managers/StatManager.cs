@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class StatManager : MonoBehaviour
 {
@@ -7,7 +7,7 @@ public class StatManager : MonoBehaviour
     // --- [1. 전적 데이터] ---
     public int WinCount { get; private set; }
     public int LoseCount { get; private set; }
-    
+
     // 승률 계산을 위한 분모 (색깔별 게임 수)
     public int BlackGameCount { get; private set; }
     public int WhiteGameCount { get; private set; }
@@ -57,11 +57,11 @@ public class StatManager : MonoBehaviour
         TotalMyTurnTime += result.myTurnTime;
 
         // 4. 최장/최단 기록 갱신
-        if (result.totalMoveCount > MaxMovesRecord) 
+        if (result.totalMoveCount > MaxMovesRecord)
             MaxMovesRecord = result.totalMoveCount;
 
         // (0이면 아직 기록 없는 거니까 바로 갱신, 아니면 더 작은 값으로)
-        if (MinMovesRecord == 0 || result.totalMoveCount < MinMovesRecord) 
+        if (MinMovesRecord == 0 || result.totalMoveCount < MinMovesRecord)
             MinMovesRecord = result.totalMoveCount;
 
         // 5. 저장
@@ -72,7 +72,7 @@ public class StatManager : MonoBehaviour
     }
 
     // --- [UI 표시용 Helper 함수들] ---
-    
+
     // 흑돌 승률 (0~100)
     public float GetBlackWinRate()
     {
