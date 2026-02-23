@@ -13,8 +13,8 @@ public class UIManager : UISingleton<UIManager>
 
     private Canvas canvas;
 
-    private GameType _gameType;
-    private MarkerColor _markerColor;
+    public GameType _gameType;
+    public MarkerColor _markerColor;
 
     protected override void OnSceneLoad(Scene scene, LoadSceneMode mode)
     {
