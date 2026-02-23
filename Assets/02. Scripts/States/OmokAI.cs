@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using static Constants;
 
@@ -148,14 +148,14 @@ public static class OmokAI
                 hasAnyStone = true;
 
                 for (int dr = -radius; dr <= radius; dr++)
-                for (int dc = -radius; dc <= radius; dc++)
-                {
-                    int nr = r + dr;
-                    int nc = c + dc;
-                    if (nr < 0 || nc < 0 || nr >= n || nc >= n) continue;
-                    if (board[nr, nc] != PlayerType.None) continue;
-                    set.Add((nr, nc));
-                }
+                    for (int dc = -radius; dc <= radius; dc++)
+                    {
+                        int nr = r + dr;
+                        int nc = c + dc;
+                        if (nr < 0 || nc < 0 || nr >= n || nc >= n) continue;
+                        if (board[nr, nc] != PlayerType.None) continue;
+                        set.Add((nr, nc));
+                    }
             }
         }
 
@@ -165,11 +165,11 @@ public static class OmokAI
     // 평가 함수 (간단 위협 기반)
     private static int Evaluate(PlayerType[,] board, PlayerType aiType, PlayerType humanType)
     {
-        const int OPEN4  = 100000;
+        const int OPEN4 = 100000;
         const int CLOSE4 = 30000;
-        const int OPEN3  = 8000;
+        const int OPEN3 = 8000;
         const int CLOSE3 = 2000;
-        const int OPEN2  = 300;
+        const int OPEN2 = 300;
 
         int aiScore = CountThreats(board, aiType, OPEN4, CLOSE4, OPEN3, CLOSE3, OPEN2);
         int huScore = CountThreats(board, humanType, OPEN4, CLOSE4, OPEN3, CLOSE3, OPEN2);

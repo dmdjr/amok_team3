@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public abstract class UISingleton<T> : MonoBehaviour where T : Component

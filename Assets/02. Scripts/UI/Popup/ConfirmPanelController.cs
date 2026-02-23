@@ -1,10 +1,10 @@
-using TMPro;
+ï»¿using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class ConfirmPanelController : PanelController
 {
-    // È®ÀÎ ¹®±¸(text), È®ÀÎ ¹öÆ° (button)
+    // í™•ì¸ ë¬¸êµ¬(text), í™•ì¸ ë²„íŠ¼ (button)
     [SerializeField] private TMP_Text messageText;
     [SerializeField] private Button confirmButton;
 

@@ -1,5 +1,4 @@
-using UnityEngine;
-using static Constants;
+﻿using static Constants;
 
 public static class AIMaskHelper
 {

@@ -1,7 +1,31 @@
+ï»¿using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GamePanelController : MonoBehaviour
 {
+    [SerializeField] private Image playerMarkerImage;
+    [SerializeField] private Image enemyMarkerImage;
+
+    [SerializeField] private TMP_Text enemyText;
+
+    [SerializeField] private Sprite blackStone;
+    [SerializeField] private Sprite whiteStone;
+
+    private void Start()
+    {
+        InitTopUI(UIManager.Instance._gameType, UIManager.Instance._markerColor);
+    }
+
+    // ì„ íƒëœ ëŒì˜ ìƒ‰, ê²Œìž„íƒ€ìž… ë°›ê¸°
+    public void InitTopUI(Constants.GameType gameType, MarkerColor selectedMarker)
+    {
+        playerMarkerImage.sprite = (selectedMarker == MarkerColor.Black) ? blackStone : whiteStone;
+
+        enemyText.text = (gameType == Constants.GameType.SinglePlay) ? "AI" : "í”Œë ˆì´ì–´2";
+        enemyMarkerImage.sprite = (selectedMarker == MarkerColor.Black) ? whiteStone : blackStone;
+    }
+
     public void OnClickSettingsButton()
     {
         // SettingsPanel
@@ -10,30 +34,25 @@ public class GamePanelController : MonoBehaviour
 
     public void OnClickPlaceButton()
     {
-        // Âø¼ö¹öÆ°
-        // SoundManager.Instance.ClickButtonSound("Âø¼ö È¿°úÀ½ ÀÌ¸§");
+        // ì°©ìˆ˜ë²„íŠ¼
+        // SoundManager.Instance.ClickButtonSound("ì°©ìˆ˜ íš¨ê³¼ìŒ ì´ë¦„");
     }
 
     public void OnClickResignButton()
     {
-        // ±â±Ç -> ÆÐ¹è ÆË¾÷
-        UIManager.Instance.OpenConfirmPanel("Á¤¸»·Î ±â±ÇÇÏ½Ã°Ú½À´Ï±î?", () => 
+        // ê¸°ê¶Œ -> íŒ¨ë°° íŒì—…
+        UIManager.Instance.OpenConfirmPanel("ì •ë§ë¡œ ê¸°ê¶Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?", () =>
         {
-            UIManager.Instance.OpenResultPanel("ÆÐ¹è...", () =>
+            UIManager.Instance.OpenResultPanel("íŒ¨ë°°...", () =>
             {
-                // ResultPanelControllerÀÇ º¸µå ÃÊ±âÈ­
-            }); 
+                // ResultPanelControllerì˜ ë³´ë“œ ì´ˆê¸°í™”
+            });
         });
     }
 
     public void OnClickMainButton()
     {
-        // ·Îºñ ¹öÆ°
-        UIManager.Instance.OpenConfirmPanel("·Îºñ·Î µ¹¾Æ°¡½Ã°Ú½À´Ï±î?", () => { UIManager.Instance.ChangeToMainScene(); });
-    }
-
-    public void OnClickExitGameButton()
-    {
-        UIManager.Instance.OpenConfirmPanel("°ÔÀÓÀ» Á¾·áÇÏ½Ã°Ú½À´Ï±î?", () => { Application.Quit(); });
+        // ë¡œë¹„ ë²„íŠ¼
+        UIManager.Instance.OpenConfirmPanel("ë¡œë¹„ë¡œ ëŒì•„ê°€ì‹œê² ìŠµë‹ˆê¹Œ?", () => { UIManager.Instance.ChangeToMainScene(); });
     }
 }

@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using static Constants;
 
 /// <summary>
@@ -15,7 +15,7 @@ public class TestManager : MonoBehaviour
         var boardController = FindAnyObjectByType<BoardController>();
         // Game Logic 생성
         _gameLogic = new GameLogic(GameType.SinglePlay, boardController);
-        
+
         _gameLogic.BoardController.onBlockClicked += OnClickMarker;
     }
 

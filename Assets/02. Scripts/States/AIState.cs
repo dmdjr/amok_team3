@@ -1,10 +1,10 @@
-using System;
-using UnityEngine;
+﻿using System.Threading.Tasks;
 using static Constants;
 
 public class AIState : BaseState
 {
     private PlayerType _playerType;
+    private bool _isCalculating = false;
 
     public AIState(bool isFirstPlayer)
     {
@@ -21,15 +21,18 @@ public class AIState : BaseState
         gameLogic.ChangeGameState();
     }
 
-    public override void OnEnter(GameLogic gameLogic)
+    public override async void OnEnter(GameLogic gameLogic)
     {
         base.OnEnter(gameLogic);
+        _isCalculating = true;
 
         // 렌주룰/착수불가 칸을 AI 후보에서 제거하기 위한 마스킹 보드 생성
         var maskedBoard = AIMaskHelper.BuildMaskedBoard(gameLogic, _playerType);
 
         // AI 계산
-        var result = OmokAI.GetBestMove(maskedBoard, _playerType);
+        var result = await Task.Run(() => OmokAI.GetBestMove(maskedBoard, _playerType));
+
+        _isCalculating = false;
 
         if (result.HasValue)
         {

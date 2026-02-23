@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using UnityEngine.SceneManagement;
 using static Constants;
 
@@ -13,16 +13,16 @@ public class UIManager : UISingleton<UIManager>
 
     private Canvas canvas;
 
-    private GameType _gameType;
-    private MarkerColor _markerColor;
+    public GameType _gameType;
+    public MarkerColor _markerColor;
 
     protected override void OnSceneLoad(Scene scene, LoadSceneMode mode)
     {
-        // Scene º¯°æ½Ã canvas Ã£±â
+        // Scene ë³€ê²½ì‹œ canvas ì°¾ê¸°
         canvas = FindFirstObjectByType<Canvas>();
     }
 
-    // ¹öÆ° Å¬¸¯½Ã ÇÁ¸®ÆÕ ¿­±â
+    // ë²„íŠ¼ í´ë¦­ì‹œ í”„ë¦¬íŒ¹ ì—´ê¸°
     public void OpenSettingsPanel() => OpenPanel<SettingsPanelController>(settingsPanel);
     public void OpenStatsPanel() => OpenPanel<StatsPanelController>(statsPanel);
     public void OpenAchievementsPanel() => OpenPanel<AchievementsPanelController>(achievementsPanel);
@@ -42,28 +42,28 @@ public class UIManager : UISingleton<UIManager>
         return null;
     }
 
-    // AI, 2ÀÎ ´ë±¹ ¹öÆ° Å¬¸¯½Ã
+    // AI, 2ì¸ ëŒ€êµ­ ë²„íŠ¼ í´ë¦­ì‹œ
     public void OpenSelectMarkerPanel(GameType gameType)
     {
         var controller = OpenPanel<SelectMarkerPanelController>(selectMarkerPanel);
         controller?.Init(gameType);
     }
 
-    // È®ÀÎ ÆË¾÷Ã¢
+    // í™•ì¸ íŒì—…ì°½
     public void OpenConfirmPanel(string message, ConfirmPanelController.OnConfirmButtonClicked onConfirmButtonClicked = null)
     {
         var controller = OpenPanel<ConfirmPanelController>(confirmPanel);
-        controller?.Show(message, onConfirmButtonClicked);        
+        controller?.Show(message, onConfirmButtonClicked);
     }
 
-    // °á°ú È®ÀÎÃ¢
+    // ê²°ê³¼ í™•ì¸ì°½
     public void OpenResultPanel(string message, ResultPanelController.OnReplayButtonClicked replay)
     {
         var controller = OpenPanel<ResultPanelController>(resultPanel);
         controller?.Show(message, replay);
     }
 
-    // °ÔÀÓ¾À ÀÌµ¿
+    // ê²Œì„ì”¬ ì´ë™
     public void ChangeToGameScene(GameType gameType, MarkerColor markerColor)
     {
         _gameType = gameType;
@@ -71,7 +71,7 @@ public class UIManager : UISingleton<UIManager>
         SceneManager.LoadScene("01. Game");
     }
 
-    // ¸ŞÀÎ¾À ÀÌµ¿
+    // ë©”ì¸ì”¬ ì´ë™
     public void ChangeToMainScene()
     {
         SceneManager.LoadScene("00. Main");

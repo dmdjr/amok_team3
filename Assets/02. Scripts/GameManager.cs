@@ -1,7 +1,6 @@
-using System;
+﻿using System;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using static Constants;
 
@@ -9,12 +8,14 @@ public class GameManager : MonoBehaviour
 {
     // 임시
     [SerializeField] private TextMeshProUGUI timeText;
-    [SerializeField] private GameType _gameType = GameType.DualPlay;
+
     public static GameManager Instance { get; private set; }
     [SerializeField] private Button placeButton;
     public Action onPlaceButtonClicked;
- 
+
     private GameLogic _gameLogic;
+    private GameType _gameType;
+    private MarkerColor _playerMarkerColor;
 
     private void Awake()
     {
@@ -47,11 +48,15 @@ public class GameManager : MonoBehaviour
     // 게임 시작 시 필요한 초기화 로직
     public void StartGame()
     {
+        _gameType = UIManager.Instance._gameType;
+        _playerMarkerColor = UIManager.Instance._markerColor;
+        var isFirstPlayer = _playerMarkerColor == MarkerColor.Black;
+
         var boardController = FindFirstObjectByType<BoardController>();
         if (boardController != null)
         {
             boardController.InitBoard();
-            _gameLogic = new GameLogic(_gameType, boardController);
+            _gameLogic = new GameLogic(_gameType, boardController, isFirstPlayer);
         }
     }
 
