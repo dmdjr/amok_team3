@@ -50,9 +50,9 @@ public static class CheckGameProgress
     #endregion
 
     #region 무승부 체크
-    public static bool CheckGameDraw(PlayerType[,] board, int row, int col)
+    public static bool CheckGameDraw(int totalMoves)
     {
-        return false;
+        return (totalMoves == BOARD_SIZE * BOARD_SIZE);
     }
     #endregion
 

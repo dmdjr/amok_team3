@@ -171,7 +171,7 @@ public class GameLogic
         if (CheckGameProgress.CheckGameWin(_currentPlayer, _board, row, col, true))
             return _currentPlayer == _me ? GameResult.Win : GameResult.Lose;
 
-        if (CheckGameProgress.CheckGameDraw(_board, row, col))
+        if (CheckGameProgress.CheckGameDraw(_currentTotalMoves))
             return GameResult.Draw;
 
         return GameResult.None;
