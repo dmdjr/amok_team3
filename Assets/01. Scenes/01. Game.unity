@@ -913,8 +913,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 00
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
+  m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1418,6 +1418,8 @@ MonoBehaviour:
   achievementsPanel: {fileID: 2687236143809134361, guid: c1f1027bf64e2e34da9a027ef3d0df41, type: 3}
   resultPanel: {fileID: 7595076808159152597, guid: c37c4cd8080353b43b83abc785cb4415, type: 3}
   confirmPanel: {fileID: 3720653495652768150, guid: ff8b547d9b8b6d642987d1f2f0d3e80b, type: 3}
+  _gameType: 0
+  _markerColor: 0
 --- !u!4 &877409490
 Transform:
   m_ObjectHideFlags: 0
@@ -1549,6 +1551,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71cf6ffa202ecee40a3dc40f5914d2ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GamePanelController
+  playerMarkerImage: {fileID: 1336458485}
+  enemyMarkerImage: {fileID: 966124448}
+  enemyText: {fileID: 1551074849}
+  blackStone: {fileID: -824027187401283259, guid: 1d4c2f83fa0a7074b887d6771b54ea0d, type: 3}
+  whiteStone: {fileID: 9185100545972174240, guid: 8db103b07a40a274686b47d4ad50edc0, type: 3}
 --- !u!1 &966124446
 GameObject:
   m_ObjectHideFlags: 0
@@ -2072,8 +2079,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: AI
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
+  m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

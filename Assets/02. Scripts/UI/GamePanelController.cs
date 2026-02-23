@@ -1,7 +1,31 @@
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GamePanelController : MonoBehaviour
 {
+    [SerializeField] private Image playerMarkerImage;
+    [SerializeField] private Image enemyMarkerImage;
+
+    [SerializeField] private TMP_Text enemyText;
+
+    [SerializeField] private Sprite blackStone;
+    [SerializeField] private Sprite whiteStone;
+
+    private void Start()
+    {
+        InitTopUI(UIManager.Instance._gameType, UIManager.Instance._markerColor);
+    }
+
+    // 선택된 돌의 색, 게임타입 받기
+    public void InitTopUI(Constants.GameType gameType, MarkerColor selectedMarker)
+    {
+        playerMarkerImage.sprite = (selectedMarker == MarkerColor.Black) ? blackStone : whiteStone;
+
+        enemyText.text = (gameType == Constants.GameType.SinglePlay) ? "AI" : "플레이어2";
+        enemyMarkerImage.sprite = (selectedMarker == MarkerColor.Black) ? whiteStone : blackStone;
+    }
+
     public void OnClickSettingsButton()
     {
         // SettingsPanel
@@ -30,10 +54,5 @@ public class GamePanelController : MonoBehaviour
     {
         // 로비 버튼
         UIManager.Instance.OpenConfirmPanel("로비로 돌아가시겠습니까?", () => { UIManager.Instance.ChangeToMainScene(); });
-    }
-
-    public void OnClickExitGameButton()
-    {
-        UIManager.Instance.OpenConfirmPanel("게임을 종료하시겠습니까?", () => { Application.Quit(); });
     }
 }
