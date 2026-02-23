@@ -169,6 +169,11 @@ MonoBehaviour:
   aiStonePrefab: {fileID: 5823859740228183991, guid: dd388daf17bb47a41860fcb56009a14d, type: 3}
   playerGoesFirst: 0
   aiThinkDelay: 0.15
+  Human: 1
+  AI: 2
+  isHumanTurn: 0
+  gameOver: 0
+  aiBusy: 0
 --- !u!114 &770312036
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -181,10 +186,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d4cf59dd418e054e899ba4e0532b3b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Board
-  size: 15
-  cellSize: 0.6
-  origin: {x: -4.2, y: -4.2}
-  lineWidth: 0.03
+  whiteSprite: {fileID: 0}
+  blackSprite: {fileID: 0}
+  markerSpriteRenderer: {fileID: 0}
 --- !u!1 &1380018578
 GameObject:
   m_ObjectHideFlags: 0
