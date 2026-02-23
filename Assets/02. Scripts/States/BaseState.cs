@@ -4,13 +4,15 @@ public abstract class BaseState
 {
     // 타이머 기능
     protected float timeLimit = 30f;      // 제한 시간
-    protected float currentTimer;         // 현재 남은 시간
+    private float _currentTimer;         // 현재 남은 시간
     protected bool isTimerRunning;        // 타이머 가동 여부
+
+    public float CurrentTimer => _currentTimer;
 
     public virtual void OnEnter(GameLogic gameLogic)
     {
         // 상태 진입 시 타이머 초기화 및 시작
-        currentTimer = timeLimit;
+        _currentTimer = timeLimit;
         isTimerRunning = true;
     }
 
@@ -19,14 +21,13 @@ public abstract class BaseState
     {
         if (!isTimerRunning) return;
 
-        currentTimer -= Time.deltaTime;
+        _currentTimer -= Time.deltaTime;
 
-        // UI 매니저를 통해 시간 표시 (UI 스크립트에 SetTimeUI가 있다고 가정)
-        GameManager.Instance.SetTimeUI(currentTimer); // 임시 게임 매니저의 시간 표시 함수 호출
+        GameManager.Instance.SetTimeUI(_currentTimer); // 임시 게임 매니저의 시간 표시 함수 호출
 
-        if (currentTimer <= 0)
+        if (_currentTimer <= 0)
         {
-            currentTimer = 0;
+            _currentTimer = 0;
             isTimerRunning = false;
             OnTimeout(gameLogic); // 시간 초과 시 실행할 로직 호출
         }
