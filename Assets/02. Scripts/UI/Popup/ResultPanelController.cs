@@ -28,6 +28,11 @@ public class ResultPanelController : PanelController
             if (onReplayButtonClicked != null)
             {
                 onReplayButtonClicked.Invoke();
+
+                if (GameManager.Instance != null)
+                {
+                    GameManager.Instance.StartGame();
+                }
             }
         });
     }
