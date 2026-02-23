@@ -11,6 +11,7 @@ public class GameLogic
     private int row = -1;
     private int col = -1;
     private PlayerType _me;
+    private GameType _currentGameType;
 
     // ------------- 보드 ----------- 
     private PlayerType[,] _board;
@@ -52,13 +53,15 @@ public class GameLogic
             case GameType.SinglePlay:
                 PlayerAState = isBlackPlayer ? new PlayerState(true) : new AIState(true);
                 PlayerBState = isBlackPlayer ? new AIState(false) : new PlayerState(false);
-
+                
+                _currentGameType = gameType;
                 SetState(PlayerAState);
                 break;
             case GameType.DualPlay:
                 PlayerAState = new PlayerState(true);
                 PlayerBState = new PlayerState(false);
-
+                
+                _currentGameType = gameType;
                 SetState(PlayerAState);
                 break;
         }
@@ -118,9 +121,7 @@ public class GameLogic
         if (playerType == _me)
         {
             _myMoveCount++;
-
-            // TODO : BaseState로부터 currentTimer를 받아와서 시간을 더해야 함.
-            _totalMyThinkingTime += _testTimer;
+            _totalMyThinkingTime += _currentState.CurrentTimer;
         }
     }
 
@@ -168,7 +169,7 @@ public class GameLogic
     {
         // 승리 여부 확인
         if (CheckGameProgress.CheckGameWin(_currentPlayer, _board, row, col, true))
-            return _currentPlayer == PlayerType.Player1 ? GameResult.Win : GameResult.Lose;
+            return _currentPlayer == _me ? GameResult.Win : GameResult.Lose;
 
         if (CheckGameProgress.CheckGameDraw(_board, row, col))
             return GameResult.Draw;
@@ -192,10 +193,10 @@ public class GameLogic
         switch (gameResult)
         {
             case GameResult.Win:
-                resultStr = "Player1 승리!";
+                resultStr = _currentGameType == GameType.SinglePlay ? "Player의 승리!" : "Player1의 승리";
                 break;
             case GameResult.Lose:
-                resultStr = "Player2 승리!";
+                resultStr = _currentGameType == GameType.SinglePlay ? "AI의 승리!" : "Player2의 승리";
                 break;
             case GameResult.Draw:
                 resultStr = "무승부";
@@ -234,7 +235,6 @@ public class GameLogic
         // 보드 정보 및 마커 초기화
         BoardController.ResetBoard();
         Array.Clear(_board, 0, BOARD_SIZE * BOARD_SIZE);
-        // TODO : 턴 시간 표시 UI 초기화 필요 (State쪽에서 구현 필요)
     }
 
     #endregion
