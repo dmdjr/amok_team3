@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using UnityEngine;
 using static Constants;
 
@@ -73,27 +72,76 @@ public static class CheckGameProgress
             int[] line = CountRenjuDir(who, board, row, col, dr, dc);
             
             // 장목이라면 true반환
-            if (CheckOverLine(line))
-                return true;
+            if (CheckOverLine(line)) return true;
             
-            // 3 3이라면 count 증가
-            if (CheckDoubleThree(line))
-            {
-                doubleThreeCount++;
-                if (doubleThreeCount >= 2) return true;
-            }
-
             // 4 4이라면 count 증가
             doubleFourCount += CheckDoubleFour(line);
             if (doubleFourCount >= 2) return true;
+            
+            // 3 3이라면 count 증가
+            doubleThreeCount += CheckDoubleThree(line);
+            if (doubleThreeCount >= 2) return true;
         }
         
         return false;
     }
     
     // 3 3인지 체크
-    private static bool CheckDoubleThree(int[] line)
+    private static int CheckDoubleThree(int[] line)
     {
+        int isFound = 0;
+        int startPos = -99;
+        int previousPos = -99;
+        
+        for (int i = 1; i < line.Length - 1; i++)
+        {
+            // 빈 칸이라면 그 곳에 한번 흑돌을 놔본다
+            if (line[i] == 0)
+            {
+                line[i] = 1;
+
+                if (IsOpenedFour(line, out startPos))
+                {
+                    if (Mathf.Abs(startPos - previousPos) >= 2)
+                    {
+                        isFound++;
+                        previousPos = startPos;
+                    }
+                }
+                
+                line[i] = 0;
+            }
+        }
+
+        return isFound;
+    }
+
+    private static bool IsOpenedFour(int[] line, out int startPos)
+    {
+        for (int i = 0; i <= line.Length - 6; i++)
+        {
+            if (line[i] == 0 && line[i + 5] == 0)
+            {
+                bool isOpen = true;
+                // 안의 네 칸이 전부 흑돌일 경우를 체크
+                for (int j = i + 1; j < i + 5; j++)
+                {
+                    if (line[j] != 1)
+                    {
+                        isOpen = false;
+                        break;
+                    }
+                }
+
+                if (isOpen)
+                {
+                    startPos = i;
+                    return true;
+                }
+            }
+        }
+
+        startPos = -99;
         return false;
     }
     

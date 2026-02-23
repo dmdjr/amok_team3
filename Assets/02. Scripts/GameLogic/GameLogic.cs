@@ -120,9 +120,7 @@ public class GameLogic
         if (playerType == _me)
         {
             _myMoveCount++;
-
-            // TODO : BaseState로부터 currentTimer를 받아와서 시간을 더해야 함.
-            _totalMyThinkingTime += _testTimer;
+            _totalMyThinkingTime += _currentState.CurrentTimer;
         }
     }
     
@@ -235,7 +233,6 @@ public class GameLogic
         // 보드 정보 및 마커 초기화
         BoardController.ResetBoard();
         Array.Clear(_board, 0, BOARD_SIZE * BOARD_SIZE);
-        // TODO : 턴 시간 표시 UI 초기화 필요 (State쪽에서 구현 필요)
     }
     
     #endregion
