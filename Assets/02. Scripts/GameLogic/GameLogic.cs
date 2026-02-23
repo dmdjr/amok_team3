@@ -169,7 +169,7 @@ public class GameLogic
     {
         // 승리 여부 확인
         if (CheckGameProgress.CheckGameWin(_currentPlayer, _board, row, col, true))
-            return _currentPlayer == PlayerType.Player1 ? GameResult.Win : GameResult.Lose;
+            return _currentPlayer == _me ? GameResult.Win : GameResult.Lose;
 
         if (CheckGameProgress.CheckGameDraw(_board, row, col))
             return GameResult.Draw;
