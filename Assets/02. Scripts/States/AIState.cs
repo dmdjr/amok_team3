@@ -1,10 +1,14 @@
+using System;
+using UnityEngine;
+using static Constants;
+
 public class AIState : BaseState
 {
-    private Constants.PlayerType _playerType;
+    private PlayerType _playerType;
 
     public AIState(bool isFirstPlayer)
     {
-        _playerType = isFirstPlayer ? Constants.PlayerType.Player1 : Constants.PlayerType.Player2;
+        _playerType = isFirstPlayer ? PlayerType.Player1 : PlayerType.Player2;
     }
 
     public override void HandleMove(GameLogic gameLogic, int index)
@@ -19,31 +23,42 @@ public class AIState : BaseState
 
     public override void OnEnter(GameLogic gameLogic)
     {
-        // AI 상태 진입 시 UI 업데이트
-        // GameManager.Instance.SetGameTurn(_playerType);
+        base.OnEnter(gameLogic);
 
-        // AI의 착수 로직 호출
-        var board = gameLogic.Board;
-        var result = SimpleAI.GetRandomMove(board);
-        // var result = OmokAI.GetBestMove(board);
+        // 렌주룰/착수불가 칸을 AI 후보에서 제거하기 위한 마스킹 보드 생성
+        var maskedBoard = AIMaskHelper.BuildMaskedBoard(gameLogic, _playerType);
 
-        // 착수 위치가 반환되면 착수 처리
+        // AI 계산
+        var result = OmokAI.GetBestMove(maskedBoard, _playerType);
+
         if (result.HasValue)
         {
             int row = result.Value.row;
             int col = result.Value.col;
-            int index = row * Constants.BOARD_SIZE + col;
+            int index = row * BOARD_SIZE + col;
 
-            HandleMove(gameLogic, index);
+            // 안전장치: 한 번 더 합법수인지 확인
+            if (gameLogic.IsPlaceable(index, _playerType))
+            {
+                HandleMove(gameLogic, index);
+                return;
+            }
         }
+
+        // 극단 케이스(합법수가 없거나 AI가 못 고른 경우): 턴 넘김
+        HandleNextTurn(gameLogic);
     }
 
     public override void OnExit(GameLogic gameLogic)
     {
+        // AI는 보통 구독 해제할 이벤트가 없음
     }
 
     protected override void OnTimeout(GameLogic gameLogic)
     {
-        throw new System.NotImplementedException();
+        // AI 시간 초과 시 턴 넘김(팀 룰에 맞게)
+        HandleNextTurn(gameLogic);
     }
+
+
 }

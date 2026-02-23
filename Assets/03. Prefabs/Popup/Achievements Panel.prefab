@@ -178,7 +178,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "\uD55C \uC218 \uB2F9 \uD3C9\uADE0 10\uCD08 \uB0B4\uB85C \uC2B9\uB9AC\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -205,8 +205,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -315,7 +315,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uD30C\uC8FD\uC9C0\uC138"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -452,7 +452,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uBA85\uBD88\uD5C8\uC804"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -950,7 +950,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uC77C\uC0AC\uCC9C\uB9AC"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -1237,7 +1237,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "\uD751\uB3CC\uB85C 30\uC218 \uC774\uC0C1 \uB450\uACE0 \uC2B9\uB9AC\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -1264,8 +1264,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1451,7 +1451,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "20\uC218 \uB0B4\uB85C \uC2B9\uB9AC\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -1684,6 +1684,7 @@ GameObject:
   - component: {fileID: 2174784056156617962}
   - component: {fileID: 174660681149149059}
   - component: {fileID: 4415979447111355398}
+  - component: {fileID: 8466845613193737684}
   m_Layer: 5
   m_Name: Achievement (3)
   m_TagString: Untagged
@@ -1751,6 +1752,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &8466845613193737684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1819500613167663842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 6959574785584347110}
+  txt_Desc: {fileID: 3281776580268621370}
+  img_ProgressBar: {fileID: 1161474339587601931}
+  txt_Progress: {fileID: 3056449358541035768}
+  img_Icon: {fileID: 2846615204183155168}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &1915325591693729337
 GameObject:
   m_ObjectHideFlags: 0
@@ -1891,7 +1911,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uBC29\uC5B4\uB294 \uCD5C\uC120\uC758 \uACF5\uACA9"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -1918,8 +1938,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2343,7 +2363,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "\uBC31\uB3CC\uB85C 30\uC218 \uC774\uC0C1 \uB450\uACE0 \uC2B9\uB9AC\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -2370,8 +2390,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2428,6 +2448,7 @@ GameObject:
   - component: {fileID: 4618331592841342798}
   - component: {fileID: 2120913157300424366}
   - component: {fileID: 5959354673287705136}
+  - component: {fileID: 4638186070945321752}
   m_Layer: 5
   m_Name: Achievements Panel
   m_TagString: Untagged
@@ -2519,6 +2540,27 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &4638186070945321752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2687236143809134361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62be5f8fe55ee4dde96d8bd87f45254e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementUI
+  slot_10Wins: {fileID: 1253734236648940511}
+  slot_20Wins: {fileID: 1307103509831695548}
+  slot_50Wins: {fileID: 3980688391980968301}
+  slot_Black30: {fileID: 8466845613193737684}
+  slot_White30: {fileID: 5169937833101149122}
+  slot_WinUnder20: {fileID: 7077967408023037429}
+  slot_WinUnder10: {fileID: 2347430961412186382}
+  slot_TimeUnder20: {fileID: 4123473692675268790}
+  slot_TimeUnder10: {fileID: 7763567381032903152}
 --- !u!1 &2758630073633219700
 GameObject:
   m_ObjectHideFlags: 0
@@ -2584,7 +2626,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uB05D\uB0A0 \uB54C \uAE4C\uC9C0 \uB05D\uB09C \uAC8C \uC544\uB2C8\uB2E4"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -2611,8 +2653,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2667,6 +2709,7 @@ GameObject:
   - component: {fileID: 4172393244172381499}
   - component: {fileID: 3501939537581929874}
   - component: {fileID: 1233772310227964364}
+  - component: {fileID: 5169937833101149122}
   m_Layer: 5
   m_Name: Achievement (4)
   m_TagString: Untagged
@@ -2734,6 +2777,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &5169937833101149122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2779020603832210601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 9048867901300560839}
+  txt_Desc: {fileID: 948458608337020337}
+  img_ProgressBar: {fileID: 4382784666987446958}
+  txt_Progress: {fileID: 2271525085865681953}
+  img_Icon: {fileID: 8752110054911124768}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &2784829780030551856
 GameObject:
   m_ObjectHideFlags: 0
@@ -2895,6 +2957,7 @@ GameObject:
   - component: {fileID: 6587268761180498781}
   - component: {fileID: 7122049482691700332}
   - component: {fileID: 4504475462201274911}
+  - component: {fileID: 7077967408023037429}
   m_Layer: 5
   m_Name: Achievement (5)
   m_TagString: Untagged
@@ -2962,6 +3025,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7077967408023037429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2944097619276723072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 8795553378023731683}
+  txt_Desc: {fileID: 4064891099906786670}
+  img_ProgressBar: {fileID: 3472838453225429092}
+  txt_Progress: {fileID: 5165169840691920471}
+  img_Icon: {fileID: 6312141229211371588}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &3650249351758715698
 GameObject:
   m_ObjectHideFlags: 0
@@ -2973,6 +3055,7 @@ GameObject:
   - component: {fileID: 3090275163474484784}
   - component: {fileID: 1229750686726037152}
   - component: {fileID: 5809856912341429358}
+  - component: {fileID: 1307103509831695548}
   m_Layer: 5
   m_Name: Achievement (1)
   m_TagString: Untagged
@@ -3040,6 +3123,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1307103509831695548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3650249351758715698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 143298736962914081}
+  txt_Desc: {fileID: 3356137096808436135}
+  img_ProgressBar: {fileID: 4819168706507844865}
+  txt_Progress: {fileID: 4762040846261678206}
+  img_Icon: {fileID: 8383351329631236279}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &3692196831910123135
 GameObject:
   m_ObjectHideFlags: 0
@@ -3129,6 +3231,7 @@ GameObject:
   - component: {fileID: 1026264446181049117}
   - component: {fileID: 7059713585376086486}
   - component: {fileID: 7397120956939045235}
+  - component: {fileID: 2347430961412186382}
   m_Layer: 5
   m_Name: Achievement (6)
   m_TagString: Untagged
@@ -3196,6 +3299,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &2347430961412186382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3889009469490826965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 9087415225517073359}
+  txt_Desc: {fileID: 1154577701018659139}
+  img_ProgressBar: {fileID: 4991561176703175000}
+  txt_Progress: {fileID: 2161755622453566063}
+  img_Icon: {fileID: 5745831744967146948}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &4203974654915704866
 GameObject:
   m_ObjectHideFlags: 0
@@ -4049,6 +4171,7 @@ GameObject:
   - component: {fileID: 368227564446027948}
   - component: {fileID: 6334727619661991852}
   - component: {fileID: 7647023537363683323}
+  - component: {fileID: 3980688391980968301}
   m_Layer: 5
   m_Name: Achievement (2)
   m_TagString: Untagged
@@ -4116,6 +4239,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3980688391980968301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4911318576996301671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 7511854954709157201}
+  txt_Desc: {fileID: 4419495170677372847}
+  img_ProgressBar: {fileID: 2941891432960371130}
+  txt_Progress: {fileID: 2288796911650277896}
+  img_Icon: {fileID: 6811773939373848551}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &5244686178044102733
 GameObject:
   m_ObjectHideFlags: 0
@@ -4341,6 +4483,7 @@ GameObject:
   - component: {fileID: 794716672515818349}
   - component: {fileID: 8035461554277678201}
   - component: {fileID: 974166157492305283}
+  - component: {fileID: 4123473692675268790}
   m_Layer: 5
   m_Name: Achievement (7)
   m_TagString: Untagged
@@ -4408,6 +4551,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &4123473692675268790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5510192104827508282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 4226652880670724533}
+  txt_Desc: {fileID: 2924925888487543539}
+  img_ProgressBar: {fileID: 966231876014870439}
+  txt_Progress: {fileID: 8672601112172471545}
+  img_Icon: {fileID: 1872105588474659928}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &5575745911512287756
 GameObject:
   m_ObjectHideFlags: 0
@@ -4976,7 +5138,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "50\uC2B9 \uB2EC\uC131\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -5633,6 +5795,7 @@ GameObject:
   - component: {fileID: 1909858233891901681}
   - component: {fileID: 2805666015472512303}
   - component: {fileID: 5864441153384251437}
+  - component: {fileID: 1253734236648940511}
   m_Layer: 5
   m_Name: Achievement
   m_TagString: Untagged
@@ -5700,6 +5863,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1253734236648940511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6873450122742263765}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 4700460672325896405}
+  txt_Desc: {fileID: 3004523964078763921}
+  img_ProgressBar: {fileID: 9208315349429348798}
+  txt_Progress: {fileID: 909406646711777011}
+  img_Icon: {fileID: 7510158226225456552}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &7085401149964925675
 GameObject:
   m_ObjectHideFlags: 0
@@ -5917,7 +6099,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uC2B9\uC2B9\uC7A5\uAD6C"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -6054,7 +6236,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "10\uC218 \uB0B4\uB85C \uC2B9\uB9AC\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -6137,6 +6319,7 @@ GameObject:
   - component: {fileID: 1900463778933962891}
   - component: {fileID: 1899700212608074142}
   - component: {fileID: 2660244230936575166}
+  - component: {fileID: 7763567381032903152}
   m_Layer: 5
   m_Name: Achievement (8)
   m_TagString: Untagged
@@ -6204,6 +6387,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7763567381032903152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427524004686321453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa450bc0d106c4245afb9c63d4ed4dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementSlot
+  txt_Title: {fileID: 1962142664515420170}
+  txt_Desc: {fileID: 3985995363897110677}
+  img_ProgressBar: {fileID: 7779455165942481849}
+  txt_Progress: {fileID: 2556927455453795806}
+  img_Icon: {fileID: 1062084409771160123}
+  icon_Locked: {fileID: 0}
+  icon_Unlocked: {fileID: 0}
 --- !u!1 &7467130775923765603
 GameObject:
   m_ObjectHideFlags: 0
@@ -6346,7 +6548,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "10\uC2B9 \uB2EC\uC131\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -6483,7 +6685,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uB4F1\uC6A9\uBB38"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -6909,7 +7111,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "\uD55C \uC218 \uB2F9 \uD3C9\uADE0 20\uCD08 \uB0B4\uB85C \uC2B9\uB9AC\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -6936,8 +7138,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7046,7 +7248,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uC870\uAC74"
+  m_text: "20\uC2B9 \uB2EC\uC131\uD558\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -7320,7 +7522,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uC804\uAD11\uC11D\uD654"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
@@ -7960,7 +8162,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5C5\uC801\uBA85"
+  m_text: "\uC18D\uC804\uC18D\uACB0"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eb3e08847734440b5855582d38220fd3, type: 2}
   m_sharedMaterial: {fileID: -6760426155520887987, guid: eb3e08847734440b5855582d38220fd3, type: 2}
