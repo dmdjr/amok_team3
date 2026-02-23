@@ -1,13 +1,13 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using UnityEngine.UI;
 
 public class SettingsPanelController : PanelController
 {
-    // º¼·ý¹Ù
+    // ë³¼ë¥¨ë°”
     [SerializeField] private Slider bgmVolumeSlider;
     [SerializeField] private Slider sfxVolumeSlider;
 
-    // °ÔÀÓÁ¾·á ¹öÆ°
+    // ê²Œìž„ì¢…ë£Œ ë²„íŠ¼
     [SerializeField] private Button exitButton;
 
     private void Start()
@@ -26,9 +26,9 @@ public class SettingsPanelController : PanelController
         SoundManager.Instance.SfxVolume(value);
     }
 
-    // Á¾·á¹öÆ° Å¬¸¯½Ã
+    // ì¢…ë£Œë²„íŠ¼ í´ë¦­ì‹œ
     public void OnclickExitGameButton()
     {
-        UIManager.Instance.OpenConfirmPanel("°ÔÀÓÀ» Á¾·áÇÏ½Ã°Ú½À´Ï±î?", () => { Application.Quit(); });
+        UIManager.Instance.OpenConfirmPanel("ê²Œìž„ì„ ì¢…ë£Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?", () => { Application.Quit(); });
     }
 }

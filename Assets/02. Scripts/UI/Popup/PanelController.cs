@@ -1,11 +1,11 @@
-using System.Collections;
+ï»¿using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
 [RequireComponent(typeof(CanvasGroup))]
 public class PanelController : MonoBehaviour
 {
-    // ÆË¾÷ UIÀÇ »ı¼º°ú ÆÄ±« ±â´É ±¸Çö, ÀÚ½Ä Å¬·¡½º¿¡ »ó¼Ó
+    // íŒì—… UIì˜ ìƒì„±ê³¼ íŒŒê´´ ê¸°ëŠ¥ êµ¬í˜„, ìì‹ í´ë˜ìŠ¤ì— ìƒì†
 
     [SerializeField] private RectTransform panelTransform;
     [SerializeField] private GameObject closeButton;
@@ -26,27 +26,27 @@ public class PanelController : MonoBehaviour
         Button[] buttons = GetComponentsInChildren<Button>(true);
         foreach (Button button in buttons)
         {
-            if (button.gameObject == closeButton) 
+            if (button.gameObject == closeButton)
                 continue;
             button.onClick.AddListener(ClickButtonSound);
         }
     }
 
-    // ÆË¾÷ Ç¥½Ã
+    // íŒì—… í‘œì‹œ
     public void Show()
     {
         StopAllCoroutines();
         StartCoroutine(AnimateShow());
     }
 
-    // ÆË¾÷ ¼û±â±â
+    // íŒì—… ìˆ¨ê¸°ê¸°
     public void Hide(PanelControllerHideDelegate onComplete = null)
     {
         StopAllCoroutines();
         StartCoroutine(AnimateHide(onComplete));
     }
 
-    // ÆË¾÷ Ç¥½Ã ¾Ö´Ï¸ŞÀÌ¼Ç
+    // íŒì—… í‘œì‹œ ì• ë‹ˆë©”ì´ì…˜
     private IEnumerator AnimateShow()
     {
         canvasGroup.alpha = 0;
@@ -67,7 +67,7 @@ public class PanelController : MonoBehaviour
         panelTransform.localScale = Vector3.one;
     }
 
-    // ÆË¾÷ ¼û±â±â ¾Ö´Ï¸ŞÀÌ¼Ç
+    // íŒì—… ìˆ¨ê¸°ê¸° ì• ë‹ˆë©”ì´ì…˜
     private IEnumerator AnimateHide(PanelControllerHideDelegate onComplete)
     {
         float time = 0f;
@@ -85,17 +85,17 @@ public class PanelController : MonoBehaviour
         Destroy(gameObject);
     }
 
-    // È¿°úÀ½ ÇÒ´çÀ» À§ÇÑ ÇÔ¼ö
+    // íš¨ê³¼ìŒ í• ë‹¹ì„ ìœ„í•œ í•¨ìˆ˜
     public void ClickButtonSound()
     {
-        // SoundManager.Instance.ClickButtonSound("¹öÆ°Å¬¸¯ È¿°úÀ½");
+        // SoundManager.Instance.ClickButtonSound("ë²„íŠ¼í´ë¦­ íš¨ê³¼ìŒ");
     }
 
-    // x ¹öÆ° Å¬¸¯½Ã
+    // x ë²„íŠ¼ í´ë¦­ì‹œ
     public void OnClickCloseButton()
     {
-        // ÆË¾÷ ´İ±â È¿°úÀ½
-        // SoundManager.Instance.ClickButtonSound("È¿°úÀ½ Å¬¸³¸í");
+        // íŒì—… ë‹«ê¸° íš¨ê³¼ìŒ
+        // SoundManager.Instance.ClickButtonSound("íš¨ê³¼ìŒ í´ë¦½ëª…");
         Hide();
     }
 }

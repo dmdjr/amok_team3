@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class PlayerState : BaseState
 {
@@ -21,7 +21,7 @@ public class PlayerState : BaseState
     {
         base.OnEnter(gameLogic);
         selectedIndex = -1;
-        
+
         gameLogic.BoardController.onBlockClicked = (blockIndex) =>
         {
             // 오목판이 클릭되었을 때 처리할 로직

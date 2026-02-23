@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class AchievementUI : MonoBehaviour
 {
@@ -6,7 +6,7 @@ public class AchievementUI : MonoBehaviour
     [SerializeField] private AchievementSlot slot_10Wins;
     [SerializeField] private AchievementSlot slot_20Wins;
     [SerializeField] private AchievementSlot slot_50Wins;
-    
+
     [SerializeField] private AchievementSlot slot_Black30;
     [SerializeField] private AchievementSlot slot_White30;
     [SerializeField] private AchievementSlot slot_WinUnder20;
@@ -34,10 +34,10 @@ public class AchievementUI : MonoBehaviour
 
         // --- 2. 0/1 타입 (조건 달성형) ---
         // (조건이 true면 1, 아니면 0), 목표는 1, 퍼센트여부_False
-        
+
         // 흑 30수 이상 승리
         slot_Black30.Refresh(ach.Ach_BlackWinOver30 ? 1 : 0, 1, false);
-        
+
         // 백 30수 이상 승리
         slot_White30.Refresh(ach.Ach_WhiteWinOver30 ? 1 : 0, 1, false);
 

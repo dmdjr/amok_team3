@@ -1,8 +1,6 @@
-using System;
+﻿using System;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
-using UnityEngine.Timeline;
 using UnityEngine.UI;
 using static Constants;
 
@@ -10,11 +8,11 @@ public class GameManager : MonoBehaviour
 {
     // 임시
     [SerializeField] private TextMeshProUGUI timeText;
-    
+
     public static GameManager Instance { get; private set; }
     [SerializeField] private Button placeButton;
     public Action onPlaceButtonClicked;
- 
+
     private GameLogic _gameLogic;
     private GameType _gameType;
     private MarkerColor _playerMarkerColor;
@@ -50,8 +48,8 @@ public class GameManager : MonoBehaviour
     // 게임 시작 시 필요한 초기화 로직
     public void StartGame()
     {
-        _gameType = UIManager.Instance._gameType; 
-        _playerMarkerColor = UIManager.Instance._markerColor; 
+        _gameType = UIManager.Instance._gameType;
+        _playerMarkerColor = UIManager.Instance._markerColor;
         var isFirstPlayer = _playerMarkerColor == MarkerColor.Black;
 
         var boardController = FindFirstObjectByType<BoardController>();
