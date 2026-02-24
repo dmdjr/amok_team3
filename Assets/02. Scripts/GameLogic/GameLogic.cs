@@ -143,9 +143,9 @@ public class GameLogic
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
 
-        // 렌주룰에 위배되는지 확인 후, 위배되었다면 false 반환
         PlayerType[,] tmpBoard = (PlayerType[,])_board.Clone();
-        if (CheckGameProgress.CheckRenjuViolate(playerType, tmpBoard, row, col))
+        // 렌주룰에 위배되어 못 두는지 확인
+        if (CheckGameProgress.IsRenjuViolate(playerType, tmpBoard, row, col))
         {
             // TODO : 못 놓는다는 UI 표시
             return false;
