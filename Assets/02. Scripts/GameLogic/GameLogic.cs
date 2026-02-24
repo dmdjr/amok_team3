@@ -81,6 +81,7 @@ public class GameLogic
         _currentPlayer = newState == PlayerAState ? PlayerType.Player1 : PlayerType.Player2;
 
         _currentState.OnEnter(this);
+        GameManager.Instance.SetGameTurn(_currentPlayer);
     }
 
     // 턴 변경
