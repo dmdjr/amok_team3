@@ -60,11 +60,11 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // Game O/X UI 업데이트
+    // 턴 정보 UI 업데이트
     public void SetGameTurn(PlayerType playerTurnType)
     {
-        // _gameLogic._currentPlayer = playerTurnType;
-        // _gamePanelController.SetPlayerTurnPanel(playerTurnType);
+        var panel = FindFirstObjectByType<GamePanelController>();
+        if (panel != null) { panel.TurnUI(playerTurnType); }
     }
 
     // 시간 UI 업데이트
