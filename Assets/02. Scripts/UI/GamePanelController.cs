@@ -1,16 +1,22 @@
 ﻿using TMPro;
+using Unity.Multiplayer.PlayMode;
 using UnityEngine;
 using UnityEngine.UI;
+using static Constants;
 
 public class GamePanelController : MonoBehaviour
 {
     [SerializeField] private Image playerMarkerImage;
     [SerializeField] private Image enemyMarkerImage;
 
+    [SerializeField] private TMP_Text playerText;
     [SerializeField] private TMP_Text enemyText;
 
     [SerializeField] private Sprite blackStone;
     [SerializeField] private Sprite whiteStone;
+
+    [SerializeField] private Color turnColor = Color.yellow;
+    [SerializeField] private Color waitColor = Color.white;
 
     private void Start()
     {
@@ -24,6 +30,18 @@ public class GamePanelController : MonoBehaviour
 
         enemyText.text = (gameType == Constants.GameType.SinglePlay) ? "AI" : "플레이어2";
         enemyMarkerImage.sprite = (selectedMarker == MarkerColor.Black) ? whiteStone : blackStone;
+
+    }
+
+    // 턴에 따른 색 변경
+    public void TurnUI(Constants.PlayerType playerTurnType)
+    {
+        MarkerColor currentTurnColor = (playerTurnType == PlayerType.Player1) ? MarkerColor.Black : MarkerColor.White;
+
+        bool isTurn = (currentTurnColor == UIManager.Instance._markerColor);
+
+        playerText.color = isTurn ? turnColor : waitColor;
+        enemyText.color = isTurn ? waitColor : turnColor;
     }
 
     public void OnClickSettingsButton()

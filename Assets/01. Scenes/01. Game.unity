@@ -1553,9 +1553,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GamePanelController
   playerMarkerImage: {fileID: 1336458485}
   enemyMarkerImage: {fileID: 966124448}
+  playerText: {fileID: 223868068}
   enemyText: {fileID: 1551074849}
   blackStone: {fileID: -824027187401283259, guid: 1d4c2f83fa0a7074b887d6771b54ea0d, type: 3}
   whiteStone: {fileID: 9185100545972174240, guid: 8db103b07a40a274686b47d4ad50edc0, type: 3}
+  turnColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  waitColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1 &966124446
 GameObject:
   m_ObjectHideFlags: 0
@@ -2364,7 +2367,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   timeText: {fileID: 466120583}
-  _gameType: 0
   placeButton: {fileID: 1706288840}
 --- !u!4 &2064623133
 Transform:
