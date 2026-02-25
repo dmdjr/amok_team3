@@ -80,9 +80,10 @@ public class GameLogic
         _currentState = newState;
 
         _currentPlayer = newState == PlayerAState ? PlayerType.Player1 : PlayerType.Player2;
-
         _currentState.OnEnter(this);
-        GameManager.Instance.SetGameTurn(_currentPlayer);
+        
+        BoardController.ToggleXMarker(_currentPlayer); // 흑돌이면 x마커 보이게
+        GameManager.Instance.SetGameTurn(_currentPlayer); // 턴 표시 UI에 전달
     }
 
     // 턴 변경
@@ -143,7 +144,6 @@ public class GameLogic
             
             if (CheckGameProgress.IsRenjuViolate(PlayerType.Player1, tmpBoard, r, c))
             {
-                Debug.Log($"{i}번 -> {row}, {col} 번 보드 x 체크");
                 _boardController.PlaceXMarker(i, true);
             }
             else

@@ -3,10 +3,14 @@ using UnityEngine.EventSystems;
 
 public class Board : MonoBehaviour
 {
+    [Header("흑백 돌 표시용")]
     [SerializeField] private Sprite whiteSprite;
     [SerializeField] private Sprite blackSprite;
-    [SerializeField] private Sprite xSprite;
     [SerializeField] private SpriteRenderer markerSpriteRenderer;
+    
+    [Header("X 표시용")]
+    [SerializeField] private Sprite xSprite;
+    [SerializeField] private SpriteRenderer xMarkerSpriteRenderer;
 
     public enum MarkerType { None, Black, White, X }
     // 보드의 번호
@@ -40,10 +44,27 @@ public class Board : MonoBehaviour
             case MarkerType.White:
                 markerSpriteRenderer.sprite = whiteSprite;
                 break;
+        }
+    }
+    
+    // X 마커 설정
+    public void SetXMarker(MarkerType markerType)
+    {
+        switch (markerType)
+        {
+            case MarkerType.None:
+                xMarkerSpriteRenderer.sprite = null;
+                break;
             case MarkerType.X:
-                markerSpriteRenderer.sprite = xSprite;
+                xMarkerSpriteRenderer.sprite = xSprite;
                 break;
         }
+    }
+    
+    // x 마커 안보이게
+    public void ToggleXMarker(bool isOn)
+    {
+        xMarkerSpriteRenderer.enabled = isOn;
     }
 
     // 마우스로 클릭 시

@@ -27,31 +27,7 @@ public class BoardController : MonoBehaviour
             });
         }
     }
-
-    //보드 위치 잡기 용
-    [ContextMenu("정렬 실행")]
-    private void CreateBoard()
-    {
-        float interval = 1f / (BOARD_SIZE - 1);
-
-        for (int i = 0; i < boards.Length; i++)
-        {
-            int j = i % BOARD_SIZE;
-            int k = i / BOARD_SIZE;
-
-            float posX = -0.5f + (j * interval);
-            float posY = 0.5f - (k * interval);
-
-            boards[i].transform.localPosition = new Vector3(posX, posY, 1);
-            boards[i].transform.localScale = new Vector3(interval, interval, 1);
-
-#if UNITY_EDITOR
-            UnityEditor.EditorUtility.SetDirty(boards[i].transform);
-#endif
-        }
-
-    }
-
+    
     // 보드 전체 초기화
     public void ResetBoard()
     {
@@ -77,14 +53,50 @@ public class BoardController : MonoBehaviour
     public void PlaceXMarker(int boardIndex, bool isX)
     {
         if (isX)
-            boards[boardIndex].SetMarker(Board.MarkerType.X);
+            boards[boardIndex].SetXMarker(Board.MarkerType.X);
         else
-            boards[boardIndex].SetMarker(Board.MarkerType.None);
+            boards[boardIndex].SetXMarker(Board.MarkerType.None);
     }
 
+    // X마커 흰돌일땐 안보이게
+    public void ToggleXMarker(PlayerType playerType)
+    {
+        bool isOn = playerType == PlayerType.Player1 ? true : false;
+        
+        foreach (var board in boards)
+        {
+            board.ToggleXMarker(isOn);
+        }
+    }
+    
     // 특정 위치 마커 지우기
     public void ClearMarker(int blockIndex)
     {
         boards[blockIndex].SetMarker(Board.MarkerType.None);
     }
+    
+    #region 보드 위치 잡기 용
+    [ContextMenu("정렬 실행")]
+    private void CreateBoard()
+    {
+        float interval = 1f / (BOARD_SIZE - 1);
+
+        for (int i = 0; i < boards.Length; i++)
+        {
+            int j = i % BOARD_SIZE;
+            int k = i / BOARD_SIZE;
+
+            float posX = -0.5f + (j * interval);
+            float posY = 0.5f - (k * interval);
+
+            boards[i].transform.localPosition = new Vector3(posX, posY, 1);
+            boards[i].transform.localScale = new Vector3(interval, interval, 1);
+
+#if UNITY_EDITOR
+            UnityEditor.EditorUtility.SetDirty(boards[i].transform);
+#endif
+        }
+
+    }
+    #endregion
 }
