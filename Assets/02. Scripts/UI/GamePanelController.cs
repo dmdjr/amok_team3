@@ -73,4 +73,10 @@ public class GamePanelController : MonoBehaviour
         // 로비 버튼
         UIManager.Instance.OpenConfirmPanel("로비로 돌아가시겠습니까?", () => { UIManager.Instance.ChangeToMainScene(); });
     }
+
+    public void OnClickExitGameButton()
+    {
+        // Exit Game
+        UIManager.Instance.OpenConfirmPanel("게임을 종료하시겠습니까?", () => { Application.Quit(); });
+    }
 }
