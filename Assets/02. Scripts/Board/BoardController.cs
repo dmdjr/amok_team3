@@ -73,6 +73,15 @@ public class BoardController : MonoBehaviour
         }
     }
 
+    // 금수 위치인 마커에 x표시
+    public void PlaceXMarker(int boardIndex, bool isX)
+    {
+        if (isX)
+            boards[boardIndex].SetMarker(Board.MarkerType.X);
+        else
+            boards[boardIndex].SetMarker(Board.MarkerType.None);
+    }
+
     // 특정 위치 마커 지우기
     public void ClearMarker(int blockIndex)
     {

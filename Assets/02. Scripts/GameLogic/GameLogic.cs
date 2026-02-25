@@ -1,4 +1,5 @@
 ﻿using System;
+using UnityEngine;
 using static Constants;
 
 public class GameLogic
@@ -81,6 +82,7 @@ public class GameLogic
         _currentPlayer = newState == PlayerAState ? PlayerType.Player1 : PlayerType.Player2;
 
         _currentState.OnEnter(this);
+        GameManager.Instance.SetGameTurn(_currentPlayer);
     }
 
     // 턴 변경
@@ -113,7 +115,8 @@ public class GameLogic
         col = boardIndex % BOARD_SIZE;
 
         _board[row, col] = playerType;
-
+        PlaceXMarker();
+        
         // 착수 확정 시에 총 착수 수 증가
         _currentTotalMoves++;
 
@@ -125,6 +128,31 @@ public class GameLogic
         }
     }
 
+    // 금수 자리 마커 표시
+    public void PlaceXMarker()
+    {
+        PlayerType[,] tmpBoard = (PlayerType[,])_board.Clone();
+        
+        for (int i = 0; i < BOARD_SIZE * BOARD_SIZE; i++)
+        {
+            int r = i / BOARD_SIZE;
+            int c = i % BOARD_SIZE;
+
+            // 비어있지 않은 칸이라면 스킵
+            if (tmpBoard[r, c] != PlayerType.None) continue;
+            
+            if (CheckGameProgress.IsRenjuViolate(PlayerType.Player1, tmpBoard, r, c))
+            {
+                Debug.Log($"{i}번 -> {row}, {col} 번 보드 x 체크");
+                _boardController.PlaceXMarker(i, true);
+            }
+            else
+            {
+                _boardController.PlaceXMarker(i, false);
+            }
+        }
+    }
+    
     // 마커 표시 지우기
     public void RevertMarker(int index)
     {
@@ -143,9 +171,9 @@ public class GameLogic
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
 
-        // 렌주룰에 위배되는지 확인 후, 위배되었다면 false 반환
         PlayerType[,] tmpBoard = (PlayerType[,])_board.Clone();
-        if (CheckGameProgress.CheckRenjuViolate(playerType, tmpBoard, row, col))
+        // 렌주룰에 위배되어 못 두는지 확인
+        if (CheckGameProgress.IsRenjuViolate(playerType, tmpBoard, row, col))
         {
             // TODO : 못 놓는다는 UI 표시
             return false;
@@ -171,7 +199,7 @@ public class GameLogic
         if (CheckGameProgress.CheckGameWin(_currentPlayer, _board, row, col, true))
             return _currentPlayer == _me ? GameResult.Win : GameResult.Lose;
 
-        if (CheckGameProgress.CheckGameDraw(_board, row, col))
+        if (CheckGameProgress.CheckGameDraw(_currentTotalMoves))
             return GameResult.Draw;
 
         return GameResult.None;

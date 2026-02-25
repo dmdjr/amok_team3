@@ -108,6 +108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Board
   whiteSprite: {fileID: 9185100545972174240, guid: 8db103b07a40a274686b47d4ad50edc0, type: 3}
   blackSprite: {fileID: -824027187401283259, guid: 1d4c2f83fa0a7074b887d6771b54ea0d, type: 3}
+  xSprite: {fileID: 6383278143045528611, guid: c3259e8fe843a1a409e89662390867da, type: 3}
   markerSpriteRenderer: {fileID: 6034734450361825789}
 --- !u!61 &7802487646565045090
 BoxCollider2D:
@@ -234,7 +235,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
