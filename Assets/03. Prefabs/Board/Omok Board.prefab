@@ -13858,6 +13858,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8608229240562414121}
     m_Modifications:
+    - target: {fileID: 2093424067834423159, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_Size.x
+      value: 0.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 2093424067834423159, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_Size.y
+      value: 0.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 2093424067834423159, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2093424067834423159, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2561219859407676196, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.071428575
@@ -13909,6 +13925,22 @@ PrefabInstance:
     - target: {fileID: 5956326787784517372, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
       propertyPath: m_Name
       value: Board (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6034734450361825789, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_Size.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6034734450361825789, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_Size.y
+      value: 0.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 6034734450361825789, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6034734450361825789, guid: cf26e03c7d5ce7a4a9b6a40c5606c864, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
