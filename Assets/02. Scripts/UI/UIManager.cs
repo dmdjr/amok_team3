@@ -31,6 +31,8 @@ public class UIManager : UISingleton<UIManager>
     {
         if (canvas == null) return null;
 
+        PlayButtonSFX();
+
         GameObject gameObject = Instantiate(prefab, canvas.transform);
         RectTransform rectTransform = gameObject.GetComponent<RectTransform>();
 
@@ -75,5 +77,10 @@ public class UIManager : UISingleton<UIManager>
     public void ChangeToMainScene()
     {
         SceneManager.LoadScene("00. Main");
+    }
+
+    public void PlayButtonSFX()
+    {
+        SoundManager.Instance.PlaySFX(SoundManager.SoundType.Button);
     }
 }
