@@ -50,15 +50,15 @@ public static class CheckGameProgress
     #endregion
 
     #region 무승부 체크
-    public static bool CheckGameDraw(PlayerType[,] board, int row, int col)
+    public static bool CheckGameDraw(int totalMoves)
     {
-        return false;
+        return (totalMoves == BOARD_SIZE * BOARD_SIZE);
     }
     #endregion
 
     #region 렌주룰 체크
     // 렌주룰 위반인지 체크, 위반일 경우 true 반환 / 위반이 아닐 시 false 반환
-    public static bool CheckRenjuViolate(PlayerType who, PlayerType[,] board, int row, int col)
+    public static bool IsRenjuViolate(PlayerType who, PlayerType[,] board, int row, int col)
     {
         if (who == PlayerType.Player2 || who == PlayerType.None)
             return false;
@@ -73,42 +73,204 @@ public static class CheckGameProgress
             int[] line = CountRenjuDir(who, board, row, col, dr, dc);
 
             // 장목이라면 true반환
-            if (CheckOverLine(line))
-                return true;
+            if (CheckOverLine(line)) return true;
             
-            // 3 3이라면 count 증가
-            doubleThreeCount += CheckDoubleThree(line);
-            if (doubleThreeCount >= 2) return true;
+            // 3 3이나 4 4를 위반했다면 true반환
+            CheckRenjuDoubleViolate(line, ref doubleThreeCount, ref doubleFourCount);
+            if (doubleThreeCount >= 2 || doubleFourCount >= 2) return true;
         }
 
         return false;
     }
 
-    // 3 3인지 체크
-    private static int CheckDoubleThree(int[] line)
+    private static void CheckRenjuDoubleViolate(int[] line, ref int doubleThreeCount, ref int doubleFourCount)
     {
-        int isFound = 0;
-        int startPos = -99;
-        int previousPos = -99;
+        int fourPrevPos = -99; 
+        int threePrevPos = -99;
         
-        for (int i = 1; i < line.Length - 1; i++)
+        for (int i = 0; i < line.Length; i++)
         {
-            // 빈 칸이라면 그 곳에 한번 흑돌을 놔본다
+            if (line[i] == 0)
+            {
+                line[i] = 1; // 빈 곳에 두어봄
+                int left = 0; 
+                int right = 0;
+
+                // 연속된 돌의 갯수 
+                int count = CheckLength(line, ref left, ref right, i);
+
+                // 발견된 연속된 값이 중앙값을 포함하지 않는다면 넘어감
+                if (left + 1 > 5 && right - 1 < 5)
+                {
+                    line[i] = 0;
+                    continue;
+                }
+                
+                // 5일 시, 4로 판정
+                if (count == 5)
+                {
+                    if (Mathf.Abs((left + 1) - fourPrevPos) >= 2)
+                    {
+                        fourPrevPos = left + 1;
+                        doubleFourCount++;
+                    }
+                }
+                // 4일 시, 여러 조건 체크 후 3인지 판정
+                else if (count == 4)
+                {
+                    if (Mathf.Abs((left + 1) - threePrevPos) >= 2)
+                    {
+                        if (left >= 0 && right < line.Length && line[left] == 0 && line[right] == 0)
+                        {
+                            if (CanBeFive(line, left, right))
+                            {
+                                threePrevPos = left + 1;
+                                doubleThreeCount++;
+                            }
+                        }
+                    }
+                }
+
+                line[i] = 0;
+            }
+        }
+    }
+
+    // 연속된 돌의 길이 찾기
+    private static int CheckLength(int[] line, ref int left, ref int right, int index)
+    {
+        int count = 1;
+        
+        // 왼쪽 방향 탐색
+        for (left = index - 1; left >= 0; left--)
+        {
+            if (line[left] == 1) count++;
+            else break;
+        }
+        // 오른쪽 방향 탐색
+        for (right = index + 1; right < line.Length; right++)
+        {
+            if (line[right] == 1) count++;
+            else break;
+        }
+
+        return count;
+    }
+    
+    // 한개를 추가할 시 정확히 5가 되는지 판별
+    private static bool CanBeFive(int[] line, int left, int right)
+    {
+        if (left < 0 || right >= line.Length)
+            return false;
+
+        if (line[left] != 0 || line[right] != 0)
+            return false;
+        
+        line[left] = 1;
+        int l = 0;
+        int r = 0;
+        int leftLength = CheckLength(line, ref l, ref r, left);
+        line[left] = 0;
+
+        line[right] = 1;
+        l = 0; r = 0;
+        int rightLength = CheckLength(line, ref l, ref r, right);
+        line[right] = 0;
+
+        return (leftLength == 5 && rightLength == 5);
+    }
+    
+    // 장목인지 체크
+    private static bool CheckOverLine(int[] line)
+    {
+        int count = 0;
+
+        foreach (var marker in line)
+        {
+            if (marker == 1)
+            {
+                count++;
+                if (count >= 6)
+                    return true;
+            }
+            else
+                count = 0;
+        }
+
+        return false;
+    }
+
+    // 놓을 곳 기준으로 한 줄을 line 배열에 받아옴
+    private static int[] CountRenjuDir(PlayerType who, PlayerType[,] board, int row, int col, int dr, int dc)
+    {
+        int[] line = new int[11];
+
+        for (int i = -5; i <= 5; i++)
+        {
+            int nowRow = row + (dr * i);
+            int nowCol = col + (dc * i);
+
+            // 보드 범위 바깥으로 넘어갈 시, -1로 저장
+            if (nowRow < 0 || nowCol < 0 || nowRow >= BOARD_SIZE || nowCol >= BOARD_SIZE)
+                line[i + 5] = -1;
+            else
+                line[i + 5] = (int)board[nowRow, nowCol];
+        }
+
+        return line;
+    }
+    #endregion
+    
+    #region 이전, 임시용 렌주로직
+    private static bool CanBeFour(int[] line)
+    {
+        int count = 0;
+        
+        for (int i = 0; i < line.Length; i++)
+        {
             if (line[i] == 0)
             {
                 line[i] = 1;
+                
+                // 5개가 된다면 count 증가
+                int left = 0;
+                int right = 0;
+                int length = CheckLength(line, ref left, ref right, i);
+                if (length == 4) count++;
 
-                if (IsOpenedFour(line, out startPos))
-                {
-                    if (Mathf.Abs(startPos - previousPos) >= 2)
-                    {
-                        isFound++;
-                        previousPos = startPos;
-                    }
-                }
+                if (count == 2) return true;
                 
                 line[i] = 0;
             }
+        }
+        
+        return false;
+    }
+    
+    // 3인지 체크
+    private static int CheckThreeCount(int[] line)
+    {
+        int isFound = 0;
+        int previousPos = -99;
+        
+        for (int i = 2; i < line.Length - 2; i++)
+        {
+            if (line[i] != 0) continue;
+         
+            // 빈 칸이라면 그 곳에 한번 흑돌을 놔본다
+            line[i] = 1;
+            
+            // 열린 4인치 체크
+            if (IsOpenedFour(line, out int startPos))
+            {
+                if (Mathf.Abs(startPos - previousPos) >= 2)
+                {
+                    isFound++;
+                    previousPos = startPos;
+                }
+            }
+            
+            line[i] = 0;
         }
 
         return isFound;
@@ -143,8 +305,8 @@ public static class CheckGameProgress
         return false;
     }
 
-    // 4 4인지 체크
-    private static int CheckDoubleFour(int[] line)
+    // 4인지 체크
+    private static int CheckFourCount(int[] line)
     {
         int blackCount = 0;
         int isFound = 0;
@@ -153,80 +315,37 @@ public static class CheckGameProgress
         
         for (int i = 0; i < line.Length; i++)
         {
+            if (line[i] != 0) continue;
+         
             // 빈 칸이라면 그 곳에 한번 흑돌을 놔본다
-            if (line[i] == 0)
+            line[i] = 1;
+            // 빈칸에 흑돌을 놨을 때, 5가 성사되는지 체크
+            for (int j = 0; j < line.Length; j++)
             {
-                line[i] = 1;
-                // 빈칸에 흑돌을 놨을 때, 5가 성사되는지 체크
-                for (int j = 0; j < line.Length; j++)
+                if (line[j] == 1) 
+                    blackCount++;
+                else 
+                    blackCount = 0;
+
+                // 5가 되는 흑돌의 중간 값 저장
+                if (blackCount == 3) position = j;
+
+                // 이전 성사된 5의 중간 위치 값과 위치가 1 이상 차이 날 때 
+                if (blackCount == 5 && !CheckOverLine(line)
+                    && (Mathf.Abs(position - lastPosition) >= 2))
                 {
-                    if (line[j] == 1) 
-                        blackCount++;
-                    else 
-                        blackCount = 0;
-
-                    // 5가 되는 흑돌의 중간 값 저장
-                    if (blackCount == 3)
-                        position = j;
-
-                    if (blackCount == 5 && !CheckOverLine(line))
-                    {
-                        // 이전 성사된 5의 중간 위치 값과 위치가 1 이상 차이 날 때 
-                        if (Mathf.Abs(position - lastPosition) >= 2)
-                        {
-                            lastPosition = position;
-                            blackCount = 0;
-                            isFound++;
-                        }
-                    }
+                    lastPosition = position;
+                    blackCount = 0;
+                    isFound++;
                 }
-                
-                blackCount = 0;
-                line[i] = 0;
             }
+            
+            blackCount = 0;
+            line[i] = 0;
         }
 
         return isFound;
     }
-
-    // 장목인지 체크
-    private static bool CheckOverLine(int[] line)
-    {
-        int count = 0;
-
-        foreach (var marker in line)
-        {
-            if (marker == 1)
-            {
-                count++;
-                if (count >= 6)
-                    return true;
-            }
-            else
-                count = 0;
-        }
-
-        return false;
-    }
-
-    // 놓을 곳 기준으로 한 줄을 line 배열에 받아옴
-    private static int[] CountRenjuDir(PlayerType who, PlayerType[,] board, int row, int col, int dr, int dc)
-    {
-        int[] line = new int[9];
-
-        for (int i = -4; i <= 4; i++)
-        {
-            int nowRow = row + (dr * i);
-            int nowCol = col + (dc * i);
-
-            // 보드 범위 바깥으로 넘어갈 시, -1로 저장
-            if (nowRow < 0 || nowCol < 0 || nowRow >= BOARD_SIZE || nowCol >= BOARD_SIZE)
-                line[i + 4] = -1;
-            else
-                line[i + 4] = (int)board[nowRow, nowCol];
-        }
-
-        return line;
-    }
     #endregion
+    
 }

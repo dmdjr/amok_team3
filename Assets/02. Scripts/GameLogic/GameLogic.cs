@@ -81,6 +81,7 @@ public class GameLogic
         _currentPlayer = newState == PlayerAState ? PlayerType.Player1 : PlayerType.Player2;
 
         _currentState.OnEnter(this);
+        GameManager.Instance.SetGameTurn(_currentPlayer);
     }
 
     // 턴 변경
@@ -143,9 +144,9 @@ public class GameLogic
         var row = index / BOARD_SIZE;
         var col = index % BOARD_SIZE;
 
-        // 렌주룰에 위배되는지 확인 후, 위배되었다면 false 반환
         PlayerType[,] tmpBoard = (PlayerType[,])_board.Clone();
-        if (CheckGameProgress.CheckRenjuViolate(playerType, tmpBoard, row, col))
+        // 렌주룰에 위배되어 못 두는지 확인
+        if (CheckGameProgress.IsRenjuViolate(playerType, tmpBoard, row, col))
         {
             // TODO : 못 놓는다는 UI 표시
             return false;
@@ -171,7 +172,7 @@ public class GameLogic
         if (CheckGameProgress.CheckGameWin(_currentPlayer, _board, row, col, true))
             return _currentPlayer == _me ? GameResult.Win : GameResult.Lose;
 
-        if (CheckGameProgress.CheckGameDraw(_board, row, col))
+        if (CheckGameProgress.CheckGameDraw(_currentTotalMoves))
             return GameResult.Draw;
 
         return GameResult.None;
