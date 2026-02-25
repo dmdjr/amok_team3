@@ -26,6 +26,7 @@ public class GamePanelController : MonoBehaviour
     // 선택된 돌의 색, 게임타입 받기
     public void InitTopUI(Constants.GameType gameType, MarkerColor selectedMarker)
     {
+        playerText.text = (gameType == Constants.GameType.SinglePlay) ? "플레이어" : "플레이어1";
         playerMarkerImage.sprite = (selectedMarker == MarkerColor.Black) ? blackStone : whiteStone;
 
         enemyText.text = (gameType == Constants.GameType.SinglePlay) ? "AI" : "플레이어2";
