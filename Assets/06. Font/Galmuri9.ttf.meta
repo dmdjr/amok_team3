@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: edbcedcbf1a5d44dd9cbe8d51f6c0b49
+guid: 14586ec658f9f4128864895abe629e48
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - NanumGothic
+  - Galmuri9
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
