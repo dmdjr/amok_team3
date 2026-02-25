@@ -53,7 +53,7 @@ public class GamePanelController : MonoBehaviour
     public void OnClickPlaceButton()
     {
         // 착수버튼
-        // SoundManager.Instance.ClickButtonSound("착수 효과음 이름");
+        SoundManager.Instance.PlaySFX(SoundManager.SoundType.Place);
     }
 
     public void OnClickResignButton()

@@ -33,7 +33,7 @@ public class PanelController : MonoBehaviour
     }
 
     // 팝업 표시
-    public void Show()
+    public virtual void Show()
     {
         StopAllCoroutines();
         StartCoroutine(AnimateShow());
@@ -85,17 +85,16 @@ public class PanelController : MonoBehaviour
         Destroy(gameObject);
     }
 
-    // 효과음 할당을 위한 함수
     public void ClickButtonSound()
     {
-        // SoundManager.Instance.ClickButtonSound("버튼클릭 효과음");
+        SoundManager.Instance.PlaySFX(SoundManager.SoundType.Button);
     }
 
     // x 버튼 클릭시
     public void OnClickCloseButton()
     {
         // 팝업 닫기 효과음
-        // SoundManager.Instance.ClickButtonSound("효과음 클립명");
+        SoundManager.Instance.PlaySFX(SoundManager.SoundType.Close);
         Hide();
     }
 }

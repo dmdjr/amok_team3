@@ -1534,7 +1534,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 033766cc31c97904bae4404b8a079544, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.1
   m_Pitch: 1
@@ -1681,9 +1681,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6ac2281a89102340b89fdc00114c4c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  closeClips:
+  - {fileID: 8300000, guid: 7e23cb852a3fd4e788aca72da6665245, type: 3}
+  - {fileID: 8300000, guid: 42ae225fdb1904702a92e22093424549, type: 3}
+  - {fileID: 8300000, guid: 4af952e562e5246c7841f682b6b126ad, type: 3}
+  - {fileID: 8300000, guid: 76827b774477f4a30816b9316be1c941, type: 3}
+  placeClips:
+  - {fileID: 8300000, guid: 99348d26b121bdf40bca2ff30b000207, type: 3}
+  - {fileID: 8300000, guid: 030515f205b54fc478961cbe39c4e75e, type: 3}
+  - {fileID: 8300000, guid: 05b517e735c2cec4abd77c440b4c76ad, type: 3}
+  - {fileID: 8300000, guid: 0e6d4d48fef8bd34f9a18cc6b7ed156c, type: 3}
+  buttonClips:
+  - {fileID: 8300000, guid: e24a1bb1d8ae64cb48cad6c57dfce2d2, type: 3}
+  - {fileID: 8300000, guid: 0072dd13ef3ac4e68ac08295a28df10e, type: 3}
+  - {fileID: 8300000, guid: 38db8e57c57fc4128936a857592590e1, type: 3}
+  - {fileID: 8300000, guid: 16c2014c8ef50476c8d7b7b8f1e3205f, type: 3}
+  - {fileID: 8300000, guid: 141b984e459bc422c8c0e500b4f52d92, type: 3}
   bgmAudio: {fileID: 1019785662}
   sfxAudio: {fileID: 952520004}
-  clips: []
 --- !u!1 &1144068224
 GameObject:
   m_ObjectHideFlags: 0
@@ -2335,6 +2350,8 @@ MonoBehaviour:
   achievementsPanel: {fileID: 2687236143809134361, guid: c1f1027bf64e2e34da9a027ef3d0df41, type: 3}
   resultPanel: {fileID: 7595076808159152597, guid: c37c4cd8080353b43b83abc785cb4415, type: 3}
   confirmPanel: {fileID: 3720653495652768150, guid: ff8b547d9b8b6d642987d1f2f0d3e80b, type: 3}
+  _gameType: 0
+  _markerColor: 0
 --- !u!4 &1851152175
 Transform:
   m_ObjectHideFlags: 0

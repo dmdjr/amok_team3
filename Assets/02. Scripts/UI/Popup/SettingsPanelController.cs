@@ -10,10 +10,19 @@ public class SettingsPanelController : PanelController
     // 게임종료 버튼
     [SerializeField] private Button exitButton;
 
-    private void Start()
+    public override void Show()
     {
-        bgmVolumeSlider.onValueChanged.AddListener(BgmSliderChanged);
-        sfxVolumeSlider.onValueChanged.AddListener(SfxSliderChanged);
+        base.Show();
+
+        // 현재 볼륨슬라이더의 값 저장용
+        if (SoundManager.Instance != null)
+        {
+            bgmVolumeSlider.value = SoundManager.Instance.GetBgmVolume();
+            sfxVolumeSlider.value = SoundManager.Instance.GetSfxVolume();
+
+            bgmVolumeSlider.onValueChanged.AddListener(BgmSliderChanged);
+            sfxVolumeSlider.onValueChanged.AddListener(SfxSliderChanged);
+        }
     }
 
     private void BgmSliderChanged(float value)
