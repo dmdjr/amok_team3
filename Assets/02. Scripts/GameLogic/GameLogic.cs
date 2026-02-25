@@ -35,9 +35,7 @@ public class GameLogic
     private int _myMoveCount = 0;         // 내 착수 수
 
     private float _totalMyThinkingTime;   // 이번 게임에서 내가 쓴 총 시간
-    private float _testTimer;           // ***** 삭제 예정 *****  -> 테스트용 임시 시간 변수
-
-
+    
     //생성자
     public GameLogic(GameType gameType, BoardController boardController, bool isBlackPlayer = true)
     {
@@ -211,9 +209,7 @@ public class GameLogic
         if (gameResult == GameResult.None) return;
 
         // '나'의 승리 여부를 계산
-        bool amIWinner = _me == PlayerType.Player1 ?
-            gameResult == GameResult.Win :
-            gameResult == GameResult.Lose;
+        bool amIWinner = (gameResult == GameResult.Win);
         GameOver(amIWinner);
 
         // 결과 메시지를 ResultPanel 팝업에 전달
