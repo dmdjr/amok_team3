@@ -1,4 +1,5 @@
 ﻿using System;
+using UnityEngine;
 using static Constants;
 
 public class GameLogic
@@ -114,7 +115,8 @@ public class GameLogic
         col = boardIndex % BOARD_SIZE;
 
         _board[row, col] = playerType;
-
+        PlaceXMarker();
+        
         // 착수 확정 시에 총 착수 수 증가
         _currentTotalMoves++;
 
@@ -126,6 +128,31 @@ public class GameLogic
         }
     }
 
+    // 금수 자리 마커 표시
+    public void PlaceXMarker()
+    {
+        PlayerType[,] tmpBoard = (PlayerType[,])_board.Clone();
+        
+        for (int i = 0; i < BOARD_SIZE * BOARD_SIZE; i++)
+        {
+            int r = i / BOARD_SIZE;
+            int c = i % BOARD_SIZE;
+
+            // 비어있지 않은 칸이라면 스킵
+            if (tmpBoard[r, c] != PlayerType.None) continue;
+            
+            if (CheckGameProgress.IsRenjuViolate(PlayerType.Player1, tmpBoard, r, c))
+            {
+                Debug.Log($"{i}번 -> {row}, {col} 번 보드 x 체크");
+                _boardController.PlaceXMarker(i, true);
+            }
+            else
+            {
+                _boardController.PlaceXMarker(i, false);
+            }
+        }
+    }
+    
     // 마커 표시 지우기
     public void RevertMarker(int index)
     {

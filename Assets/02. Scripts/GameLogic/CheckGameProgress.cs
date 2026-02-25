@@ -73,13 +73,22 @@ public static class CheckGameProgress
             int[] line = CountRenjuDir(who, board, row, col, dr, dc);
 
             // 장목이라면 true반환
-            if (CheckOverLine(line)) return true;
+            if (CheckOverLine(line))
+            {
+                board[row, col] = PlayerType.None;
+                return true;
+            }
             
             // 3 3이나 4 4를 위반했다면 true반환
             CheckRenjuDoubleViolate(line, ref doubleThreeCount, ref doubleFourCount);
-            if (doubleThreeCount >= 2 || doubleFourCount >= 2) return true;
+            if (doubleThreeCount >= 2 || doubleFourCount >= 2)
+            {
+                board[row, col] = PlayerType.None;
+                return true;
+            }
         }
 
+        board[row, col] = PlayerType.None;
         return false;
     }
 
