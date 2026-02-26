@@ -37,11 +37,17 @@ public class PanelController : MonoBehaviour
     {
         StopAllCoroutines();
         StartCoroutine(AnimateShow());
+
+        // 시간 멈추기
+        Time.timeScale = 0f;
     }
 
     // 팝업 숨기기
     public void Hide(PanelControllerHideDelegate onComplete = null)
     {
+        // 시간 흐르게
+        Time.timeScale = 1f;
+
         StopAllCoroutines();
         StartCoroutine(AnimateHide(onComplete));
     }
@@ -55,7 +61,7 @@ public class PanelController : MonoBehaviour
         float time = 0;
         while (time < durationTime)
         {
-            time += Time.deltaTime;
+            time += Time.unscaledDeltaTime;
             float percent = time / durationTime;
 
             canvasGroup.alpha = percent;

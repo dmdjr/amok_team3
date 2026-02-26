@@ -35,8 +35,8 @@ public class SelectMarkerPanelController : PanelController
     // 색 변경
     public void SelectedColor()
     {
-        blackButton.image.color = Color.white;
-        whiteButton.image.color = Color.white;
+        blackButton.image.color = new Color32(200, 200, 200, 255);
+        whiteButton.image.color = new Color32(200, 200, 200, 255);
 
         if (selectedMarker == MarkerColor.Black)
         {
