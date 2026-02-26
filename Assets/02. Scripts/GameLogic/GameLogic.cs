@@ -229,6 +229,8 @@ public class GameLogic
 
         // 결과창 팝업 열기
         UIManager.Instance.OpenResultPanel(resultStr, ResetGame);
+        
+        BoardController.ResetXMarker();
     }
 
     // 게임 스탯 정보를 담는 클래스 생성 후, StatManager에 전달

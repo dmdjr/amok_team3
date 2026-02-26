@@ -48,7 +48,7 @@ public static class CheckGameProgress
         return cnt;
     }
     #endregion
-
+    
     #region 무승부 체크
     public static bool CheckGameDraw(int totalMoves)
     {
