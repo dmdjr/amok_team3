@@ -4,11 +4,11 @@ using static Constants;
 
 public static class OmokAI
 {
-    // 튜닝 파라미터
-    private const int SEARCH_DEPTH = 3;       // 2~4 권장(높을수록 강하지만 느려짐)
+    private const int SEARCH_DEPTH = 3;       // 2~4(높을수록 강하지만 느려짐)
     private const int CANDIDATE_RADIUS = 2;   // 주변 후보 생성 반경
     private const int WIN_SCORE = 1_000_000;
 
+    #region 최적 수 찾기
     public static (int row, int col)? GetBestMove(PlayerType[,] board, PlayerType aiType)
     {
         var humanType = (aiType == PlayerType.Player1) ? PlayerType.Player2 : PlayerType.Player1;
@@ -71,7 +71,10 @@ public static class OmokAI
 
         return (bestMove != (-1, -1)) ? bestMove : null;
     }
+   #endregion
 
+
+   #region 알파베타 탐색
     private static int AlphaBeta(
         PlayerType[,] board,
         int depth,
@@ -132,8 +135,9 @@ public static class OmokAI
             return best;
         }
     }
+    #endregion
 
-    // 후보수: 놓인 돌 주변 radius 내의 빈 칸만
+    #region 후보 수 생성
     private static List<(int r, int c)> GenerateCandidates(PlayerType[,] board, int radius)
     {
         int n = board.GetLength(0);
@@ -161,8 +165,9 @@ public static class OmokAI
 
         return hasAnyStone ? new List<(int r, int c)>(set) : new List<(int r, int c)>();
     }
+    #endregion
 
-    // 평가 함수 (간단 위협 기반)
+    #region 평가&위협 계산
     private static int Evaluate(PlayerType[,] board, PlayerType aiType, PlayerType humanType)
     {
         const int OPEN4 = 100000;
@@ -235,7 +240,10 @@ public static class OmokAI
 
         return score;
     }
+    #endregion
 
+
+    #region 승리 판정
     private static bool CheckWinFrom(PlayerType[,] board, int r, int c, PlayerType who, bool needExactFiveForBlack)
     {
         if (who == PlayerType.None) return false;
@@ -259,6 +267,7 @@ public static class OmokAI
         }
         return false;
     }
+    #endregion
 
     private static int CountDir(PlayerType[,] board, int r, int c, int dr, int dc, PlayerType who)
     {
