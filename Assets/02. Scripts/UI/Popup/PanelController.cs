@@ -32,6 +32,13 @@ public class PanelController : MonoBehaviour
         }
     }
 
+    // esc와 우클릭으로 팝업을 닫는 기능
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetMouseButtonDown(1))
+            OnClickCloseButton();
+    }
+
     // 팝업 표시
     public virtual void Show()
     {
@@ -79,7 +86,7 @@ public class PanelController : MonoBehaviour
         float time = 0f;
         while (time < durationTime)
         {
-            time += Time.deltaTime;
+            time += Time.unscaledDeltaTime;
             float percent = 1f - (time / durationTime);
 
             canvasGroup.alpha = percent;
