@@ -221,8 +221,8 @@ MonoBehaviour:
   m_text: "\uC815\uB9D0 \uAE30\uAD8C \uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?\n\uAC8C\uC784\uC744
     \uC885\uB8CC\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?\n\uB85C\uBE44\uB85C \uB3CC\uC544\uAC00\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 177556253c76f66468bc1e5f47f02f31, type: 2}
-  m_sharedMaterial: {fileID: 2727702079441463862, guid: 177556253c76f66468bc1e5f47f02f31, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 365d0a8998caa48df941e21cb31ff7a7, type: 2}
+  m_sharedMaterial: {fileID: 1850422755842735263, guid: 365d0a8998caa48df941e21cb31ff7a7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -597,8 +597,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uD655\uC778"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 177556253c76f66468bc1e5f47f02f31, type: 2}
-  m_sharedMaterial: {fileID: 2727702079441463862, guid: 177556253c76f66468bc1e5f47f02f31, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 365d0a8998caa48df941e21cb31ff7a7, type: 2}
+  m_sharedMaterial: {fileID: 1850422755842735263, guid: 365d0a8998caa48df941e21cb31ff7a7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
