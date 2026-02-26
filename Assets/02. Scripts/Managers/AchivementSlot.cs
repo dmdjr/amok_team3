@@ -12,9 +12,7 @@ public class AchievementSlot : MonoBehaviour
 
     //아이콘 설정 
     [SerializeField] private Image img_Icon;           // 아이콘 이미지 컴포넌트
-    [SerializeField] private Sprite icon_Locked;       // 잠긴 아이콘 (회색)
-    [SerializeField] private Sprite icon_Unlocked;     // 달성 아이콘 (컬러)
-
+    [SerializeField] private Sprite iconSprite;
 
 
     // 외부에서 값만 던져주면 알아서 UI를 바꿈
@@ -40,14 +38,14 @@ public class AchievementSlot : MonoBehaviour
 
         // 4. 달성 여부에 따른 디자인 변경
         bool isCompleted = (currentVal >= maxVal);
-
+        img_Icon.sprite = iconSprite;
         if (isCompleted)
         {
-            img_Icon.sprite = icon_Unlocked;   // 컬러 아이콘
+            img_Icon.color = Color.white;
         }
         else
         {
-            img_Icon.sprite = icon_Locked;     // 회색 아이콘
+            img_Icon.color = new Color(1f, 1f, 1f, 0.5f);
         }
     }
 }
