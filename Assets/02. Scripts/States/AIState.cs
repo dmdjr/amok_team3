@@ -40,7 +40,7 @@ public class AIState : BaseState
             int col = result.Value.col;
             int index = row * BOARD_SIZE + col;
 
-            // 안전장치: 한 번 더 합법수인지 확인
+            // 한 번 더 합법수인지 확인
             if (gameLogic.IsPlaceable(index, _playerType))
             {
                 HandleMove(gameLogic, index);
@@ -52,15 +52,15 @@ public class AIState : BaseState
         HandleNextTurn(gameLogic);
     }
 
-    public override void OnExit(GameLogic gameLogic)
-    {
-        // AI는 보통 구독 해제할 이벤트가 없음
-    }
-
     protected override void OnTimeout(GameLogic gameLogic)
     {
-        // AI 시간 초과 시 턴 넘김(팀 룰에 맞게)
+        // AI 시간 초과 시 턴 넘김
         HandleNextTurn(gameLogic);
+    }
+
+    public override void OnExit(GameLogic gameLogic)
+    {
+        //없음
     }
 
 
