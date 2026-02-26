@@ -60,8 +60,6 @@ public class AIState : BaseState
 
     public override void OnExit(GameLogic gameLogic)
     {
-        //없음
+        SoundManager.Instance.PlaySFX(SoundManager.SoundType.Place);
     }
-
-
 }
