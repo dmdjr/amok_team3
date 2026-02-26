@@ -1,6 +1,14 @@
 using UnityEngine;
 using static Constants;
 
+public struct Marker
+{
+    public int type;
+    public (int, int) index;
+    
+    // int값에 대입시 자동으로 형변환 되어 type 반환
+    public static implicit operator int(Marker marker) => marker.type;
+}
 
 public static class CheckGameProgress
 {
@@ -70,7 +78,7 @@ public static class CheckGameProgress
 
         foreach (var (dr, dc) in dirs)
         {
-            int[] line = CountRenjuDir(who, board, row, col, dr, dc);
+            Marker[] line = CountRenjuDir(who, board, row, col, dr, dc);
 
             // 장목이라면 true반환
             if (CheckOverLine(line))
@@ -92,7 +100,7 @@ public static class CheckGameProgress
         return false;
     }
 
-    private static void CheckRenjuDoubleViolate(int[] line, ref int doubleThreeCount, ref int doubleFourCount)
+    private static void CheckRenjuDoubleViolate(Marker[] line, ref int doubleThreeCount, ref int doubleFourCount)
     {
         int fourPrevPos = -99; 
         int threePrevPos = -99;
@@ -101,17 +109,17 @@ public static class CheckGameProgress
         {
             if (line[i] == 0)
             {
-                line[i] = 1; // 빈 곳에 두어봄
+                line[i].type = 1; // 빈 곳에 두어봄
                 int left = 0; 
                 int right = 0;
 
                 // 연속된 돌의 갯수 
-                int count = CheckLength(line, ref left, ref right, i);
+                int count = CheckLength(line, out left, out right, i);
 
                 // 발견된 연속된 값이 중앙값을 포함하지 않는다면 넘어감
                 if (left + 1 > 5 && right - 1 < 5)
                 {
-                    line[i] = 0;
+                    line[i].type = 0;
                     continue;
                 }
                 
@@ -140,13 +148,13 @@ public static class CheckGameProgress
                     }
                 }
 
-                line[i] = 0;
+                line[i].type = 0;
             }
         }
     }
 
     // 연속된 돌의 길이 찾기
-    private static int CheckLength(int[] line, ref int left, ref int right, int index)
+    private static int CheckLength(Marker[] line, out int left, out int right, int index)
     {
         int count = 1;
         
@@ -167,30 +175,29 @@ public static class CheckGameProgress
     }
     
     // 한개를 추가할 시 정확히 5가 되는지 판별
-    private static bool CanBeFive(int[] line, int left, int right)
+    private static bool CanBeFive(Marker[] line, int left, int right)
     {
-        if (left < 0 || right >= line.Length)
+        if (left < 0 || line[left] != 0 ||
+            right >= line.Length || line[right] != 0)
             return false;
 
-        if (line[left] != 0 || line[right] != 0)
-            return false;
-        
-        line[left] = 1;
         int l = 0;
         int r = 0;
-        int leftLength = CheckLength(line, ref l, ref r, left);
-        line[left] = 0;
+        
+        line[left].type = 1;
+        int leftLength = CheckLength(line, out l, out r, left);
+        line[left].type = 0;
 
-        line[right] = 1;
+        line[right].type = 1;
         l = 0; r = 0;
-        int rightLength = CheckLength(line, ref l, ref r, right);
-        line[right] = 0;
+        int rightLength = CheckLength(line, out l, out r, right);
+        line[right].type = 0;
 
         return (leftLength == 5 && rightLength == 5);
     }
     
     // 장목인지 체크
-    private static bool CheckOverLine(int[] line)
+    private static bool CheckOverLine(Marker[] line)
     {
         int count = 0;
 
@@ -210,9 +217,9 @@ public static class CheckGameProgress
     }
 
     // 놓을 곳 기준으로 한 줄을 line 배열에 받아옴
-    private static int[] CountRenjuDir(PlayerType who, PlayerType[,] board, int row, int col, int dr, int dc)
+    private static Marker[] CountRenjuDir(PlayerType who, PlayerType[,] board, int row, int col, int dr, int dc)
     {
-        int[] line = new int[11];
+        Marker[] line = new Marker[11];
 
         for (int i = -5; i <= 5; i++)
         {
@@ -221,9 +228,15 @@ public static class CheckGameProgress
 
             // 보드 범위 바깥으로 넘어갈 시, -1로 저장
             if (nowRow < 0 || nowCol < 0 || nowRow >= BOARD_SIZE || nowCol >= BOARD_SIZE)
-                line[i + 5] = -1;
+            {
+                line[i + 5].type = -1;
+                line[i + 5].index = ( -1, -1);
+            }
             else
-                line[i + 5] = (int)board[nowRow, nowCol];
+            {
+                line[i + 5].type = (int)board[nowRow, nowCol];
+                line[i + 5].index = (row, col);
+            }
         }
 
         return line;
@@ -231,7 +244,7 @@ public static class CheckGameProgress
     #endregion
     
     #region 이전, 임시용 렌주로직
-    private static bool CanBeFour(int[] line)
+    private static bool CanBeFour(Marker[] line)
     {
         int count = 0;
         
@@ -239,17 +252,17 @@ public static class CheckGameProgress
         {
             if (line[i] == 0)
             {
-                line[i] = 1;
+                line[i].type = 1;
                 
                 // 5개가 된다면 count 증가
                 int left = 0;
                 int right = 0;
-                int length = CheckLength(line, ref left, ref right, i);
+                int length = CheckLength(line, out left, out right, i);
                 if (length == 4) count++;
 
                 if (count == 2) return true;
                 
-                line[i] = 0;
+                line[i].type = 0;
             }
         }
         
@@ -315,7 +328,7 @@ public static class CheckGameProgress
     }
 
     // 4인지 체크
-    private static int CheckFourCount(int[] line)
+    private static int CheckFourCount(Marker[] line)
     {
         int blackCount = 0;
         int isFound = 0;
@@ -327,7 +340,7 @@ public static class CheckGameProgress
             if (line[i] != 0) continue;
          
             // 빈 칸이라면 그 곳에 한번 흑돌을 놔본다
-            line[i] = 1;
+            line[i].type = 1;
             // 빈칸에 흑돌을 놨을 때, 5가 성사되는지 체크
             for (int j = 0; j < line.Length; j++)
             {
@@ -350,7 +363,7 @@ public static class CheckGameProgress
             }
             
             blackCount = 0;
-            line[i] = 0;
+            line[i].type = 0;
         }
 
         return isFound;
