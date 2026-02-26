@@ -1694,8 +1694,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 1161474339587601931}
   txt_Progress: {fileID: 3056449358541035768}
   img_Icon: {fileID: 2846615204183155168}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: -4850083590519221021, guid: 31c898520fa8fab4298e6a73bd21b04c, type: 3}
 --- !u!1 &1915325591693729337
 GameObject:
   m_ObjectHideFlags: 0
@@ -2643,8 +2642,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 4382784666987446958}
   txt_Progress: {fileID: 2271525085865681953}
   img_Icon: {fileID: 8752110054911124768}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: 4082809853584436949, guid: 93e34781c128b1240b1970b739a5468b, type: 3}
 --- !u!1 &2784829780030551856
 GameObject:
   m_ObjectHideFlags: 0
@@ -2892,8 +2890,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 3472838453225429092}
   txt_Progress: {fileID: 5165169840691920471}
   img_Icon: {fileID: 6312141229211371588}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: -22417592259214250, guid: 4cb889f34bad883438333af466ee3eef, type: 3}
 --- !u!1 &3650249351758715698
 GameObject:
   m_ObjectHideFlags: 0
@@ -2991,8 +2988,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 4819168706507844865}
   txt_Progress: {fileID: 4762040846261678206}
   img_Icon: {fileID: 8383351329631236279}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: 7820936248257295945, guid: d8717f8e5b4d4d14e86e811aff212e15, type: 3}
 --- !u!1 &3692196831910123135
 GameObject:
   m_ObjectHideFlags: 0
@@ -3168,8 +3164,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 4991561176703175000}
   txt_Progress: {fileID: 2161755622453566063}
   img_Icon: {fileID: 5745831744967146948}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: -8717671462791477821, guid: 1aea8a24a25698040960dd7c59e652ed, type: 3}
 --- !u!1 &4203974654915704866
 GameObject:
   m_ObjectHideFlags: 0
@@ -4030,8 +4025,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 2941891432960371130}
   txt_Progress: {fileID: 2288796911650277896}
   img_Icon: {fileID: 6811773939373848551}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: 5463372984090501124, guid: bde2e0261694e40468a1dc479ab4640a, type: 3}
 --- !u!1 &5244686178044102733
 GameObject:
   m_ObjectHideFlags: 0
@@ -4343,8 +4337,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 966231876014870439}
   txt_Progress: {fileID: 8672601112172471545}
   img_Icon: {fileID: 1872105588474659928}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: -8565712348634001933, guid: b6c751b4838a46348a6032081f374e79, type: 3}
 --- !u!1 &5575745911512287756
 GameObject:
   m_ObjectHideFlags: 0
@@ -5656,8 +5649,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 9208315349429348798}
   txt_Progress: {fileID: 909406646711777011}
   img_Icon: {fileID: 7510158226225456552}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: -901120361846346319, guid: 73b47f6c05cecd7478ced22643d7b007, type: 3}
 --- !u!1 &7156101246198372223
 GameObject:
   m_ObjectHideFlags: 0
@@ -6104,8 +6096,7 @@ MonoBehaviour:
   img_ProgressBar: {fileID: 7779455165942481849}
   txt_Progress: {fileID: 2556927455453795806}
   img_Icon: {fileID: 1062084409771160123}
-  icon_Locked: {fileID: 0}
-  icon_Unlocked: {fileID: 0}
+  iconSprite: {fileID: 1284322466448431775, guid: b694bac8ee84de046be79fe474355218, type: 3}
 --- !u!1 &7507592753102467033
 GameObject:
   m_ObjectHideFlags: 0
