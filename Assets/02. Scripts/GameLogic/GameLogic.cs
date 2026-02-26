@@ -1,5 +1,4 @@
 ﻿using System;
-using UnityEngine;
 using static Constants;
 
 public class GameLogic
@@ -41,6 +40,7 @@ public class GameLogic
 
         // 보드 초기화
         _board = new PlayerType[BOARD_SIZE, BOARD_SIZE];
+        BoardController.ResetXMarker();
 
         // GameType에 따른 각 State 초기화 후 초기 상태(시작 턴) 세팅
         switch (gameType)
@@ -204,8 +204,6 @@ public class GameLogic
 
         // 결과창 팝업 열기
         UIManager.Instance.OpenResultPanel(resultStr, ResetGame);
-        
-        BoardController.ResetXMarker();
     }
 
     // 게임 스탯 정보를 담는 클래스 생성 후, StatManager에 전달
