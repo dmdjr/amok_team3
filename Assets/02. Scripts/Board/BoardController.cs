@@ -59,13 +59,22 @@ public class BoardController : MonoBehaviour
     }
 
     // X마커 흰돌일땐 안보이게
-    public void ToggleXMarker(PlayerType playerType)
+    public void ToggleXMarker(PlayerType playerType )
     {
         bool isOn = playerType == PlayerType.Player1 ? true : false;
         
         foreach (var board in boards)
         {
             board.ToggleXMarker(isOn);
+        }
+    }
+
+    // X마커 전부 초기화
+    public void ResetXMarker()
+    {
+        foreach (var board in boards)
+        {
+            board.SetXMarker(Board.MarkerType.None);
         }
     }
     
